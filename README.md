@@ -3,8 +3,9 @@
 The data behind [variantwise.com](https://variantwise.com): every car model,
 trim, engine and variant on sale in India, with prices and a controlled
 feature vocabulary, plus the state road tax tables that power on-road price
-breakdowns. Exported from the same build that renders the site, so these
-files cannot lag it.
+breakdowns. Exported from the same build that renders the site. A mirror copy like
+this one is current as of its release date, stamped in each file's
+`dataAsOf`; the always-current files live at variantwise.com/data.
 
 **Data as of: see the `dataAsOf` field inside each file.** New releases are
 cut as the catalogue changes; the live files are always at
