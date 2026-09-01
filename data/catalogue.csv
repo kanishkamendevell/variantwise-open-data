@@ -1,4 +1,4 @@
-# CC BY 4.0. Free to use, share and build on, including commercially, with attribution: credit VariantWise and link to https://variantwise.com. Data as of 2026-08-13.
+# CC BY 4.0. Free to use, share and build on, including commercially, with attribution: credit VariantWise and link to https://variantwise.com. Data as of 2026-08-31.
 market,currency,priceStyle,priceBasis,brand,model,modelId,bodyStyle,seats,trim,trimId,variantId,variant,engine,engineId,fuel,transmission,gearbox,price
 IN,INR,lakh,ex-showroom Delhi,Jeep,Compass,jeep-compass,suv,5,Sport,sport,sport-mt,Sport Diesel MT,2.0 Multijet II Diesel (4x2),multijet-20-4x2,diesel,6MT,manual,17.99
 IN,INR,lakh,ex-showroom Delhi,Jeep,Compass,jeep-compass,suv,5,Longitude (O2),longitude-o2,longitude-o2-mt,Longitude (O2) Diesel MT,2.0 Multijet II Diesel (4x2),multijet-20-4x2,diesel,6MT,manual,23.63
@@ -545,13 +545,23 @@ IN,INR,lakh,ex-showroom Delhi,Mahindra,XUV 7XO,mahindra-xuv-7xo,suv,7,AX7L,ax7l,
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XUV 7XO,mahindra-xuv-7xo,suv,7,AX7L 6-seat,ax7l-6s,ax7l-6s-diesel-at,AX7L 6-seat Diesel AT,2.2L mHawk Turbo Diesel,diesel,diesel,6AT,automatic,24.99
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XUV 7XO,mahindra-xuv-7xo,suv,7,AX7L,ax7l,ax7l-diesel-awd-at,AX7L Diesel AT,2.2L mHawk Turbo Diesel AWD,diesel-awd,diesel,6AT,automatic,25.79
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack One,pack-one,pack-one-59,Pack One Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,18.9
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ ONE,sporteq-one,sporteq-one-59,SPORTEQ ONE Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,19.45
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack One Above,pack-one-above,pack-one-above-59,Pack One Above Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,20.5
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ TWO,sporteq-two,sporteq-two-59,SPORTEQ TWO Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,20.95
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack Two,pack-two,pack-two-59,Pack Two Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,21.9
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ THREE,sporteq-three,sporteq-three-59,SPORTEQ THREE Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,21.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ THREE,sporteq-three,sporteq-three-70,SPORTEQ THREE Electric AT,70 kWh Electric,ev-70,electric,1EV,automatic,22.95
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack Two,pack-two,pack-two-79,Pack Two Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,23.5
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Formula E Edition FE2,fe2,fe2-79,Formula E Edition FE2 Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,23.69
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ THREE+,sporteq-three-plus,sporteq-three-plus-70,SPORTEQ THREE+ Electric AT,70 kWh Electric,ev-70,electric,1EV,automatic,23.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ FE,sporteq-fe,sporteq-fe-79,SPORTEQ FE Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,24.45
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Formula E Edition FE3,fe3,fe3-79,Formula E Edition FE3 Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,24.49
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack Three Select,pack-three-select,pack-three-select-59,Pack Three Select Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,24.5
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ THREE+,sporteq-three-plus,sporteq-three-plus-79,SPORTEQ THREE+ Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,24.95
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Pack Three,pack-three,pack-three-79,Pack Three Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,26.9
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ FOUR,sporteq-four,sporteq-four-79,SPORTEQ FOUR Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,26.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ Launch Edition,sporteq-launch-edition,sporteq-launch-edition-79,SPORTEQ Launch Edition Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,26.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,SPORTEQ FE FOUR,sporteq-fe-four,sporteq-fe-four-79,SPORTEQ FE FOUR Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,26.95
 IN,INR,lakh,ex-showroom Delhi,Mahindra,BE 6,mahindra-be-6,suv,5,Batman Edition,batman-edition,batman-edition-79,Batman Edition Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,28.49
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9e,mahindra-xev-9e,coupe-suv,5,Pack One,pack-one,pack-one-59,Pack One Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,21.9
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9e,mahindra-xev-9e,coupe-suv,5,Pack Two,pack-two,pack-two-59,Pack Two Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,24.9
@@ -562,9 +572,13 @@ IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9e,mahindra-xev-9e,coupe-suv,5,Pack T
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack One Above,pack-one-above,pack-one-above-59,Pack One Above Electric AT,59 kWh Electric,ev-59,electric,1EV,automatic,20.65
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack One Above,pack-one-above,pack-one-above-79,Pack One Above Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,22.65
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Two Above,pack-two-above,pack-two-above-70,Pack Two Above Electric AT,70 kWh Electric,ev-70,electric,1EV,automatic,25.05
+IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Two Above (6-seat),pack-two-above-captain,pack-two-above-captain-70,Pack Two Above (6-seat) Electric AT,70 kWh Electric,ev-70,electric,1EV,automatic,25.25
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Two Above,pack-two-above,pack-two-above-79,Pack Two Above Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,25.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Two Above (6-seat),pack-two-above-captain,pack-two-above-captain-79,Pack Two Above (6-seat) Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,26.15
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Three,pack-three,pack-three-79,Pack Three Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,27.85
+IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Three (6-seat),pack-three-captain,pack-three-captain-79,Pack Three (6-seat) Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,28.05
 IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Three Above,pack-three-above,pack-three-above-79,Pack Three Above Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,29.95
+IN,INR,lakh,ex-showroom Delhi,Mahindra,XEV 9S,mahindra-xev-9s,suv,7,Pack Three Above (6-seat),pack-three-above-captain,pack-three-above-captain-79,Pack Three Above (6-seat) Electric AT,79 kWh Electric,ev-79,electric,1EV,automatic,30.15
 IN,INR,lakh,ex-showroom Delhi,Hyundai,Grand i10 Nios,hyundai-grand-i10-nios,hatchback,5,Era,era,era-petrol-mt,Era Petrol MT,1.2L Kappa Petrol,kappa-12-petrol,petrol,5MT,manual,5.6
 IN,INR,lakh,ex-showroom Delhi,Hyundai,Grand i10 Nios,hyundai-grand-i10-nios,hatchback,5,Magna,magna,magna-petrol-mt,Magna Petrol MT,1.2L Kappa Petrol,kappa-12-petrol,petrol,5MT,manual,6.33
 IN,INR,lakh,ex-showroom Delhi,Hyundai,Grand i10 Nios,hyundai-grand-i10-nios,hatchback,5,Corporate,corporate,corporate-petrol-mt,Corporate Petrol MT,1.2L Kappa Petrol,kappa-12-petrol,petrol,5MT,manual,6.56
@@ -920,12 +934,12 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Alto K10,maruti-alto-k10,hatchback,5
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Sigma,sigma,sigma-petrol-mt,Sigma Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,5.99
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Delta,delta,delta-petrol-mt,Delta Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,6.85
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Delta,delta,delta-petrol-amt,Delta Petrol AT,1.2L DualJet Petrol,k12n-petrol,petrol,5AMT,automatic,7.35
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Zeta,zeta,zeta-petrol-mt,Zeta Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,7.75
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Delta,delta,delta-cng-mt,Delta CNG MT,1.2L S-CNG,k12n-cng,cng,5MT,manual,7.77
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Zeta,zeta,zeta-petrol-amt,Zeta Petrol AT,1.2L DualJet Petrol,k12n-petrol,petrol,5AMT,automatic,8.25
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Alpha,alpha,alpha-petrol-mt,Alpha Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,8.67
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Zeta,zeta,zeta-petrol-mt,Zeta Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,7.9
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Zeta,zeta,zeta-petrol-amt,Zeta Petrol AT,1.2L DualJet Petrol,k12n-petrol,petrol,5AMT,automatic,8.4
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Zeta,zeta,zeta-cng-mt,Zeta CNG MT,1.2L S-CNG,k12n-cng,cng,5MT,manual,8.67
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Alpha,alpha,alpha-petrol-amt,Alpha Petrol AT,1.2L DualJet Petrol,k12n-petrol,petrol,5AMT,automatic,9.17
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Alpha,alpha,alpha-petrol-mt,Alpha Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,8.97
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Baleno,maruti-baleno,hatchback,5,Alpha,alpha,alpha-petrol-amt,Alpha Petrol AT,1.2L DualJet Petrol,k12n-petrol,petrol,5AMT,automatic,9.47
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,LXi,lxi,lxi-turbo-mt,LXi Turbo Petrol Mild Hybrid MT,1.0L Boosterjet Turbo Petrol,boosterjet-turbo,petrol,6MT,manual,7.4
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,LXi,lxi,lxi-petrol-mt,LXi Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6MT,manual,8.3
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,VXi,vxi,vxi-turbo-mt,VXi Turbo Petrol Mild Hybrid MT,1.0L Boosterjet Turbo Petrol,boosterjet-turbo,petrol,6MT,manual,8.55
@@ -940,13 +954,13 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,ZXi,zxi,z
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,ZXi,zxi,zxi-petrol-at,ZXi Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,11.85
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Brezza,maruti-brezza,suv,5,ZXi+,zxi-plus,zxi-plus-petrol-at,ZXi+ Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,13.55
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,LXi,lxi,lxi-petrol-mt,LXi Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,4.7
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,VXi,vxi,vxi-petrol-mt,VXi Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,5.16
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,VXi,vxi,vxi-petrol-amt,VXi Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,5.61
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi,zxi,zxi-petrol-mt,ZXi Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,5.71
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,VXi,vxi,vxi-petrol-mt,VXi Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,5.18
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,VXi,vxi,vxi-petrol-amt,VXi Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,5.63
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi,zxi,zxi-petrol-mt,ZXi Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,5.73
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,VXi,vxi,vxi-cng-mt,VXi CNG MT,1.0 K10C S-CNG,cng,cng,5MT,manual,5.98
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi,zxi,zxi-petrol-amt,ZXi Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,6.16
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi+,zxi-plus,zxi-plus-petrol-mt,ZXi+ Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,6.28
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi+,zxi-plus,zxi-plus-petrol-amt,ZXi+ Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,6.73
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi,zxi,zxi-petrol-amt,ZXi Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,6.18
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi+,zxi-plus,zxi-plus-petrol-mt,ZXi+ Petrol MT,1.0 K10C Petrol,petrol,petrol,5MT,manual,6.3
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Celerio,maruti-celerio,hatchback,5,ZXi+,zxi-plus,zxi-plus-petrol-amt,ZXi+ Petrol AT,1.0 K10C Petrol,petrol,petrol,5AMT,automatic,6.75
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,LXi,lxi,lxi-petrol-mt,LXi Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,6.26
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,VXi,vxi,vxi-petrol-mt,VXi Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,7.22
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,VXi,vxi,vxi-petrol-amt,VXi Petrol AT,1.2L Z12E Petrol,z12e-petrol,petrol,5AMT,automatic,7.67
@@ -956,9 +970,9 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,ZXi,zxi,z
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,ZXi+,zxi-plus,zxi-plus-petrol-mt,ZXi+ Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,8.91
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,ZXi,zxi,zxi-cng-mt,ZXi CNG MT,1.2L Z12E S-CNG,z12e-cng,cng,5MT,manual,9.11
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Dzire,maruti-dzire,sedan,5,ZXi+,zxi-plus,zxi-plus-petrol-amt,ZXi+ Petrol AT,1.2L Z12E Petrol,z12e-petrol,petrol,5AMT,automatic,9.31
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater STD,std,std-petrol-mt,5 Seater STD Petrol MT,1.2L K-Series Petrol,k12n-petrol,petrol,5MT,manual,5.23
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater AC,ac,ac-petrol-mt,5 Seater AC Petrol MT,1.2L K-Series Petrol,k12n-petrol,petrol,5MT,manual,5.56
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater AC,ac,ac-cng-mt,5 Seater AC CNG MT,1.2L S-CNG,k12n-cng,cng,5MT,manual,6.41
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater STD,std,std-petrol-mt,5 Seater STD Petrol MT,1.2L K-Series Petrol,k12n-petrol,petrol,5MT,manual,5.28
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater AC,ac,ac-petrol-mt,5 Seater AC Petrol MT,1.2L K-Series Petrol,k12n-petrol,petrol,5MT,manual,5.61
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Eeco,maruti-eeco,van,5,5 Seater AC,ac,ac-cng-mt,5 Seater AC CNG MT,1.2L S-CNG,k12n-cng,cng,5MT,manual,6.46
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,LXi,lxi,lxi-petrol-mt,LXi Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,8.85
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,VXi,vxi,vxi-petrol-mt,VXi Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,9.9
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,VXi,vxi,vxi-cng-mt,VXi CNG MT,1.5L K15C S-CNG,k15c-cng,cng,5MT,manual,10.86
@@ -968,8 +982,8 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,ZXi+,zxi-
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,ZXi,zxi,zxi-cng-mt,ZXi CNG MT,1.5L K15C S-CNG,k15c-cng,cng,5MT,manual,11.93
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,ZXi,zxi,zxi-petrol-at,ZXi Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,12.32
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Ertiga,maruti-ertiga,mpv,7,ZXi+,zxi-plus,zxi-plus-petrol-at,ZXi+ Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,12.99
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,e Vitara,maruti-e-vitara,suv,5,Delta,delta,delta-electric,Delta Electric AT,49 kWh Electric,ev-49kwh,electric,1EV,automatic,15.99
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,e Vitara,maruti-e-vitara,suv,5,Zeta,zeta,zeta-electric,Zeta Electric AT,61 kWh Electric,ev-61kwh,electric,1EV,automatic,17.79
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,e Vitara,maruti-e-vitara,suv,5,Delta,delta,delta-electric,Delta Electric AT,49 kWh Electric,ev-49kwh,electric,1EV,automatic,16.19
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,e Vitara,maruti-e-vitara,suv,5,Zeta,zeta,zeta-electric,Zeta Electric AT,61 kWh Electric,ev-61kwh,electric,1EV,automatic,17.94
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,e Vitara,maruti-e-vitara,suv,5,Alpha,alpha,alpha-electric,Alpha Electric AT,61 kWh Electric,ev-61kwh,electric,1EV,automatic,19.99
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Fronx,maruti-fronx,suv,5,Sigma,sigma,sigma-petrol-mt,Sigma Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,6.85
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Fronx,maruti-fronx,suv,5,Delta,delta,delta-petrol-mt,Delta Petrol MT,1.2L DualJet Petrol,k12n-petrol,petrol,5MT,manual,7.7
@@ -998,20 +1012,20 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Grand Vitara,maruti-grand-vitara,suv
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Grand Vitara,maruti-grand-vitara,suv,5,Alpha+ (Strong Hybrid),alpha-plus,alpha-plus-hybrid,Alpha+ (Strong Hybrid) Hybrid AT,1.5L Strong Hybrid e-CVT,m15d-strong-hybrid,hybrid,eCVT,automatic,19.5
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Invicto,maruti-invicto,mpv,7,Zeta+ 7S,zeta-plus,zeta-plus-hybrid,Zeta+ 7S Hybrid AT,2.0L Strong Hybrid e-CVT,m20a-strong-hybrid,hybrid,eCVT,automatic,24.97
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Invicto,maruti-invicto,mpv,7,Zeta+ 8S,zeta-plus-8s,zeta-plus-8s-hybrid,Zeta+ 8S Hybrid AT,2.0L Strong Hybrid e-CVT,m20a-strong-hybrid,hybrid,eCVT,automatic,25.27
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Invicto,maruti-invicto,mpv,7,Alpha+ 7S,alpha-plus,alpha-plus-hybrid,Alpha+ 7S Hybrid AT,2.0L Strong Hybrid e-CVT,m20a-strong-hybrid,hybrid,eCVT,automatic,28.61
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Invicto,maruti-invicto,mpv,7,Alpha+ 7S,alpha-plus,alpha-plus-hybrid,Alpha+ 7S Hybrid AT,2.0L Strong Hybrid e-CVT,m20a-strong-hybrid,hybrid,eCVT,automatic,28.71
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Jimny,maruti-jimny,suv,4,Zeta,zeta,zeta-petrol-mt,Zeta Petrol MT,1.5L K15B Petrol AllGrip Pro 4x4,k15b-petrol,petrol,5MT,manual,12.39
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Jimny,maruti-jimny,suv,4,Alpha,alpha,alpha-petrol-mt,Alpha Petrol MT,1.5L K15B Petrol AllGrip Pro 4x4,k15b-petrol,petrol,5MT,manual,13.31
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Jimny,maruti-jimny,suv,4,Zeta,zeta,zeta-petrol-at,Zeta Petrol AT,1.5L K15B Petrol AllGrip Pro 4x4,k15b-petrol,petrol,4AT,automatic,13.45
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Jimny,maruti-jimny,suv,4,Alpha,alpha,alpha-petrol-at,Alpha Petrol AT,1.5L K15B Petrol AllGrip Pro 4x4,k15b-petrol,petrol,4AT,automatic,14.37
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,STD (O),std,std-petrol-mt,STD (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,3.5
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,LXi (O),lxi,lxi-petrol-mt,LXi (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,3.8
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-petrol-mt,VXi (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,4.3
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,LXi (O),lxi,lxi-cng-mt,LXi (O) CNG MT,1.0L K10C S-CNG,k10c-cng,cng,5MT,manual,4.62
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-petrol-amt,VXi (O) Petrol AT,1.0L K10C Petrol,k10c-petrol,petrol,5AMT,automatic,4.75
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi+ (O),vxi-plus,vxi-plus-petrol-mt,VXi+ (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,4.8
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-cng-mt,VXi (O) CNG MT,1.0L K10C S-CNG,k10c-cng,cng,5MT,manual,5.12
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi+ (O),vxi-plus,vxi-plus-petrol-amt,VXi+ (O) Petrol AT,1.0L K10C Petrol,k10c-petrol,petrol,5AMT,automatic,5.25
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Swift,maruti-swift,hatchback,5,LXi,lxi,lxi-petrol-mt,LXi Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,5.79
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,LXi (O),lxi,lxi-petrol-mt,LXi (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,3.82
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-petrol-mt,VXi (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,4.32
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,LXi (O),lxi,lxi-cng-mt,LXi (O) CNG MT,1.0L K10C S-CNG,k10c-cng,cng,5MT,manual,4.64
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-petrol-amt,VXi (O) Petrol AT,1.0L K10C Petrol,k10c-petrol,petrol,5AMT,automatic,4.77
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi+ (O),vxi-plus,vxi-plus-petrol-mt,VXi+ (O) Petrol MT,1.0L K10C Petrol,k10c-petrol,petrol,5MT,manual,4.82
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi (O),vxi,vxi-cng-mt,VXi (O) CNG MT,1.0L K10C S-CNG,k10c-cng,cng,5MT,manual,5.14
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,S-Presso,maruti-s-presso,hatchback,5,VXi+ (O),vxi-plus,vxi-plus-petrol-amt,VXi+ (O) Petrol AT,1.0L K10C Petrol,k10c-petrol,petrol,5AMT,automatic,5.27
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Swift,maruti-swift,hatchback,5,LXi,lxi,lxi-petrol-mt,LXi Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,5.84
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Swift,maruti-swift,hatchback,5,VXi,vxi,vxi-petrol-mt,VXi Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,6.59
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Swift,maruti-swift,hatchback,5,VXi (O),vxi-o,vxi-o-petrol-mt,VXi (O) Petrol MT,1.2L Z12E Petrol,z12e-petrol,petrol,5MT,manual,6.85
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Swift,maruti-swift,hatchback,5,VXi,vxi,vxi-petrol-amt,VXi Petrol AT,1.2L Z12E Petrol,z12e-petrol,petrol,5AMT,automatic,7.04
@@ -1053,13 +1067,13 @@ IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Wagon R,maruti-wagon-r,hatchback,5,Z
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Wagon R,maruti-wagon-r,hatchback,5,ZXi,zxi,zxi-petrol-1-2-amt,ZXi Petrol AT,1.2 K-Series DualJet Petrol,petrol-1-2,petrol,5AMT,automatic,6.41
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Wagon R,maruti-wagon-r,hatchback,5,VXi,vxi,vxi-cng-mt,VXi CNG MT,1.0 K10C S-CNG,cng,cng,5MT,manual,6.47
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,Wagon R,maruti-wagon-r,hatchback,5,ZXi+,zxi-plus,zxi-plus-petrol-1-2-amt,ZXi+ Petrol AT,1.2 K-Series DualJet Petrol,petrol-1-2,petrol,5AMT,automatic,6.84
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Zeta,zeta,zeta-petrol-mt,Zeta Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,11.57
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Zeta,zeta,zeta-petrol-mt,Zeta Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,11.62
 IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Zeta,zeta,zeta-cng-mt,Zeta CNG MT,1.5L K15C S-CNG,k15c-cng,cng,5MT,manual,12.53
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha,alpha,alpha-petrol-mt,Alpha Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,12.54
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Zeta,zeta,zeta-petrol-at,Zeta Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,12.92
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha+,alpha-plus,alpha-plus-petrol-mt,Alpha+ Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,13.02
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha,alpha,alpha-petrol-at,Alpha Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,13.89
-IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha+,alpha-plus,alpha-plus-petrol-at,Alpha+ Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,14.37
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha,alpha,alpha-petrol-mt,Alpha Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,12.59
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Zeta,zeta,zeta-petrol-at,Zeta Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,12.97
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha+,alpha-plus,alpha-plus-petrol-mt,Alpha+ Petrol Mild Hybrid MT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,5MT,manual,13.07
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha,alpha,alpha-petrol-at,Alpha Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,13.94
+IN,INR,lakh,ex-showroom Delhi,Maruti Suzuki,XL6,maruti-xl6,mpv,6,Alpha+,alpha-plus,alpha-plus-petrol-at,Alpha+ Petrol Mild Hybrid AT,1.5L K15C Smart Hybrid Petrol,k15c-mild-hybrid,petrol,6AT,automatic,14.42
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF 6,vinfast-vf6,suv,5,Earth,earth,earth-130,Earth Electric AT,59.6 kWh Electric (130 kW),ev-130,electric,1EV,automatic,17.29
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF 6,vinfast-vf6,suv,5,Wind,wind,wind-150,Wind Electric AT,59.6 kWh Electric (150 kW),ev-150,electric,1EV,automatic,18.69
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF 6,vinfast-vf6,suv,5,Wind Infinity,wind-infinity,wind-infinity-150,Wind Infinity Electric AT,59.6 kWh Electric (150 kW),ev-150,electric,1EV,automatic,19.19
@@ -1069,3 +1083,16 @@ IN,INR,lakh,ex-showroom Delhi,VinFast,VF 7,vinfast-vf7,suv,5,Wind Infinity,wind-
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF 7,vinfast-vf7,suv,5,Sky,sky,sky-260,Sky Electric AT,70 kWh Dual Motor AWD,ev-awd-260,electric,1EV,automatic,27.49
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF 7,vinfast-vf7,suv,5,Sky Infinity,sky-infinity,sky-infinity-260,Sky Infinity Electric AT,70 kWh Dual Motor AWD,ev-awd-260,electric,1EV,automatic,28.09
 IN,INR,lakh,ex-showroom Delhi,VinFast,VF MPV 7,vinfast-vf-mpv-7,mpv,7,VF MPV 7,standard,standard-150,VF MPV 7 Electric AT,60.13 kWh Electric,ev-150,electric,1EV,automatic,24.49
+IN,INR,lakh,ex-showroom Delhi,BYD,ATTO 3,byd-atto-3,suv,5,Dynamic,dynamic,dynamic,Dynamic Electric AT,49.92 kWh Blade Battery Electric,ev-50,electric,1EV,automatic,24.99
+IN,INR,lakh,ex-showroom Delhi,BYD,ATTO 3,byd-atto-3,suv,5,Premium,premium,premium,Premium Electric AT,60.48 kWh Blade Battery Electric,ev-60,electric,1EV,automatic,30.35
+IN,INR,lakh,ex-showroom Delhi,BYD,ATTO 3,byd-atto-3,suv,5,Superior,superior,superior,Superior Electric AT,60.48 kWh Blade Battery Electric,ev-60,electric,1EV,automatic,34.49
+IN,INR,lakh,ex-showroom Delhi,BYD,eMAX 7,byd-emax-7,mpv,7,Comfort,comfort,comfort,Comfort Electric AT,71.8 kWh Blade Battery Electric (120 kW),ev-120,electric,1EV,automatic,27.9
+IN,INR,lakh,ex-showroom Delhi,BYD,eMAX 7,byd-emax-7,mpv,7,Superior,superior,superior,Superior Electric AT,71.8 kWh Blade Battery Electric (150 kW),ev-150,electric,1EV,automatic,29.3
+IN,INR,lakh,ex-showroom Delhi,BYD,SEAL,byd-seal,sedan,5,Dynamic,dynamic,dynamic,Dynamic Electric AT,61.44 kWh Blade Battery Electric,ev-61,electric,1EV,automatic,41.5
+IN,INR,lakh,ex-showroom Delhi,BYD,SEAL,byd-seal,sedan,5,Premium,premium,premium,Premium Electric AT,82.56 kWh Blade Battery Electric,ev-83-rwd,electric,1EV,automatic,46.2
+IN,INR,lakh,ex-showroom Delhi,BYD,SEAL,byd-seal,sedan,5,Performance,performance,performance,Performance Electric AT,82.56 kWh Blade Battery Electric AWD,ev-83-awd,electric,1EV,automatic,53.65
+IN,INR,lakh,ex-showroom Delhi,BYD,SEALION 7,byd-sealion-7,suv,5,Dynamic,dynamic,dynamic,Dynamic Electric AT,71.8 kWh Blade Battery Electric,ev-72,electric,1EV,automatic,41.9
+IN,INR,lakh,ex-showroom Delhi,BYD,SEALION 7,byd-sealion-7,suv,5,Premium,premium,premium,Premium Electric AT,82.56 kWh Blade Battery Electric,ev-83-rwd,electric,1EV,automatic,49.9
+IN,INR,lakh,ex-showroom Delhi,BYD,SEALION 7,byd-sealion-7,suv,5,Performance,performance,performance,Performance Electric AT,82.56 kWh Blade Battery Electric AWD,ev-83-awd,electric,1EV,automatic,55.9
+IN,INR,lakh,ex-showroom Delhi,Tesla,Model Y,tesla-model-y,suv,5,Premium,premium,premium-rwd,Premium Electric AT,Premium Rear-Wheel Drive,ev-rwd,electric,1EV,automatic,50.89
+IN,INR,lakh,ex-showroom Delhi,Tesla,Model Y L,tesla-model-y-l,suv,6,Premium,premium,premium-awd,Premium Electric AT,Premium Dual Motor All-Wheel Drive,ev-awd,electric,1EV,automatic,61.99

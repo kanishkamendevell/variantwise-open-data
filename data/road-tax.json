@@ -2,7 +2,7 @@
   "name": "VariantWise Open Dataset: Indian road tax and on-road charges",
   "description": "State road tax tables, national charges and city registration detail powering the on-road price breakdowns on https://variantwise.com. Scope is an individual buyer's first private car.",
   "homepage": "https://variantwise.com/data",
-  "contact": "info@variantwise.com",
+  "contact": "hello@variantwise.com",
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -27,7 +27,7 @@
       "thresholdRs": 1000000,
       "pct": 1,
       "citation": {
-        "ref": "Income Tax Act s.206C(1F), in force since 1 June 2016; creditable against the buyer's income tax"
+        "ref": "Income-tax Act 1961 s.206C(1F) from 1 June 2016, and from 1 April 2026 s.394(1) of the Income-tax Act 2025 at the same rate and threshold (renumbering reported, not read from the Act); creditable against the buyer's income tax"
       }
     },
     "fastag": {
@@ -625,24 +625,11 @@
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "slabs",
-        "slabs": [
-          {
-            "uptoRs": 600000,
-            "pct": 5
-          },
-          {
-            "uptoRs": 2000000,
-            "pct": 8
-          },
-          {
-            "pct": 10
-          }
-        ],
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Gurugram breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Fitted slope 8.07% up to Rs 17 lakh (5 cars) and 10.40% above Rs 21.69 lakh (6 cars), matching the 8% and 10% bands of Haryana's own published one-time tax schedule for a petrol car. NOT read from any Haryana electric-vehicle instrument",
-          "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-gurugram/"
+          "ref": "Withdrawn 2026-08-18. Haryana Cabinet decision of 28-07-2026 (following the 2026-27 Budget of 02-03-2026) approves 100 percent motor vehicle tax exemption for new pure electric vehicles up to Rs 30 lakh ex-showroom and 50 percent above, and describes the pre-existing regime as a 20 percent rebate. Both readings contradict the withdrawn 5/8/10 percent row, which was fitted from an aggregator and read from no Haryana electric-vehicle instrument. Press reporting only: no notification sighted, no effective date established, so nothing is encoded in its place",
+          "url": "https://www.autocarindia.com/industry/haryana-waives-road-tax-on-evs-priced-up-to-rs-30-lakh-440328"
         }
       },
       "verifiedOn": "2024-02-24",
