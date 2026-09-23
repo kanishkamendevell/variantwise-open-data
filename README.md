@@ -59,4 +59,4 @@ https://variantwise.com/data/findings/on-road-spread
 
 ## Corrections
 
-Spotted an error, or built something with this? Tell us: info@variantwise.com
+Spotted an error, or built something with this? Tell us: hello@variantwise.com
