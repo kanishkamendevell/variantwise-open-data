@@ -674,11 +674,11 @@
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "exempt",
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Lucknow breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Their RTO line runs Rs 3,500 to Rs 50,000 with no relationship to price (raw 0.10% to 0.64%, fitted slope 0.41%), so Uttar Pradesh appears to levy no road tax on electric cars. NOT read from any state instrument",
-          "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-lucknow/"
+          "ref": "Withdrawn 2026-09-28. Uttar Pradesh's electric vehicle exemption is reported to have entered its fourth year on 14-10-2025 restricted to vehicles manufactured or assembled inside the state, the waiver running to 13-10-2027 on that condition only; with no large passenger electric car plant in the state, a typical buyer of a car built elsewhere reportedly pays road tax. The withdrawn zero was fitted from an aggregator's Lucknow breakdowns on 2026-08-07, ten months after that boundary, and a per-vehicle origin condition is not something a state-level rate table can express. Press reporting only, converging across four publishers: no notification sighted, no replacement rate established, so nothing is encoded in its place",
+          "url": "https://www.autocarpro.in/news/uttar-pradesh-ends-road-tax-waiver-for-evs-and-hybrids-as-policy-expires-129312"
         }
       },
       "verifiedOn": "2026-08-07",
@@ -853,9 +853,10 @@
         ],
         "confidence": "reported",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Ahmedabad breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Eleven observations between 0.98% and 1.59%; fitted slope 1.37% over the nine above Rs 13.89 lakh. The charge scales with price, so it is a rate and not a fixed fee. NOT read from any Gujarat electric-vehicle instrument",
+          "ref": "Derived 2026-08-07 from CarWale's Ahmedabad breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Eleven observations between 0.98% and 1.59%; fitted slope 1.37% over the nine above Rs 13.89 lakh. The charge scales with price, so it is a rate and not a fixed fee. NOT read from any Gujarat electric-vehicle instrument, and KNOWN SUSPECT since 2026-09-28: these observations sit on the 1 percent concessional rate of the 2025-26 budget, which is reported to have expired on 31-03-2026, four months before the measurement",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-ahmedabad/"
-        }
+        },
+        "note": "Gujarat's electric car tax is changing and this figure may not be today's. The 1 percent concession is reported to have ended on 31 March 2026, and a new state policy reported in August is said to waive the tax entirely, neither of which we have been able to read. So this is the last figure we could measure rather than a rate we can show you the rule for. Ask your dealer or RTO to confirm it in writing before you buy."
       },
       "verifiedOn": "2026-08-07",
       "caveats": [
@@ -987,7 +988,7 @@
         "citation": {
           "ref": "5% base rate read from the Act itself (Finance Act 2020, item 7B); the 8% and 10% bands above Rs 15 lakh are the 2025-26 budget change, press-reported pending the Finance Act 2025 text"
         },
-        "note": "Battery-rental EVs (battery leased separately) pay 10% regardless of value; not modelled."
+        "note": "Battery-rental EVs (battery leased separately) pay 10% regardless of value; not modelled. Kerala is also reported to have revised its electric rates in the 2026 Finance Act, which we have not been able to read yet, so this tax line is the last figure we could verify rather than today's. Confirm it with your dealer, especially above Rs 40 lakh, where the reported change is upward."
       },
       "verifiedOn": "2026-08-07",
       "caveats": []
@@ -1157,9 +1158,10 @@
         ],
         "confidence": "reported",
         "citation": {
-          "ref": "Derived 2026-08-09 from CarDekho's Guwahati breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr: exactly 6.00% below Rs 5L, 10.00% from Rs 6.99L to Rs 19.49L (7 cars), 14.00% from Rs 21.90L to Rs 1.30Cr (18 cars), matching the petrol schedule band for band. NOT read from any Assam instrument",
+          "ref": "Derived 2026-08-09 from CarDekho's Guwahati breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr: exactly 6.00% below Rs 5L, 10.00% from Rs 6.99L to Rs 19.49L (7 cars), 14.00% from Rs 21.90L to Rs 1.30Cr (18 cars), matching the petrol schedule band for band. The same sweep returned a 0.00% slope in five other states and a partial rebate in two more, so the source does distinguish electric rules. NOT read from any Assam instrument",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-guwahati"
-        }
+        },
+        "note": "You will see Assam's 2021 electric vehicle policy quoted as waiving road tax. Its five year term is reported to have ended on 4 September 2026 with nothing announced to replace it, and the Guwahati prices we checked in August already charged the full rate, so that is what this figure shows."
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
