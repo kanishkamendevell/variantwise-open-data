@@ -8,7 +8,13 @@
     "url": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "Free to use, share and build on, including commercially, with attribution: credit VariantWise and link to https://variantwise.com."
   },
-  "dataAsOf": "2026-08-09",
+  "attribution": {
+    "creditLine": "Data: VariantWise (variantwise.com), CC BY 4.0",
+    "link": "https://variantwise.com/data",
+    "html": "Data: <a href=\"https://variantwise.com/data\">VariantWise</a>, CC BY 4.0",
+    "markdown": "Data: [VariantWise](https://variantwise.com/data), CC BY 4.0"
+  },
+  "dataAsOf": "2026-10-28",
   "countryCode": "IN",
   "counts": {
     "states": 25,
@@ -17,7 +23,8 @@
   "notes": [
     "A state that is missing computes nothing on the site, and is missing here too: an honest gap, not an oversight.",
     "Confidence and citations travel with each rate. Treat reported-confidence rates as exactly that.",
-    "EV rules decay: exemptions carry validUntil where the state set one."
+    "EV rules decay: exemptions carry validUntil where the state set one.",
+    "A state with its own road tax page on the site carries its url: keep it when you republish, it is the credit."
   ],
   "national": {
     "registrationFeeRs": 600,
@@ -182,6 +189,7 @@
       "flatCharges": [],
       "ev": {
         "treatment": "exempt",
+        "validUntil": "2030-03-31",
         "confidence": "official-page",
         "citation": {
           "ref": "Maharashtra EV Policy 2025 (Transport GR dated 23-05-2025, valid to 31-03-2030); exemption confirmed by dept policy links and by the department's own rate of tax page, which lists battery operated vehicles as excluded from tax with no price threshold. GR PDF not retrieved",
@@ -192,7 +200,8 @@
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Figures are for an individual's first personal car; company-registered cars pay 20% in Maharashtra."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/maharashtra?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "delhi",
@@ -259,7 +268,8 @@
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Delhi's municipal one-time parking fee (commonly Rs 2,000 to 4,000) is collected in practice but a 2006 High Court ruling held it unlawful and no current authorising notification was found, so it is not in this total."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/delhi?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "karnataka",
@@ -343,7 +353,8 @@
         }
       },
       "verifiedOn": "2026-08-07",
-      "caveats": []
+      "caveats": [],
+      "url": "https://variantwise.com/in/road-tax/karnataka?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "tamil-nadu",
@@ -386,17 +397,31 @@
         }
       ],
       "surchargesOnTax": [],
-      "flatCharges": [],
+      "flatCharges": [
+        {
+          "name": "Road safety tax",
+          "amountRs": 2250,
+          "confidence": "primary",
+          "citation": {
+            "ref": "TN MV Taxation Act 1974 section 3-B and the Sixth Schedule as substituted by section 6 of Tamil Nadu Act 30 of 2023, read on 2026-11-08 from the ACT AS PASSED (assented 06-11-2023): 'ROAD SAFETY TAX. New Motor Vehicles', Light Motor Vehicles Rs 2,250, identical to the Bill as introduced read on 2026-11-03. Its being in force rests on reporting that the Act commenced 08 or 09-11-2023, since section 1(2) leaves the date to a notification we have not sighted. Some price breakdowns for the state still print the pre-2023 Rs 1,500",
+            "url": "https://www.legitquest.com/act/the-tamil-nadu-motor-vehicles-taxation-amendment-act-2023/E510"
+          }
+        }
+      ],
       "ev": {
         "treatment": "exempt",
         "validUntil": "2027-12-31",
         "confidence": "reported",
         "citation": {
-          "ref": "GO of 29-12-2025 extending the battery-vehicle exemption from 01-01-2026 to 31-12-2027; GO itself not retrieved"
+          "ref": "GO of 29-12-2025 extending the battery-vehicle exemption from 01-01-2026 to 31-12-2027; GO itself not retrieved. Re-checked 2026-10-28 by search: five publishers carry the same order, the same dates and the same scope (transport and non-transport, private electric cars included), and the state is reported to have ordered an assessment of taxing electric vehicles in future, so this window is the live constraint"
         }
       },
       "verifiedOn": "2026-08-07",
-      "caveats": []
+      "caveats": [
+        "The Rs 2,250 road safety tax, charged once when a new car is registered, is included in every figure here. Tamil Nadu waives road tax on an electric car bought before 2028, and nothing published says whether that waiver covers this charge too, so an electric buyer may pay Rs 2,250 less than we show.",
+        "Some price breakdowns for the state still show this charge at Rs 1,500, which is what it was before the 2023 change to the state's tax act. We use Rs 2,250 because that is the figure the state's own gazetted schedule prints. If your RTO still collects the older amount, your total will be Rs 750 less than this."
+      ],
+      "url": "https://variantwise.com/in/road-tax/tamil-nadu?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "telangana",
@@ -437,26 +462,44 @@
           ],
           "confidence": "primary",
           "citation": {
-            "ref": "Sixth Schedule as substituted by G.O.Ms.No.53 TR&B dated 13-08-2025, read from the department's own copy. NEWER than most aggregator tables (17% band became 18%, two bands added above Rs 20L)",
+            "ref": "Sixth Schedule as substituted by G.O.Ms.No.53 TR&B dated 13-08-2025, in force from 14-08-2025, READ IN FULL 2026-10-28 and all five bands confirmed word for word: 13% below Rs 5L, 14% from Rs 5L to below Rs 10L, 18% from Rs 10L to below Rs 20L, 20% from Rs 20L to below Rs 50L, 21% above Rs 50L, at the time of registration of a new vehicle. Notified under section 17 of the TSMVT Act 1963 for publication in the Telangana Gazette of 13-08-2025. The schedule makes NO FUEL DISTINCTION: it taxes three and four wheeler non-transport motor vehicles as one class, so petrol, diesel, CNG and hybrid all sit in these bands. NEWER than most aggregator tables (17% band became 18%, two bands added above Rs 20L)",
             "url": "https://www.transport.telangana.gov.in/pdf_uploads/2025TRB_MS53.PDF"
           }
         }
       ],
       "surchargesOnTax": [],
-      "flatCharges": [],
+      "flatCharges": [
+        {
+          "name": "Road safety cess",
+          "amountRs": 5000,
+          "confidence": "primary",
+          "citation": {
+            "ref": "Telangana Motor Vehicles Taxation (Amendment) Act 2026, read 2026-10-28 as L.A. Bill No. 5 of 2026 printed in the Telangana Gazette Part IV-A Extraordinary No. 5 of 02-01-2026. Its new section 3-C levies a road safety cess in addition to the tax levied under section 3, and its new Ninth Schedule sets a one-time cess collected at the registration of a new vehicle of Rs 5,000 on a non-transport light motor vehicle, excepting only agricultural tractors and tractor-trailers, and Rs 10,000 on other vehicles that are neither motor cycles nor light motor vehicles. A private car is a light motor vehicle under section 2(21) of the Motor Vehicles Act 1988. NOT in the document: the commencement date, which section 1(2) leaves to a notification, and any confirmation that the Act passed unamended. Both rest on six publishers reporting commencement on 01-03-2026 by a G.O. of 25-02-2026 and the same three figures: The South First, Telangana Today, Siasat, Newsage, Deccan Chronicle and NewsMeter. Whether an electric car is exempt is unstated by every source read",
+            "url": "https://prsindia.org/files/bills_acts/bills_states/telangana/2026/Bill5of2026TG.pdf"
+          }
+        }
+      ],
       "ev": {
         "treatment": "exempt",
         "validUntil": "2026-12-31",
+        "lapseAcknowledged": {
+          "checkedOn": "2026-12-08",
+          "recheckBy": "2026-12-22",
+          "finding": "Renewed 2026-12-08, window unchanged and no successor published, 23 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance or in date: the newest reading any publisher offers is still a negative, a tracker recording that the transport department had notified no extension as of 15-11-2026, and every other source still prints 31-12-2026 as the end. The reported official interest in extending remains an intention with no order, no number and no date behind it. ONE THING IS DIFFERENT ABOUT THIS RENEWAL AND IT IS NOT THE EVIDENCE: with the lapse three weeks out, the department's own taxation notifications index was REQUESTED for refresh today through docs/qa/maker-pages (transport.telangana.gov.in answers, four documents read from it between 2026-10-18 and 2026-10-28), so the next run should read that index rather than search again first. It is the one place a successor G.O. would appear, and its known limit is on the record: it jumps from February 2021 to August 2025 and so does not list G.O.Ms.No.41 itself, which means an absence on it is strong and still not proof. No Telangana document was reachable in time for THIS run, so this renewal rests on search alone and does not claim otherwise. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad, Warangal and Nizamabad stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-03, window unchanged and no successor published, 28 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance or in date. The newest reading any publisher offers is still a negative: one says plainly that the transport department had notified no extension as of 15-11-2026, which is the same mid-November check the last renewal rested on, and the rest print 31-12-2026 as the end. The extension that officials were reported in November to be looking at is still an intention with no order, no number and no date behind it, so there is nothing encodable, and no Telangana department document was reachable this run either, so this renewal rests on search alone and does not claim otherwise. ONE THING THAT IS NEW AND IS NOT AN EXTENSION: electric buses run by the state transport undertaking are reported exempt for their whole operational life rather than to this window, which is a fact about a transport-category vehicle and reaches no private car on this file, so nothing moves on it. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad and Warangal stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-28, window unchanged and no successor published, 33 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance: the order itself, running to 31-12-2026 whatever the number of vehicles registered, and ONE report that is worth naming because it is the first to give a reason rather than a rumour. It says the waiver has driven registrations hard, 91,572 electric vehicles in 2025-26, and that officials believe extending it would attract more buyers, so the state is looking at an extension. That is still an intention and not an instrument: no order, no number, no date. No department document was reachable this run, so this renewal rests on search alone and does not claim otherwise. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad and Warangal stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-23, window unchanged and no successor published, 38 days from the lapse. Searching turned up nothing replacing G.O.Ms.No.41 of 16-11-2024, and the one thing that moved is the DATE OF THE NEWEST NEGATIVE CHECK: a subsidy tracker records itself as last verified 09-11-2026 and says no extension had been announced as of November 2026, which is eleven days newer than the publisher that looked on 29-10-2026 and the evidence the last two renewals rested on. Two sources describe an extension as under consideration or a proposal prepared, both undated as to any order and neither naming a notification, so nothing is encodable. No department document was reachable this run, so this renewal again rests on search alone. The position is unchanged and worth restating: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so these cities stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-18, window unchanged and no successor published, 43 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing newer than the last run read: the coverage is still the order itself, a 100 percent road tax and registration fee exemption for electric vehicles purchased and registered in the state for an initial two years to 31-12-2026, and the newest dated check is still the publisher that looked for an extension on 29-10-2026 and found none, alongside a state-by-state tracker dated October 2026 still printing 31-12-2026 as the end. No department document was reachable this run either, so this renewal rests on search alone and the position is unchanged from 2026-11-13: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to. PREVIOUS FINDING, Renewed 2026-11-13, window unchanged and no successor published, 48 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing: the newest dated evidence any publisher offers is still the one that says it looked for an extension on 29-10-2026 and found none, and a tracker dated October 2026 still prints 31-12-2026 as the end. No department document was reachable this run either, so this renewal rests on search alone and does not claim otherwise. WORTH SAYING PLAINLY NOW THAT THE LAPSE IS INSIDE SEVEN WEEKS: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 (G.O.Ms.No.53 TR&B of 13-08-2025) carries no electric band to fall back to, so unless the state publishes, this row goes unverified on 01-01-2027 and Hyderabad and Warangal correctly stop showing an electric on-road figure rather than show a guessed one. PREVIOUS FINDING, 2026-11-08, window unchanged and no successor published, 53 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing: the most specific reading remains a proposal prepared and not approved, and the newest dated check any publisher offers is one that says it looked for an extension of G.O.Ms.No.41 on 29-10-2026 and found none. No department document was reachable this run: every state transport host the fetcher tried answered a connect timeout or ENOTFOUND from a runner outside India, so this renewal rests on search alone and does not claim otherwise. PREVIOUS FINDING, 2026-11-03, window unchanged and no successor published. Searched that run for anything replacing G.O.Ms.No.41 of 16-11-2024 beyond 31-12-2026 and found nothing newer than the five runs before it: the most specific reading is that as of August 2026 the Transport Department was preparing a proposal to extend the concession and no extension had been approved, which is a report of an intention rather than an instrument. One aggregator table carries a 'valid till 31 Dec 2027' line that on inspection belongs to other states, not to this one, and is not evidence of an extension here. The rate schedule itself, G.O.Ms.No.53 TR&B of 13-08-2025, was read in full on 2026-10-28 and contains no electric band and no electric exemption at all, so it is not a readable fallback for 01-01-2027: what an electric car pays the day this window closes is still unpublished. PREVIOUS FINDING, Renewed 2026-10-28 against the RATE SCHEDULE itself, which is the one document of this state nobody here had ever opened, and the successor is still unpublished. G.O.Ms.No.53 TR&B of 13-08-2025 was read in full (fetched through docs/qa/maker-pages at 10:48 UTC that morning) and it substitutes the Third, Sixth and Seventh Schedules with effect from 14-08-2025. What it says about THIS row is a negative worth recording: the substituted Sixth Schedule taxes three and four wheeler non-transport motor vehicles as a single class with no fuel distinction of any kind, so it contains no electric band and no electric exemption, and it is therefore NOT the instrument an electric car falls back to in a readable way on 01-01-2027. The ordinary band for the price would be the arithmetic, but nothing in this schedule says the exemption's end puts an electric car there, and that is precisely the question. A search the same day for a successor or extension returned what the last five runs got: G.O.Ms.No.41 of 16-11-2024 ending 31-12-2026 and nothing after it. One aggregator still prints the superseded 5,000-vehicle cap as though it were live, which is the 2021 order and is wrong, so it is not evidence of anything. PREVIOUS FINDING, 2026-10-23, against TWO MORE DEPARTMENT DOCUMENTS, and the shape of the risk is now known even though the successor still is not. FIRST, GO.MS.No.12 of 02-02-2021, the order that first exempted electric road tax here, read in full from the department's own PDF (fetched 2026-10-18 15:15 UTC through docs/qa/maker-pages, the link itself sighted on the notifications list). It answers what sources.ts asked of it: the exemption carries NO end date of its own and is instead CAPPED BY VEHICLE COUNT, 100 percent of road tax and the registration fee for the first 5,000 electric 4-wheeler PRIVATE cars purchased and registered in the state, under section 9(1) of the TSMVT Act 1963 and notified in the Telangana Gazette of 02-02-2021. So this state has written its electric concession as a cap before, which is a shape no field on this row could express and a risk no run had recorded. SECOND, that cap is not what binds today: reporting on G.O.Ms.No.41 of 16-11-2024 states plainly that the 2024 order REMOVED the vehicle-count caps and put the date window this row holds in their place, exempting electric vehicles registered up to 31-12-2026 regardless of quantity. The cap is therefore history, our zero stands, and the 2021 order must NOT be read as the current instrument. THIRD, the department's own tax-exemptions page (fetched 2026-10-18 15:15 UTC), which sources.ts has called the most time-critical document in this file since August, turns out to answer neither question: it is a legacy page carrying only G.O.Ms.No.82 of 17-4-1993, exempting vehicles operated with battery, compressed natural gas or solar energy from tax for five years from registration, with no mention of the 2021 order, the 2024 order or any 2026 window. It did raise a separate question about CNG, recorded in this state's caveats and in the run report for 2026-10-23. The question this row still cannot answer is unchanged: what does Telangana charge an electric car registered on or after 01-01-2027? PREVIOUS FINDING, 2026-10-18, against the department's own page rather than a search. Its taxation notifications index (transport.telangana.gov.in/html/taxation-notifications.html, fetched 2026-10-18 09:03 UTC through docs/qa/maker-pages) lists nothing dated after G.O.Ms.No.53 of 13-08-2025 and nothing extending or replacing the electric exemption past 31-12-2026. READ THAT WITH ITS LIMIT: the same index jumps from February 2021 to August 2025 with nothing in between, so it does not list G.O.Ms.No.41 of 16-11-2024 either, the very order our exemption rests on. An index that skips four years cannot prove a successor does not exist, so this is a stronger absence than a search and still not proof. It also narrows the next read to two documents on the same site, both now in sources.ts: the department's tax-exemptions page, and GO.MS.No.12 of 02-02-2021, the order that first exempted road tax and the registration fee for new electric vehicles, whose PDF this index links. Searches on the same day returned what the last four runs got: G.O.Ms.No.41 ending 31-12-2026 and nothing after it. The question is unchanged: what does Telangana charge an electric car registered on or after 01-01-2027?"
+        },
         "confidence": "reported",
         "citation": {
-          "ref": "G.O.Ms.No.41 TR&B dated 16-11-2024: 100% road tax and registration fee exemption for EVs registered up to 31-12-2026; GO PDF not sighted"
+          "ref": "G.O.Ms.No.41 TR&B dated 16-11-2024: 100% road tax and registration fee exemption for EVs registered up to 31-12-2026; GO PDF not sighted. Its PREDECESSOR has been sighted, which is new on 2026-10-23 and matters for what it rules out: GO.MS.No.12 of 02-02-2021 (transport.telangana.gov.in/pdf_uploads/GO%20MS%20No%20121612273174.pdf, read through docs/qa/maker-pages) granted the same 100% waiver with NO end date but capped at the first 5,000 electric 4-wheeler private cars, and reporting on the 2024 order says that order removed the caps and put this date in their place. So the cap is not the live constraint and the date is, which is why it is this field that counts down"
         },
         "note": "This window closes 31 December 2026; the rule needs re-verification before then."
       },
-      "verifiedOn": "2026-08-07",
+      "verifiedOn": "2026-10-28",
       "caveats": [
-        "Figures are for an individual's first vehicle; a second personal vehicle pays 2 points more and company-owned cars pay the higher Seventh Schedule rates."
-      ]
+        "Figures are for an individual's first vehicle; a second personal vehicle pays 2 points more and company-owned cars pay the higher Seventh Schedule rates.",
+        "The Rs 5,000 road safety cess, charged once when a new vehicle is registered, is included for every car here. Telangana waives road tax and the registration fee on an electric car bought before 2027, and nothing published says whether that waiver covers this cess too, so an electric buyer may pay Rs 5,000 less than we show.",
+        "The state's own tax exemptions page still carries a 1993 order exempting battery, CNG and solar vehicles from tax for five years, and nothing we can read says whether it reaches a new CNG car today. Telangana's rate schedule, which we have now read, charges every fuel the same, so that is what we charge a CNG car; if the old order still applies, a CNG buyer pays less than this."
+      ],
+      "url": "https://variantwise.com/in/road-tax/telangana?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "west-bengal",
@@ -507,15 +550,16 @@
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "exempt",
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Kolkata breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Their RTO line runs Rs 5,000 to Rs 50,000 with no relationship to price (raw 0.38% to 1.96%, fitted slope 0.39% over the six above Rs 21 lakh), so an exemption appears to be in force. West Bengal's exemption has historically run in one-year windows and no current notification was read, so the END DATE is unknown",
+          "ref": "Withdrawn 2026-10-13. The withdrawn zero was derived 2026-08-07 from CarWale's Kolkata breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr, whose RTO line runs Rs 5,000 to Rs 50,000 with no relationship to price (fitted slope 0.39% over the six above Rs 21 lakh), so no ad-valorem tax was charged on the day it was measured. That exemption is an incentive of a scheme with a term, and the term is reported to have ended before the measurement: readings of 31-03-2026 and of 31-03-2024 both circulate, one published calculator says the state offers no blanket electric exemption, and no extension or successor is reported. Press and aggregator material only, disagreeing with itself about what a buyer pays today, so no replacement rate is encoded",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-kolkata/"
         }
       },
       "verifiedOn": "2026-08-07",
-      "caveats": []
+      "caveats": [],
+      "url": "https://variantwise.com/in/road-tax/west-bengal?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "rajasthan",
@@ -584,7 +628,8 @@
         }
       },
       "verifiedOn": "2026-08-07",
-      "caveats": []
+      "caveats": [],
+      "url": "https://variantwise.com/in/road-tax/rajasthan?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "haryana",
@@ -633,7 +678,8 @@
         }
       },
       "verifiedOn": "2024-02-24",
-      "caveats": []
+      "caveats": [],
+      "url": "https://variantwise.com/in/road-tax/haryana?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "uttar-pradesh",
@@ -684,7 +730,8 @@
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Uttar Pradesh's rates here are derived from published on-road prices rather than read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/uttar-pradesh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "madhya-pradesh",
@@ -744,7 +791,8 @@
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Madhya Pradesh's rates here are derived from published on-road prices rather than read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/madhya-pradesh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "bihar",
@@ -800,7 +848,8 @@
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Bihar's rates here are derived from published on-road prices rather than read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/bihar?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "gujarat",
@@ -845,23 +894,18 @@
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "slabs",
-        "slabs": [
-          {
-            "pct": 1.5
-          }
-        ],
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Ahmedabad breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Eleven observations between 0.98% and 1.59%; fitted slope 1.37% over the nine above Rs 13.89 lakh. The charge scales with price, so it is a rate and not a fixed fee. NOT read from any Gujarat electric-vehicle instrument, and KNOWN SUSPECT since 2026-09-28: these observations sit on the 1 percent concessional rate of the 2025-26 budget, which is reported to have expired on 31-03-2026, four months before the measurement",
-          "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-ahmedabad/"
-        },
-        "note": "Gujarat's electric car tax is changing and this figure may not be today's. The 1 percent concession is reported to have ended on 31 March 2026, and a new state policy reported in August is said to waive the tax entirely, neither of which we have been able to read. So this is the last figure we could measure rather than a rate we can show you the rule for. Ask your dealer or RTO to confirm it in writing before you buy."
+          "ref": "Withdrawn 2026-10-03. The withdrawn 1.5% was fitted 2026-08-07 from CarWale's Ahmedabad breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr, eleven observations between 0.98% and 1.59%. Those sit on the 1 percent concessional motor vehicle tax of Gujarat's 2025-26 budget, which is reported to have expired on 31-03-2026, four months before the measurement. Two incompatible successors are reported and neither instrument has been read by any run: that the concession lapsed to the ordinary 6 percent, and that the Green Mobility Policy 2026 reported published on 19-08-2026 waives motor vehicle tax entirely. Press reporting only, disagreeing with itself on what a buyer pays today, so no replacement rate is encoded",
+          "url": "https://www.downtoearth.org.in/energy/india-on-e-wheels-gujarat-green-mobility-policy-targets-evs-ethanol-and-hydrogen-vehicles"
+        }
       },
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Gujarat charges more again for a car registered to a company; the figures here are for an individual buying their own car."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/gujarat?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "punjab",
@@ -903,16 +947,24 @@
       "flatCharges": [],
       "ev": {
         "treatment": "exempt",
+        "validUntil": "2027-02-20",
+        "lapseAcknowledged": {
+          "checkedOn": "2026-12-08",
+          "recheckBy": "2026-12-22",
+          "finding": "Encoded 2026-12-08, 74 days from the lapse, and this is the first check rather than a renewal. The window itself is the finding: the Punjab Electric Vehicle Policy 2022 was notified vide No. 10/43/2018-2T2(PF2022)/330 dated 21-02-2023 and ran to 20-02-2026, and No. 10/43/2018-2T2(PF-2022)/102 dated 19-02-2026 extended it one year to 20-02-2027. NO SUCCESSOR IS PUBLISHED. A search aimed straight at one found no notification of a Punjab electric vehicle policy beyond 20-02-2027: one aggregator page is titled for a 'Punjab EV Policy 2026' and carries nothing dated past this window, and a state guide still prints the exemption as 'reported till Feb 2027, not officially confirmed'. So what an electric car registered in Punjab on 21-02-2027 pays is unpublished, and the derived petrol bands on this file (8.5/7.5/8.5 percent) are not a readable fallback: nothing says the policy's end puts an electric car in them, which is precisely the question. WHAT WAS LOOKED AT AND NOT READ: transport.punjab.gov.in recorded a connect timeout at 04:43 UTC today, so no Punjab instrument has ever been read for this row. WHO SAYS 20-02-2027, by name, because a source described and not identified is no source: Simpliance (simpliance.in, both notifications listed, text behind a login), TeamLease RegTech (teamleaseregtech.com/updates/article/53012, the chain with both numbers and dates), evtrucktrade.com/rules.html (the end date, no notification cited) and Invest Punjab (investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf, the clause tying road tax to the policy period). Every one of them is a SEARCH SNIPPET: nothing was opened, because this container's egress is blocked at its proxy. Two addresses are requested, punjabtransport.org/Impnotifications.aspx (the department's own notifications index, NEW, never tried before today) and that Invest Punjab document. ONE READING THAT POINTS THE OTHER WAY AND DOES NOT BRING THE ROW DOWN: a 2023 report of the cabinet approval describes the policy as incentivising buyers 'by up to 15 per cent in road tax', and one buyer guide says it could not verify a 100 percent exemption against an official notification. The first is a pre-notification report of an intention and the second is a hedge, which under playbook rule 2's direction test is an unknown rather than an assertion that Punjab taxes an electric car today, against twelve Amritsar breakdowns measured in the state at a fitted slope of 0.40 percent."
+        },
         "confidence": "reported",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Amritsar breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Their RTO line runs Rs 5,000 to Rs 50,000, fitted slope 0.40% with Rs 3,273 fixed, so Punjab appears to levy no road tax on electric cars. NOT read from any Punjab instrument",
+          "ref": "Derived 2026-08-07 from CarWale's Amritsar breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Their RTO line runs Rs 5,000 to Rs 50,000, fitted slope 0.40% with Rs 3,273 fixed, so Punjab appears to levy no road tax on electric cars. NOT read from any Punjab instrument. THE WINDOW, added 2026-12-08 and the reason this row now counts down: the exemption is an incentive of the Punjab Electric Vehicle Policy 2022, notified vide No. 10/43/2018-2T2(PF2022)/330 dated 21-02-2023 and valid up to 20-02-2026, extended for one year to 20-02-2027 by No. 10/43/2018-2T2(PF-2022)/102 dated 19-02-2026. A separate notification, 10/43/2018-2T2/108, is described as extending the motor vehicle tax exemption on registered electric vehicles by a further one year. WHO SAYS SO, named rather than described: Simpliance and TeamLease RegTech, two Indian compliance publishers, both list that chain of notifications; a state-by-state electric vehicle guide gives 20-02-2027 on its own; and the state's own Invest Punjab compilation of sectoral policies says road tax on a registered electric vehicle is exempt for the policy period. Not one of those pages has been opened from here, only the search results that quote them, and no Punjab notification has ever been read for this row, which is why this stays `reported`. Their addresses are in data/road-tax/sources.ts under punjab-transport-tax and punjab-sectoral-policies-2026",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-amritsar/"
-        }
+        },
+        "note": "Electric cars pay no road tax here, but published price breakdowns still show a charge that grows with the price of the car, and on the dearest cars it runs to tens of thousands of rupees. We have not read Punjab's own schedule, so we cannot say how much of that is tax and how much is registration and plates, which this total already prices. It is not in this total, so your dealer's figure may be higher."
       },
       "verifiedOn": "2026-08-07",
       "caveats": [
         "Punjab's rates here are derived from published on-road prices rather than read from the state's own schedule, and Ludhiana appears to add a local charge below Rs 14 lakh that these figures do not include."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/punjab?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "kerala",
@@ -991,7 +1043,8 @@
         "note": "Battery-rental EVs (battery leased separately) pay 10% regardless of value; not modelled. Kerala is also reported to have revised its electric rates in the 2026 Finance Act, which we have not been able to read yet, so this tax line is the last figure we could verify rather than today's. Confirm it with your dealer, especially above Rs 40 lakh, where the reported change is upward."
       },
       "verifiedOn": "2026-08-07",
-      "caveats": []
+      "caveats": [],
+      "url": "https://variantwise.com/in/road-tax/kerala?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "andhra-pradesh",
@@ -1041,19 +1094,21 @@
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Visakhapatnam breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr. Fitted slope 0.00% with a Rs 3,000 fixed component and zero residual across all 26, which is an exemption plus a flat charge rather than a rate. NOT read from any Andhra Pradesh instrument",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-visakhapatnam"
-        }
+        },
+        "note": "Electric cars pay no road tax here, but published price breakdowns still add a fixed charge of about Rs 3,000, and we have not read Andhra Pradesh's own schedule to see what it is. It is not in this total, so your dealer's figure may be about that much higher."
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Andhra Pradesh's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/andhra-pradesh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "arunachal-pradesh",
       "name": "Arunachal Pradesh",
       "code": "AR",
       "base": "ex-showroom",
-      "baseNote": "Both derivations are against the ex-showroom price, so that is the base this reproduces. The statutory base has not been read.",
+      "baseNote": "The Act taxes the 'original cost price' and does not define it where it was read, so that term is reproduced here against the ex-showroom price. The derivation this replaced was fitted to ex-showroom figures and returned the Act's own percentages, which is the only evidence on file that the two agree in practice.",
       "kind": "one-time",
       "rules": [
         {
@@ -1066,42 +1121,55 @@
           ],
           "slabs": [
             {
-              "uptoRs": 500000,
+              "uptoRs": 300000,
               "pct": 2.5
             },
             {
-              "uptoRs": 1500000,
+              "uptoRs": 500000,
+              "pct": 2.7
+            },
+            {
+              "uptoRs": 1000000,
               "pct": 3
             },
             {
-              "uptoRs": 2000000,
+              "uptoRs": 1500000,
+              "pct": 3.5
+            },
+            {
+              "uptoRs": 1800000,
               "pct": 4
             },
             {
-              "pct": 6
+              "uptoRs": 2000000,
+              "pct": 4.5
+            },
+            {
+              "pct": 6.5
             }
           ],
-          "confidence": "reported",
+          "confidence": "primary",
           "citation": {
-            "ref": "Derived 2026-08-09 from two independent sources. CarDekho Itanagar, exactly 2.50% (6 cars to Rs 5.00L), 3.00% (Rs 5.32L to 7.80L), 4.00% (Rs 15.50L to 19.91L), 6.00% (23 cars Rs 20.22L to 48.69L), no fixed component. CarWale Itanagar fits 2.95%, 3.44% (8 cars), 4.00% (4 cars) and 5.38% (5 cars). The 3 to 4 percent boundary was placed at Rs 15L by refetching that range with four different models. NOT read from any Arunachal Pradesh notification",
-            "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-itanagar"
+            "ref": "Arunachal Pradesh Motor Vehicles Taxation Act 1984 (Act 5 of 1984), the Schedule as substituted by section 2 of the Arunachal Pradesh Motor Vehicles Taxation (Amendment) Act 2006 (Act 13 of 2006, assented 06-12-2006, in force at once), Part I.A new personalised four wheeler vehicles, one time tax for 15 years on original cost price: up to Rs 3L 2.5%, above Rs 3 to 5L 2.70%, above Rs 5 to 10L 3%, above Rs 10 to 15L 3.5%, above Rs 15 to 18L 4%, above Rs 18 to 20L 4.5%, above Rs 20L 6.5%. Read 2026-11-18 from two reproductions of the Act carrying identical text, legitquest and a PRS Legislative Research file whose index names 13 of 2006 as the latest amendment appended to this statute. This REPLACES the derivation of 2026-08-09, which fitted 2.5% to Rs 5L, 3% to Rs 15L, 4% to Rs 20L and 6% above to CarDekho and CarWale Itanagar totals: four of the Act's seven bands were understated by it. Three current publishers print these seven bands, which is what there is on the schedule still being in force; the consolidated text on India Code was not reached",
+            "url": "https://www.legitquest.com/act/the-arunachal-pradesh-motor-vehicles-taxation-amendment-act-2006/1D24"
           }
         }
       ],
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "exempt",
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-09 from CarDekho's Itanagar breakdowns across every electric model in the catalogue: 24 observations from Rs 4.99L to Rs 1.30Cr, every one carrying an identical flat charge, so the levy is not ad valorem. CarWale's Itanagar figures agree on the shape, fitting a 0.39% slope on a Rs 4,163 intercept over nine cars, but disagree on the amount, so no charge is added. Controlled against five states whose electric rules are already on file, which returned their own distinct values rather than this one. NOT read from any Arunachal Pradesh instrument",
-          "url": "https://www.cardekho.com/tata/nexon-ev/price-in-itanagar"
+          "ref": "Withdrawn 2026-11-18. The Schedule substituted by Act 13 of 2006, read the same day, taxes new personalised four wheelers on original cost price with no fuel distinction and carries no electric band or exclusion, so an electric car is chargeable under it unless a notification exempts it, and none has been found in either direction on 2026-08-09, 2026-10-18 or 2026-11-18. The Arunachal Pradesh Electric Vehicle Policy 2021 that such a waiver would sit under is recorded by the Bureau of Energy Efficiency as a draft. The withdrawn zero was derived 2026-08-09 from CarDekho's Itanagar breakdowns, 24 observations each carrying one flat charge regardless of price; that same source, city and day is now shown wrong about this state's petrol slabs in four of seven bands against the Act, so it no longer outranks the instrument on whether an electric car is taxed",
+          "url": "https://www.legitquest.com/act/the-arunachal-pradesh-motor-vehicles-taxation-amendment-act-2006/1D24"
         }
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
-        "Arunachal Pradesh's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+        "Arunachal Pradesh's rates come from the state's own Act, the one time tax schedule substituted in 2006. The Act taxes what it calls the original cost price, and we apply it to the ex-showroom price, so your dealer's figure may differ a little."
+      ],
+      "url": "https://variantwise.com/in/road-tax/arunachal-pradesh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "assam",
@@ -1166,7 +1234,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Assam's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/assam?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "chhattisgarh",
@@ -1214,7 +1283,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Chhattisgarh's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/chhattisgarh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "goa",
@@ -1264,7 +1334,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Goa's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/goa?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "jharkhand",
@@ -1320,7 +1391,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Jharkhand's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/jharkhand?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "meghalaya",
@@ -1361,24 +1433,25 @@
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "exempt",
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-09 from CarDekho's Shillong breakdowns across every electric model in the catalogue: 90 observations from Rs 4.99L to Rs 1.30Cr, every one carrying an identical flat charge, so the levy is not ad valorem. CarWale's Shillong figures agree on the shape, fitting a 0.39% slope on a Rs 4,163 intercept over nine cars, but disagree on the amount, so no charge is added. Controlled against five states whose electric rules are already on file, which returned their own distinct values rather than this one. NOT read from any Meghalaya instrument",
-          "url": "https://www.cardekho.com/tata/nexon-ev/price-in-shillong"
+          "ref": "Withdrawn 2026-10-13. The withdrawn zero was derived 2026-08-09 from CarDekho's Shillong breakdowns across every electric model in the catalogue: 90 observations from Rs 4.99L to Rs 1.30Cr, every one carrying an identical flat charge, so the levy was not ad valorem on the day it was measured. The notification behind it, dated 04-03-2022 under the Meghalaya Electric Vehicle Policy 2021, is recorded by a compliance tracker as in force only till 31-03-2026, four months before that measurement, and secondary guides now say standard rates apply. A Meghalaya Electric Vehicle Policy 2026 is reported approved with a registration-fee waiver, which is not a road tax waiver, and no notification under it has been read",
+          "url": "https://compfie.aparajitha.com/notification-regarding-exemption-of-road-tax-for-electric-vehicles-under-provisions-of-the-meghalaya-electric-vehicle-policy-2021-with-immediate-effect-till-31-03-2026dated-04-03-2022-govt/"
         }
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Meghalaya's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/meghalaya?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "mizoram",
       "name": "Mizoram",
       "code": "MZ",
-      "base": "ex-showroom",
-      "baseNote": "Both derivations are against the ex-showroom price, so that is the base this reproduces. The statutory base has not been read.",
+      "base": "cost-price",
+      "baseNote": "The statute charges on the cost of the vehicle EXCLUSIVE of GST (Schedule II(A), Act 13 of 2019, read 2026-11-28), and the schedule it was added to says the same thing in its own decade's words, '6% of the cost of the vehicle before VAT' (Schedule II as substituted by Act 6 of 2016, read 2026-12-03). We apply the rate to the ex-showroom price, which includes GST, so the tax computed here is above what the schedule levies. The rule's note says so to the reader.",
       "kind": "one-time",
       "rules": [
         {
@@ -1396,25 +1469,27 @@
           ],
           "confidence": "reported",
           "citation": {
-            "ref": "Derived 2026-08-09 from two independent sources. CarDekho Aizawl, every observation at exactly 6.00% of ex-showroom with no band boundary and no fixed component, verified by refetching Rs 8L to Rs 26L with four separate models after one returned a flat 10.00% fallback. CarWale Aizawl fits 6.45% across 18 cars, but serves that city's figures identically to another state's, so it corroborates the level only. NOT read from any Mizoram notification",
+            "ref": "Derived 2026-08-09 from CarDekho Aizawl, every observation at exactly 6.00% of ex-showroom with no band boundary and no fixed component; CarWale Aizawl fits 6.45% across 18 cars and corroborates the level only. The RATE is corroborated by Schedule II(A) of the Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019 (Act 13 of 2019), read 2026-11-28 from Mizoram Gazette Ex-350/2019: 6% in one instalment for 15 years, but charged on the cost of the vehicle EXCLUSIVE of GST, a smaller base than the ex-showroom price used here. CORROBORATED A SECOND TIME 2026-12-03 by Schedule II as substituted by section 6 of the Mizoram Motor Vehicles Taxation (Amendment) Act 2016 (Act 6 of 2016, Gazette Ex-336/2016), whose one-time option for a new non-transport four wheeler is '6% of the cost of the vehicle before VAT for 15 years': the same rate on the same kind of base, enacted three years earlier, which matters because none of this Act's amendments has a sighted commencement notification. The statutory base is net of the indirect tax on both readings, and the shape is FLAT on both, with no price band anywhere, which is what this derived rule reproduces",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-aizawl"
-          }
+          },
+          "note": "Mizoram's own schedule charges this 6 percent on the car's price before GST, the tax that sits inside the price you see, and we apply it to the full ex-showroom price, so the figure here is above what the schedule prescribes. What is collected at the counter may follow either price: the published Aizawl breakdowns we measured use the full one. Confirm the tax with your dealer."
         }
       ],
       "surchargesOnTax": [],
       "flatCharges": [],
       "ev": {
-        "treatment": "exempt",
-        "confidence": "reported",
+        "treatment": "unverified",
+        "confidence": "unverified",
         "citation": {
-          "ref": "Derived 2026-08-09 from CarDekho's Aizawl breakdowns across every electric model in the catalogue: 64 observations from Rs 4.99L to Rs 1.30Cr, every one carrying an identical flat charge, so the levy is not ad valorem. CarWale's Aizawl figures agree on the shape, fitting a 0.39% slope on a Rs 4,163 intercept over nine cars, but disagree on the amount, so no charge is added. Controlled against five states whose electric rules are already on file, which returned their own distinct values rather than this one. NOT read from any Mizoram instrument",
-          "url": "https://www.cardekho.com/tata/nexon-ev/price-in-aizawl"
+          "ref": "WITHDRAWN 2026-11-28 on the state's own statute. Schedule II(A) of the Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019, read from Mizoram Gazette Ex-350/2019, levies lifetime road tax on all brand new motorised non-transport vehicles with no electric provision, no exemption and no mention of a battery vehicle, so the one instrument ever cited for an exemption here does not contain it. CONFIRMED ON THE EXEMPTION POWER ITSELF 2026-12-03: section 9 of the principal Act, read from Mizoram Gazette Ex-233/96 of 23-05-1996 carrying the Mizoram Motor Vehicles (Taxation) Act 1996 (Act 5 of 1996) entire, lets the Government exempt a class of vehicle by notification at 9(1)(a)(ii) but caps a non-government exemption at 'certain periods not exceeding six months' at 9(2) and requires it to be notified in the official Gazette, so a standing open-ended electric waiver cannot lawfully exist here and no gazetted six-month exemption has ever been sighted. The withdrawn figure was derived 2026-08-09 from 64 CarDekho Aizawl observations, Rs 4.99L to Rs 1.30Cr, each an identical flat charge with no ad-valorem component; that sample stands as evidence of practice and is kept for the next run, but it is not an instrument",
+          "url": "https://mizoramassembly.in/storage/gazettes/February2021/3IaFWidzNQqh905tK3CP.pdf"
         }
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
-        "Mizoram's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+        "Mizoram's tax here is derived from published price breakdowns rather than read from the state's own schedule. The schedule gives the same 6 percent but charges it on the price before GST, and we apply it to the full ex-showroom price, so the figure here is above what the schedule prescribes. The breakdowns we measured use the full price, so treat this as indicative and confirm it with your dealer."
+      ],
+      "url": "https://variantwise.com/in/road-tax/mizoram?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "odisha",
@@ -1456,16 +1531,24 @@
       "flatCharges": [],
       "ev": {
         "treatment": "exempt",
+        "validUntil": "2026-12-31",
+        "lapseAcknowledged": {
+          "checkedOn": "2026-12-08",
+          "recheckBy": "2026-12-22",
+          "finding": "Renewed 2026-12-08, window unchanged, 23 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 774,477 bytes at 04:48 UTC, it is live (its newest entry is still the advertisement for the temporary permit committee meeting of 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last two runs read, and the DRAFT Ev POLICY 2025 is still listed as a DRAFT, now three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. NOTHING ON THE INDEX MOVED SINCE 2026-12-03, which is the useful part of reading it twice five days apart. Neither failed route to the EV Policy 2021 was retried and both reasons are recorded rather than guessed: greenenergyinvest.odisha.gov.in is a connect timeout, the geographic signature, and the coezet.iitm.ac.in copy answered 200 with that host's own site shell, a soft 404, and is struck. The position is unchanged: what an electric car registered here on 01-01-2027 pays is unpublished, and the derived bands on this file were fitted to petrol and diesel totals and say nothing about an electric car, so Bhubaneswar, Cuttack and Rourkela stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-03, window unchanged, 28 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 773,077 bytes at 06:03 UTC, it is live (its newest entry is an advertisement for a permit committee meeting to be held on 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last run read, and the DRAFT Ev POLICY 2025 is still listed as a draft, now fifteen months after its memo and three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. BOTH NEW ROUTES TO THE EV POLICY 2021 FAILED, and in different ways worth recording separately: greenenergyinvest.odisha.gov.in recorded a connect timeout at 06:03 UTC, the geographic signature this lane reads as the state rather than the address, while coezet.iitm.ac.in answered 200 with 17,672 bytes that are NOT the policy at all but the host's own site shell, title 'CoEZET | Centre of Excellence for Zero Emission Trucking'. That is a soft 404: a 200 with no document in it, which is exactly what a lookingFor exists to catch, and it is why a status code is never the test. ct.odisha.gov.in timed out again on both its paths, the fourth run running. So the instrument this row reproduces is still unread and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-28, window unchanged, 33 days from the lapse, and the department's own live index was read again this morning: odishatransport.gov.in answered 200 with 690 KB at 04:46 UTC, its newest entries run to 27-11-2026, and it still holds no extension beyond 31-12-2026 and no successor in force. The newest notification of any kind on it is a bus fare notification of 12-11-2026; the DRAFT EV POLICY 2025 is still listed as a draft, fifteen months after its memo. The instrument this row reproduces, the EV Policy 2021 as amended 2023, was requested again on ct.odisha.gov.in and that host recorded a connect timeout for the third run running (04:47 UTC), which this lane reads as the state's geography rather than a wrong address. So nothing moved and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-23, window unchanged, and THE DRAFT SUCCESSOR HAS BEEN READ WHOLE: it would not tell us what an electric car pays. The Commerce and Transport Department's draft Odisha Electric Vehicle Policy 2025, memo of 09-09-2025, fetched 2026-11-18 15:40 UTC from the department portal and read in full (12 pages), mentions tax exactly three times in its own text, and the only operative one is a single bullet in section 6, Implementation Verticals: 'Tax and Fee Waivers: Provide exemptions on road tax and registration fees.' No percentage, no cap, no eligibility test and no term. Its section 4 makes it valid from the date of NOTIFICATION to 31-12-2030, and section 5 puts the Operational Guidelines a month after notification, so even once notified this document sets no rate: the guidelines or a taxation notification would. Nothing is encoded on a draft and nothing moved. Three things it does settle. It records the 2021 policy's own period as four years ending 31-08-2025, which corroborates that every date since has been an extension rather than the original term. It is a CONSULTATION document, inviting suggestions within thirty days of Odisha Gazette publication, and it was still listed as DRAFT on the portal index 14 months later, which argues against it being notified before 31-12-2026. And it carries NO graded road tax concession anywhere, so the publisher report that this state is considering a graded concession in place of the flat waiver is not corroborated by the draft it would have to sit in. The portal index was refetched 2026-11-23 04:46 UTC, 200 with 688 KB, live to 20-11-2026, and still holds no extension beyond 31-12-2026 and no successor in force. ct.odisha.gov.in recorded a connect timeout again, the geographic signature rather than a wrong name, and searching returned nothing beyond 31-12-2026. NEW ROUTE FILED: searching found the EV Policy 2021 as amended 2023 published on ct.odisha.gov.in itself, which is the instrument this row's exemption is an incentive of and has never been read; it is requested, with the caveat that the host has timed out on every fetch so far. PREVIOUS FINDING, Renewed 2026-11-18, window unchanged, and for the first time this state's own portal has been read. odishatransport.gov.in answered 200 with 686 KB on 2026-11-15 16:32 UTC through docs/qa/maker-pages, which confirms the address found on 2026-11-13 is the right one after twenty-six days of ENOTFOUND against a name that was not. The second address, ct.odisha.gov.in, recorded a connect timeout at 04:45 UTC on 2026-11-18, which is the geographic signature rather than a wrong name, so it stays and is retried. WHAT THE PORTAL HOLDS, AND WHAT IT DOES NOT: its notification index carries no extension beyond 31-12-2026 and no successor policy in force, so nothing moves. It does carry a DRAFT Ev POLICY, 2025 at Application/uploadDocuments/Notification/Rules_1758113623.PDF, which is the first sighting of the successor this row has been waiting for, and it is now requested. A draft is not encodable and nothing is recorded on it, but it is the document that will say what an electric car pays from 01-01-2027, and one publisher reports the state considering a graded concession in place of the present flat waiver, which is the shape such a draft would carry. Searching again this run returned nothing beyond 31-12-2026. PREVIOUS FINDING, Renewed 2026-11-13, window unchanged, notification still unread, and the address failed for the twenty-sixth consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last six runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, with the 100 percent road tax and registration waiver continuing inside it, and no publisher reporting a further extension or a successor. One explainer sets out this state's habit in a line worth keeping: 31-03-2026, then 30-06-2026, then 30-09-2026, then 31-12-2026, so another short extension is the likeliest outcome and none of it is encodable until one is published. THE ADDRESS IS FOUND, and it is the one piece of this state's problem that moved today. transport.odisha.gov.in, the name this file has retried daily for twenty-six days, is simply not the department's: a search by the department's own name returned two live government domains carrying its documents, ct.odisha.gov.in for the Commerce and Transport Department itself and odishatransport.gov.in for the notification PDFs, and neither is that one. Both are now in sources.ts and the dead name is retired. That does not move this row, because no document has been read yet and nothing is encoded on an address; what it means is that the next run has a route for the first time, and the 03-10-2026 notification it has been quoting publishers for may finally be readable. PREVIOUS FINDING, 2026-11-08, window unchanged, notification still unread, and the address failed for the twenty-first consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last five runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most publishers. One guide dissents on the earlier step, giving a June 2026 notification running to 30-09-2026, which the October notification supersedes and which again shows their history is unreliable. No publisher reports a further extension, a successor policy, or what an electric car pays from 01-01-2027. ADDRESS STILL WANTED, and twenty-one days of ENOTFOUND is long past this lane's own threshold for disbelieving an address rather than retrying it. PREVIOUS FINDING, 2026-11-03, window unchanged, notification still unread, and the address failed again. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` on the daily retry of 2026-11-03 12:18 UTC, which is now sixteen consecutive days of a name that does not resolve, against the connection timeouts five other state hosts return. A search this run for an extension beyond 31-12-2026 returned ten publishers on the same substance and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most, 04-10-2026 and 05-10-2026 by others. One guide says plainly that a further extension is possible but unannounced. Publishers also disagree about the EARLIER steps, one giving a December 2025 notification running to 31-03-2026 and another calling this the third extension after 31-03 and 30-09-2026, which does not matter for the current window but does mean their history is not reliable. ADDRESS STILL WANTED, not another retry. PREVIOUS FINDING, Renewed 2026-10-28, window unchanged, notification still unread, and the address is now failing in the way that says the address is wrong. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` again on the daily retry of 2026-10-28 10:47 UTC, making it ten consecutive days of a name that does not resolve, against the connection timeouts that five other state hosts return. A search this run for a further extension or a successor returned nine publishers on the same substance as the last four runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one, with the 100 percent road tax and registration waiver continuing inside it. One aggregator still prints the superseded 30-09-2026 window. NEXT ADDRESS TO TRY: this department publishes as Commerce and Transport, and the working domain for it has not been established; a run with any reachable Odisha gazette address should file it, because ten days of ENOTFOUND is this lane's own signal to stop believing the address rather than to keep retrying it. PREVIOUS FINDING, 2026-10-23, the first run where the failure had a CAUSE rather than two words. transport.odisha.gov.in was retried daily through docs/qa/maker-pages and recorded `fetch failed: ENOTFOUND` on all eight attempts between 2026-10-18 15:14 and 2026-10-23 11:44 UTC. ENOTFOUND is a name that does not resolve, which is a different finding from the connection timeouts five other state hosts return: it points at our address at least as much as at the state, and a search on 2026-10-23 for the department's own current domain returned nothing to replace it with. So the address stays and is not yet believed. Searching returned the same substance as the last three runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026 by a notification dated 03-10-2026, with the 100 percent road tax and registration waiver continuing inside it. One current roundup still prints the 30-09-2026 window, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-18: window confirmed again and the notification still unread. The fetch failed to connect on 2026-10-18 09:03 UTC, which is a fact about a runner outside India until a status says otherwise, not about the state. Searches that day returned the same four or five publishers on the same substance: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one. One older page still prints a 30-09-2026 window from a June notification, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-13: a fifth publisher met while searching other states agreed on the date and the substance. A fifth publisher, met while searching other states, independently reports the Commerce and Transport Department extending the EV Policy 2021 to 31-12-2026 by a notification dated 03-10-2026, keeping the 100 percent road tax and registration exemption; that agrees with the four read on 2026-10-08 on both the date and the substance. Still nothing on what an electric car registered on or after 01-01-2027 pays, and the notification itself has still not been read. This state extends in short steps, so the next run should expect another extension rather than a lapse, and must still encode only what it can cite."
+        },
         "confidence": "reported",
         "citation": {
-          "ref": "Derived 2026-08-09 from CarDekho's Bhubaneswar breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr. Fitted slope 0.00% with a Rs 2,000 fixed component and zero residual across all 26, which is an exemption plus a flat charge rather than a rate. NOT read from any Odisha instrument",
+          "ref": "Derived 2026-08-09 from CarDekho's Bhubaneswar breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr. Fitted slope 0.00% with a Rs 2,000 fixed component and zero residual across all 26, which is an exemption plus a flat charge rather than a rate. The exemption is an incentive of the Odisha EV Policy 2021, reported extended on 03-10-2026 to 31-12-2026 under its para 11.5; neither that notification nor any Odisha instrument has been read",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-bhubaneswar"
-        }
+        },
+        "note": "Electric cars pay no road tax here, but published price breakdowns still add a fixed charge of about Rs 2,000, and we have not read Odisha's own schedule to see what it is. It is not in this total, so your dealer's figure may be about that much higher."
       },
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Odisha's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/odisha?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "jammu-and-kashmir",
@@ -1507,7 +1590,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Jammu and Kashmir's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/jammu-and-kashmir?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
     {
       "id": "ladakh",
@@ -1549,7 +1633,8 @@
       "verifiedOn": "2026-08-09",
       "caveats": [
         "Ladakh's rates here are derived from two published price sources that agree, not read from the state's own schedule, so treat them as indicative and confirm with your dealer."
-      ]
+      ],
+      "url": "https://variantwise.com/in/road-tax/ladakh?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     }
   ],
   "cities": [
