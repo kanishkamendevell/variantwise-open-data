@@ -1,0 +1,35 @@
+{
+  "title": "Indian Cars: Every Variant, Priced and Sourced",
+  "upload_type": "dataset",
+  "description": "<p>The open data behind <a href=\"https://variantwise.com\">VariantWise</a>, an AI-first car-buying advisor for India: every variant of every car on the site, with its ex-showroom price, trim, engine, gearbox and a controlled vocabulary of features, together with the road tax rules of the Indian states it covers, which turn those prices into real on-road figures.</p><p>The catalogue is kept fresh by a team of scheduled AI agents that check every price and specification against the carmakers' own websites each day and add new launches as they happen, and each monthly release here is a snapshot of that live dataset. Every road tax rate carries the instrument it was read from, a confidence grade and the date it was verified, and where a figure could not be verified it is left out rather than estimated.</p><p>The always-current files are at <a href=\"https://variantwise.com/data\">variantwise.com/data</a>. Free to use, share and build on, including commercially, under CC BY 4.0: please credit VariantWise with a link.</p>",
+  "creators": [
+    {
+      "name": "VariantWise"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "cars",
+    "automobiles",
+    "India",
+    "car prices",
+    "car variants",
+    "on-road price",
+    "road tax",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://variantwise.com/data",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://variantwise.com",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
