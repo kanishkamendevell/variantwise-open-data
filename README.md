@@ -15,9 +15,18 @@ size_categories:
 
 # Indian Cars: Every Variant, Priced and Sourced
 
-The data behind [VariantWise](https://variantwise.com): 1,681 variants of 231 car models from 27 brands on sale in India, every one with its price, trim, engine and gearbox and a controlled feature vocabulary, plus the road tax tables for 25 states and 95 cities that turn those prices into on-road figures. It covers the cars on the site today, and grows as brands are added.
+The data behind [VariantWise](https://variantwise.com): 1,679 variants of 231 car models from 27 brands on sale in India, every one with its price, trim, engine and gearbox and a controlled feature vocabulary, plus the road tax tables for 25 states and 95 cities that turn those prices into on-road figures. It covers the cars on the site today, and grows as brands are added.
 
-**Data as of 2026-12-13.** The always-current files are at [variantwise.com/data](https://variantwise.com/data).
+**Data as of 2027-01-01.** The always-current files are at [variantwise.com/data](https://variantwise.com/data).
+
+## What VariantWise does with it
+
+Every site tells you which car to buy. VariantWise tells you which variant is worth the money, with the working shown. The same data drives:
+
+- [Find my variant](https://variantwise.com/recommend) Say your budget and what you need, and it names the variant to buy and says why.
+- [Compare car variants side by side](https://variantwise.com/in/compare) Any two or three variants, with a verdict on which one is worth the money.
+- [Car on-road prices](https://variantwise.com/in/on-road-price) Every car priced on the road, city by city, from each state's own tax rules.
+- [How it works](https://variantwise.com/methodology) Where each figure comes from, how it is checked, and what is left out.
 
 ## How to credit
 
@@ -40,12 +49,12 @@ Every row of `catalogue.csv`, and every variant in `catalogue.json`, carries a `
 ## Cite
 
 ```bibtex
-@misc{variantwise_2026,
+@misc{variantwise_2027,
   author = {{VariantWise}},
   title = {Indian Cars: Every Variant, Priced and Sourced},
-  year = {2026},
+  year = {2027},
   howpublished = {\url{https://variantwise.com/data}},
-  note = {Data as of 2026-12-13. Licensed CC BY 4.0}
+  note = {Data as of 2027-01-01. Licensed CC BY 4.0}
 }
 ```
 

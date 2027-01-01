@@ -71,6 +71,124 @@
           "premiumRs": 20907
         }
       ],
+      "iceAnnualByCc": [
+        {
+          "uptoCc": 1000,
+          "premiumRs": 2094
+        },
+        {
+          "uptoCc": 1500,
+          "premiumRs": 3416
+        },
+        {
+          "premiumRs": 7897
+        }
+      ],
+      "evAnnualByKw": [
+        {
+          "uptoKw": 30,
+          "premiumRs": 1780
+        },
+        {
+          "uptoKw": 65,
+          "premiumRs": 2904
+        },
+        {
+          "premiumRs": 6712
+        }
+      ],
+      "ownDamage": {
+        "rates": [
+          {
+            "zone": "A",
+            "uptoAgeYears": 5,
+            "byCc": [
+              {
+                "uptoCc": 1000,
+                "pct": 3.127
+              },
+              {
+                "uptoCc": 1500,
+                "pct": 3.283
+              },
+              {
+                "pct": 3.44
+              }
+            ]
+          },
+          {
+            "zone": "A",
+            "uptoAgeYears": 10,
+            "byCc": [
+              {
+                "uptoCc": 1000,
+                "pct": 3.283
+              },
+              {
+                "uptoCc": 1500,
+                "pct": 3.447
+              },
+              {
+                "pct": 3.612
+              }
+            ]
+          },
+          {
+            "zone": "B",
+            "uptoAgeYears": 5,
+            "byCc": [
+              {
+                "uptoCc": 1000,
+                "pct": 3.039
+              },
+              {
+                "uptoCc": 1500,
+                "pct": 3.191
+              },
+              {
+                "pct": 3.343
+              }
+            ]
+          },
+          {
+            "zone": "B",
+            "uptoAgeYears": 10,
+            "byCc": [
+              {
+                "uptoCc": 1000,
+                "pct": 3.191
+              },
+              {
+                "uptoCc": 1500,
+                "pct": 3.351
+              },
+              {
+                "pct": 3.51
+              }
+            ]
+          }
+        ],
+        "depreciationPctByPolicyYear": [
+          5,
+          20,
+          30,
+          40,
+          50
+        ],
+        "noClaimDiscountPct": [
+          20,
+          25,
+          35,
+          45,
+          50
+        ],
+        "onRoadZone": "A",
+        "citation": {
+          "ref": "The erstwhile India Motor Tariff 2002: own damage rates for a private car as three publishers print them and agree (each read 2026-12-30); insured value per its GR.8 (read 2026-08-07); no-claim discount per IRDAI's policyholder page (read 2026-12-30). A reference showrooms quote from, not a rate in force: insurers have priced own damage themselves since 1 January 2007",
+          "url": "https://policyholder.gov.in/motor-insurance"
+        },
+        "readOn": "2026-12-30"
+      },
       "hybridDiscountPct": 7.5,
       "paAnnualRs": 750,
       "gstPct": 18,
@@ -254,20 +372,42 @@
           }
         }
       ],
-      "flatCharges": [],
+      "flatCharges": [
+        {
+          "name": "One-time parking charge",
+          "amountRs": 4000,
+          "byPrice": [
+            {
+              "uptoRs": 400000,
+              "amountRs": 2000
+            },
+            {
+              "amountRs": 4000
+            }
+          ],
+          "estimate": true,
+          "note": "Collected once for the municipal corporation when a new car is registered in Delhi. It is on published Delhi price lists, but we could not read it in a notification in force, so ask your dealer whether it is on your invoice.",
+          "confidence": "reported",
+          "citation": {
+            "ref": "Not read in any notification. Collected in practice: the amounts are as published Delhi price lists print them, read on 30 December 2026. A Delhi High Court ruling of 07-08-2006 held the charge unlawful, and no notification now in force was found"
+          }
+        }
+      ],
       "ev": {
         "treatment": "exempt",
         "exemptUptoRs": 3000000,
         "validUntil": "2030-03-31",
-        "confidence": "reported",
+        "confidence": "primary",
         "citation": {
-          "ref": "Delhi EV Policy 2026, notified 30-06-2026 (F. No. JC/EV/TPT/2026/02/281), in force 01-07-2026: exemption capped at Rs 30 lakh ex-showroom; gazette PDF not yet sighted"
+          "ref": "Delhi Electric Vehicles Policy 2026, clauses 4.7.2 and 4.7.3, notified in the Delhi Gazette on 30-06-2026 (F. No. JC/EV/TPT/2026/02/281) with effect from 01-07-2026: electric cars up to Rs 30 lakh ex-showroom are exempt until 31-03-2030, dearer ones get no exemption",
+          "url": "https://transport.delhi.gov.in/sites/default/files/Transport/marquee-files/delhi_ev_policy_2026-30.pdf"
         },
         "note": "Hybrids get no Delhi concession under the 2026 policy."
       },
       "verifiedOn": "2026-08-07",
       "caveats": [
-        "Delhi's municipal one-time parking fee (commonly Rs 2,000 to 4,000) is collected in practice but a 2006 High Court ruling held it unlawful and no current authorising notification was found, so it is not in this total."
+        "Delhi's one-time parking charge is in every total here as an estimate. It is collected for the municipal corporation when a car is registered and is printed on published Delhi price lists, but a 2006 High Court ruling held it unlawful and we found no notification now in force, so ask your dealer whether it is on your invoice.",
+        "An electric car pays the one-time parking charge too: published Delhi price lists show Rs 4,000 on an electric car, though Delhi waives its road tax and registration fee."
       ],
       "url": "https://variantwise.com/in/road-tax/delhi?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
     },
@@ -481,22 +621,18 @@
       ],
       "ev": {
         "treatment": "exempt",
-        "validUntil": "2026-12-31",
-        "lapseAcknowledged": {
-          "checkedOn": "2026-12-08",
-          "recheckBy": "2026-12-22",
-          "finding": "Renewed 2026-12-08, window unchanged and no successor published, 23 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance or in date: the newest reading any publisher offers is still a negative, a tracker recording that the transport department had notified no extension as of 15-11-2026, and every other source still prints 31-12-2026 as the end. The reported official interest in extending remains an intention with no order, no number and no date behind it. ONE THING IS DIFFERENT ABOUT THIS RENEWAL AND IT IS NOT THE EVIDENCE: with the lapse three weeks out, the department's own taxation notifications index was REQUESTED for refresh today through docs/qa/maker-pages (transport.telangana.gov.in answers, four documents read from it between 2026-10-18 and 2026-10-28), so the next run should read that index rather than search again first. It is the one place a successor G.O. would appear, and its known limit is on the record: it jumps from February 2021 to August 2025 and so does not list G.O.Ms.No.41 itself, which means an absence on it is strong and still not proof. No Telangana document was reachable in time for THIS run, so this renewal rests on search alone and does not claim otherwise. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad, Warangal and Nizamabad stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-03, window unchanged and no successor published, 28 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance or in date. The newest reading any publisher offers is still a negative: one says plainly that the transport department had notified no extension as of 15-11-2026, which is the same mid-November check the last renewal rested on, and the rest print 31-12-2026 as the end. The extension that officials were reported in November to be looking at is still an intention with no order, no number and no date behind it, so there is nothing encodable, and no Telangana department document was reachable this run either, so this renewal rests on search alone and does not claim otherwise. ONE THING THAT IS NEW AND IS NOT AN EXTENSION: electric buses run by the state transport undertaking are reported exempt for their whole operational life rather than to this window, which is a fact about a transport-category vehicle and reaches no private car on this file, so nothing moves on it. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad and Warangal stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-28, window unchanged and no successor published, 33 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing new in substance: the order itself, running to 31-12-2026 whatever the number of vehicles registered, and ONE report that is worth naming because it is the first to give a reason rather than a rumour. It says the waiver has driven registrations hard, 91,572 electric vehicles in 2025-26, and that officials believe extending it would attract more buyers, so the state is looking at an extension. That is still an intention and not an instrument: no order, no number, no date. No department document was reachable this run, so this renewal rests on search alone and does not claim otherwise. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so Hyderabad and Warangal stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-23, window unchanged and no successor published, 38 days from the lapse. Searching turned up nothing replacing G.O.Ms.No.41 of 16-11-2024, and the one thing that moved is the DATE OF THE NEWEST NEGATIVE CHECK: a subsidy tracker records itself as last verified 09-11-2026 and says no extension had been announced as of November 2026, which is eleven days newer than the publisher that looked on 29-10-2026 and the evidence the last two renewals rested on. Two sources describe an extension as under consideration or a proposal prepared, both undated as to any order and neither naming a notification, so nothing is encodable. No department document was reachable this run, so this renewal again rests on search alone. The position is unchanged and worth restating: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to, so these cities stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-11-18, window unchanged and no successor published, 43 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing newer than the last run read: the coverage is still the order itself, a 100 percent road tax and registration fee exemption for electric vehicles purchased and registered in the state for an initial two years to 31-12-2026, and the newest dated check is still the publisher that looked for an extension on 29-10-2026 and found none, alongside a state-by-state tracker dated October 2026 still printing 31-12-2026 as the end. No department document was reachable this run either, so this renewal rests on search alone and the position is unchanged from 2026-11-13: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 carries no electric band to fall back to. PREVIOUS FINDING, Renewed 2026-11-13, window unchanged and no successor published, 48 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing: the newest dated evidence any publisher offers is still the one that says it looked for an extension on 29-10-2026 and found none, and a tracker dated October 2026 still prints 31-12-2026 as the end. No department document was reachable this run either, so this renewal rests on search alone and does not claim otherwise. WORTH SAYING PLAINLY NOW THAT THE LAPSE IS INSIDE SEVEN WEEKS: nothing published says what an electric car registered here on 01-01-2027 pays, and the rate schedule read in full on 2026-10-28 (G.O.Ms.No.53 TR&B of 13-08-2025) carries no electric band to fall back to, so unless the state publishes, this row goes unverified on 01-01-2027 and Hyderabad and Warangal correctly stop showing an electric on-road figure rather than show a guessed one. PREVIOUS FINDING, 2026-11-08, window unchanged and no successor published, 53 days from the lapse. Searched again for anything replacing G.O.Ms.No.41 of 16-11-2024 and found nothing: the most specific reading remains a proposal prepared and not approved, and the newest dated check any publisher offers is one that says it looked for an extension of G.O.Ms.No.41 on 29-10-2026 and found none. No department document was reachable this run: every state transport host the fetcher tried answered a connect timeout or ENOTFOUND from a runner outside India, so this renewal rests on search alone and does not claim otherwise. PREVIOUS FINDING, 2026-11-03, window unchanged and no successor published. Searched that run for anything replacing G.O.Ms.No.41 of 16-11-2024 beyond 31-12-2026 and found nothing newer than the five runs before it: the most specific reading is that as of August 2026 the Transport Department was preparing a proposal to extend the concession and no extension had been approved, which is a report of an intention rather than an instrument. One aggregator table carries a 'valid till 31 Dec 2027' line that on inspection belongs to other states, not to this one, and is not evidence of an extension here. The rate schedule itself, G.O.Ms.No.53 TR&B of 13-08-2025, was read in full on 2026-10-28 and contains no electric band and no electric exemption at all, so it is not a readable fallback for 01-01-2027: what an electric car pays the day this window closes is still unpublished. PREVIOUS FINDING, Renewed 2026-10-28 against the RATE SCHEDULE itself, which is the one document of this state nobody here had ever opened, and the successor is still unpublished. G.O.Ms.No.53 TR&B of 13-08-2025 was read in full (fetched through docs/qa/maker-pages at 10:48 UTC that morning) and it substitutes the Third, Sixth and Seventh Schedules with effect from 14-08-2025. What it says about THIS row is a negative worth recording: the substituted Sixth Schedule taxes three and four wheeler non-transport motor vehicles as a single class with no fuel distinction of any kind, so it contains no electric band and no electric exemption, and it is therefore NOT the instrument an electric car falls back to in a readable way on 01-01-2027. The ordinary band for the price would be the arithmetic, but nothing in this schedule says the exemption's end puts an electric car there, and that is precisely the question. A search the same day for a successor or extension returned what the last five runs got: G.O.Ms.No.41 of 16-11-2024 ending 31-12-2026 and nothing after it. One aggregator still prints the superseded 5,000-vehicle cap as though it were live, which is the 2021 order and is wrong, so it is not evidence of anything. PREVIOUS FINDING, 2026-10-23, against TWO MORE DEPARTMENT DOCUMENTS, and the shape of the risk is now known even though the successor still is not. FIRST, GO.MS.No.12 of 02-02-2021, the order that first exempted electric road tax here, read in full from the department's own PDF (fetched 2026-10-18 15:15 UTC through docs/qa/maker-pages, the link itself sighted on the notifications list). It answers what sources.ts asked of it: the exemption carries NO end date of its own and is instead CAPPED BY VEHICLE COUNT, 100 percent of road tax and the registration fee for the first 5,000 electric 4-wheeler PRIVATE cars purchased and registered in the state, under section 9(1) of the TSMVT Act 1963 and notified in the Telangana Gazette of 02-02-2021. So this state has written its electric concession as a cap before, which is a shape no field on this row could express and a risk no run had recorded. SECOND, that cap is not what binds today: reporting on G.O.Ms.No.41 of 16-11-2024 states plainly that the 2024 order REMOVED the vehicle-count caps and put the date window this row holds in their place, exempting electric vehicles registered up to 31-12-2026 regardless of quantity. The cap is therefore history, our zero stands, and the 2021 order must NOT be read as the current instrument. THIRD, the department's own tax-exemptions page (fetched 2026-10-18 15:15 UTC), which sources.ts has called the most time-critical document in this file since August, turns out to answer neither question: it is a legacy page carrying only G.O.Ms.No.82 of 17-4-1993, exempting vehicles operated with battery, compressed natural gas or solar energy from tax for five years from registration, with no mention of the 2021 order, the 2024 order or any 2026 window. It did raise a separate question about CNG, recorded in this state's caveats and in the run report for 2026-10-23. The question this row still cannot answer is unchanged: what does Telangana charge an electric car registered on or after 01-01-2027? PREVIOUS FINDING, 2026-10-18, against the department's own page rather than a search. Its taxation notifications index (transport.telangana.gov.in/html/taxation-notifications.html, fetched 2026-10-18 09:03 UTC through docs/qa/maker-pages) lists nothing dated after G.O.Ms.No.53 of 13-08-2025 and nothing extending or replacing the electric exemption past 31-12-2026. READ THAT WITH ITS LIMIT: the same index jumps from February 2021 to August 2025 with nothing in between, so it does not list G.O.Ms.No.41 of 16-11-2024 either, the very order our exemption rests on. An index that skips four years cannot prove a successor does not exist, so this is a stronger absence than a search and still not proof. It also narrows the next read to two documents on the same site, both now in sources.ts: the department's tax-exemptions page, and GO.MS.No.12 of 02-02-2021, the order that first exempted road tax and the registration fee for new electric vehicles, whose PDF this index links. Searches on the same day returned what the last four runs got: G.O.Ms.No.41 ending 31-12-2026 and nothing after it. The question is unchanged: what does Telangana charge an electric car registered on or after 01-01-2027?"
-        },
+        "validUntil": "2027-12-31",
         "confidence": "reported",
         "citation": {
-          "ref": "G.O.Ms.No.41 TR&B dated 16-11-2024: 100% road tax and registration fee exemption for EVs registered up to 31-12-2026; GO PDF not sighted. Its PREDECESSOR has been sighted, which is new on 2026-10-23 and matters for what it rules out: GO.MS.No.12 of 02-02-2021 (transport.telangana.gov.in/pdf_uploads/GO%20MS%20No%20121612273174.pdf, read through docs/qa/maker-pages) granted the same 100% waiver with NO end date but capped at the first 5,000 electric 4-wheeler private cars, and reporting on the 2024 order says that order removed the caps and put this date in their place. So the cap is not the live constraint and the date is, which is why it is this field that counts down"
+          "ref": "Extended to 31-12-2027 as ANNOUNCED, with the order still to come: Transport Minister Ponnam Prabhakar told the Telangana Legislative Assembly on 29-12-2026 that the 100% exemption on road tax and registration fees for electric vehicles continues until 31-12-2027 and that formal government orders would be issued shortly. Read 2026-12-30 from four publishers reporting the statement in the same terms: Telangana Today (29-12-2026), NewsMeter (29-12-2026), Deccan Chronicle (29-12-2026) and The Hans India (30-12-2026). No G.O. sighted. WHAT IT EXTENDS: G.O.Ms.No.41 TR&B dated 16-11-2024: 100% road tax and registration fee exemption for EVs registered up to 31-12-2026; GO PDF not sighted. Its PREDECESSOR has been sighted, which is new on 2026-10-23 and matters for what it rules out: GO.MS.No.12 of 02-02-2021 (transport.telangana.gov.in/pdf_uploads/GO%20MS%20No%20121612273174.pdf, read through docs/qa/maker-pages) granted the same 100% waiver with NO end date but capped at the first 5,000 electric 4-wheeler private cars, and reporting on the 2024 order says that order removed the caps and put this date in their place. So the cap is not the live constraint and the date is, which is why it is this field that counts down",
+          "url": "https://telanganatoday.com/telangana-extends-100pc-road-tax-exemption-for-evs-until-december-2027"
         },
-        "note": "This window closes 31 December 2026; the rule needs re-verification before then."
+        "note": "Telangana's transport minister told the Assembly on 29 December 2026 that this waiver continues until 31 December 2027. The government order was not published when we last checked, on 30 December 2026, so ask your dealer to confirm it before you pay."
       },
       "verifiedOn": "2026-10-28",
       "caveats": [
         "Figures are for an individual's first vehicle; a second personal vehicle pays 2 points more and company-owned cars pay the higher Seventh Schedule rates.",
-        "The Rs 5,000 road safety cess, charged once when a new vehicle is registered, is included for every car here. Telangana waives road tax and the registration fee on an electric car bought before 2027, and nothing published says whether that waiver covers this cess too, so an electric buyer may pay Rs 5,000 less than we show.",
+        "The Rs 5,000 road safety cess, charged once when a new vehicle is registered, is included for every car here. Telangana waives road tax and the registration fee on an electric car bought before 2028, and nothing published says whether that waiver covers this cess too, so an electric buyer may pay Rs 5,000 less than we show.",
         "The state's own tax exemptions page still carries a 1993 order exempting battery, CNG and solar vehicles from tax for five years, and nothing we can read says whether it reaches a new CNG car today. Telangana's rate schedule, which we have now read, charges every fuel the same, so that is what we charge a CNG car; if the old order still applies, a CNG buyer pays less than this."
       ],
       "url": "https://variantwise.com/in/road-tax/telangana?utm_source=open-data&utm_medium=dataset&utm_campaign=road-tax"
@@ -554,6 +690,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-10-13. The withdrawn zero was derived 2026-08-07 from CarWale's Kolkata breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr, whose RTO line runs Rs 5,000 to Rs 50,000 with no relationship to price (fitted slope 0.39% over the six above Rs 21 lakh), so no ad-valorem tax was charged on the day it was measured. That exemption is an incentive of a scheme with a term, and the term is reported to have ended before the measurement: readings of 31-03-2026 and of 31-03-2024 both circulate, one published calculator says the state offers no blanket electric exemption, and no extension or successor is reported. Press and aggregator material only, disagreeing with itself about what a buyer pays today, so no replacement rate is encoded",
+          "shown": "Withdrawn on 13 October 2026. What West Bengal charges an electric car could not be read from its own documents, and published reports disagree about it, so no rate is given",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-kolkata/"
         }
       },
@@ -674,6 +811,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-08-18. Haryana Cabinet decision of 28-07-2026 (following the 2026-27 Budget of 02-03-2026) approves 100 percent motor vehicle tax exemption for new pure electric vehicles up to Rs 30 lakh ex-showroom and 50 percent above, and describes the pre-existing regime as a 20 percent rebate. Both readings contradict the withdrawn 5/8/10 percent row, which was fitted from an aggregator and read from no Haryana electric-vehicle instrument. Press reporting only: no notification sighted, no effective date established, so nothing is encoded in its place",
+          "shown": "Withdrawn on 18 August 2026. Haryana's Cabinet is reported to have approved a full road tax waiver for a new electric car up to Rs 30 lakh and half the tax above that, but no notification has been sighted and no start date is established, so no rate is given",
           "url": "https://www.autocarindia.com/industry/haryana-waives-road-tax-on-evs-priced-up-to-rs-30-lakh-440328"
         }
       },
@@ -713,6 +851,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-07 from CarWale's published on-road breakdown for Lucknow, 10 cars from Rs 3.70L to Rs 59.65L. Above Rs 10 lakh: 6 observations, raw 11.42% to 11.67%, fitted slope 11.41% with Rs 3,362 fixed. Rs 4L to 10L: two observations, raw 9.69% and 9.92%, 9.27% net of that fixed component. Below Rs 4L: one observation at Rs 3.70L, 7.09% net; the boundary was moved down from Rs 6L after three cheap cars in Lucknow came out 7 to 8 points wide of the pack. NOT read from any Uttar Pradesh notification; the department's site refuses connections from outside India",
+            "shown": "Worked out on 7 August 2026 from published on-road price lists for Lucknow, 10 cars. Not read from Uttar Pradesh's own notification",
             "url": "https://www.carwale.com/tata-cars/nexon/on-road-price-in-lucknow/"
           }
         }
@@ -724,6 +863,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-09-28. Uttar Pradesh's electric vehicle exemption is reported to have entered its fourth year on 14-10-2025 restricted to vehicles manufactured or assembled inside the state, the waiver running to 13-10-2027 on that condition only; with no large passenger electric car plant in the state, a typical buyer of a car built elsewhere reportedly pays road tax. The withdrawn zero was fitted from an aggregator's Lucknow breakdowns on 2026-08-07, ten months after that boundary, and a per-vehicle origin condition is not something a state-level rate table can express. Press reporting only, converging across four publishers: no notification sighted, no replacement rate established, so nothing is encoded in its place",
+          "shown": "Withdrawn on 28 September 2026. Uttar Pradesh's electric waiver is reported to cover only cars made or assembled in the state, until 13 October 2027. No notification has been sighted, so no rate is given",
           "url": "https://www.autocarpro.in/news/uttar-pradesh-ends-road-tax-waiver-for-evs-and-hybrids-as-policy-expires-129312"
         }
       },
@@ -769,6 +909,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-07 from CarWale's published on-road breakdown for Indore, 10 cars from Rs 3.70L to Rs 59.65L. Up to Rs 10L: 3 observations, raw 8.96% to 9.28%, slope 8.91%. Rs 10L to 20L: 3 observations, raw 10.57% to 10.73%, slope 10.60%. Rs 20L to 50L: 2 observations, slope 14.76%. Above Rs 50L: one observation at 16.41%. NOT read from any Madhya Pradesh notification; mptransport.org has been returning HTTP 503 all day",
+            "shown": "Worked out on 7 August 2026 from published on-road price lists for Indore, 10 cars. Not read from Madhya Pradesh's own notification",
             "url": "https://www.carwale.com/tata-cars/nexon/on-road-price-in-indore/"
           }
         }
@@ -785,6 +926,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-07 from CarWale's Indore breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Ten observations between 4.38% and 4.83% with no step; fitted slope 4.39% with Rs 4,649 fixed over the eight above Rs 17 lakh. NOT read from any Madhya Pradesh instrument",
+          "shown": "Worked out on 7 August 2026 from published on-road price lists for Indore for electric cars, 12 cars. Not read from Madhya Pradesh's own notification",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-indore/"
         }
       },
@@ -822,6 +964,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-07 from CarWale's published on-road breakdown for Patna, 10 cars from Rs 3.70L to Rs 59.65L. Up to the step: 5 observations, raw 10.57% to 11.04%, slope 10.41% with Rs 2,945 fixed. Above it: 4 observations, raw 12.42% to 12.67%, slope 12.37% with Rs 5,253 fixed. The boundary lies between Rs 14.0L and Rs 18.0L; Rs 15L is interpolated. NOT read from any Bihar notification; the state's transport site resolves on no public resolver",
+            "shown": "Worked out on 7 August 2026 from published on-road price lists for Patna, 10 cars. Not read from Bihar's own notification",
             "url": "https://www.carwale.com/tata-cars/nexon/on-road-price-in-patna/"
           }
         }
@@ -842,6 +985,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-07 from CarWale's Patna breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Fitted slope 10.00% below the step (3 cars) and 12.40% above it (8 cars, raw 12.38% to 13.11%), matching the petrol schedule derived for the same city. NOT read from any Bihar instrument",
+          "shown": "Worked out on 7 August 2026 from published on-road price lists for Patna for electric cars, 12 cars. Not read from Bihar's own notification",
           "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-patna/"
         }
       },
@@ -898,6 +1042,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-10-03. The withdrawn 1.5% was fitted 2026-08-07 from CarWale's Ahmedabad breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr, eleven observations between 0.98% and 1.59%. Those sit on the 1 percent concessional motor vehicle tax of Gujarat's 2025-26 budget, which is reported to have expired on 31-03-2026, four months before the measurement. Two incompatible successors are reported and neither instrument has been read by any run: that the concession lapsed to the ordinary 6 percent, and that the Green Mobility Policy 2026 reported published on 19-08-2026 waives motor vehicle tax entirely. Press reporting only, disagreeing with itself on what a buyer pays today, so no replacement rate is encoded",
+          "shown": "Withdrawn on 3 October 2026. What Gujarat charges an electric car could not be read from its own documents, and published reports disagree about it, so no rate is given",
           "url": "https://www.downtoearth.org.in/energy/india-on-e-wheels-gujarat-green-mobility-policy-targets-evs-ethanol-and-hydrogen-vehicles"
         }
       },
@@ -939,6 +1084,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-07 from CarWale's Amritsar and Jalandhar breakdowns, 8 cars from Rs 3.70L to Rs 59.65L, with the VW Tayron excluded as a cross-state default. Fitted slopes 8.11% up to Rs 10L (3 cars, worst residual Rs 464), 7.54% from Rs 10L to Rs 20L (3 cars, worst Rs 3,260) and 8.09% above (2 cars). Ludhiana runs higher below Rs 14 lakh, possibly a local charge, and is not what these rates are fitted to. NOT read from any Punjab notification",
+            "shown": "Worked out on 7 August 2026 from published on-road price lists for Amritsar and Jalandhar, 8 cars. Not read from Punjab's own notification",
             "url": "https://www.carwale.com/tata-cars/nexon/on-road-price-in-amritsar/"
           }
         }
@@ -949,14 +1095,14 @@
         "treatment": "exempt",
         "validUntil": "2027-02-20",
         "lapseAcknowledged": {
-          "checkedOn": "2026-12-08",
-          "recheckBy": "2026-12-22",
-          "finding": "Encoded 2026-12-08, 74 days from the lapse, and this is the first check rather than a renewal. The window itself is the finding: the Punjab Electric Vehicle Policy 2022 was notified vide No. 10/43/2018-2T2(PF2022)/330 dated 21-02-2023 and ran to 20-02-2026, and No. 10/43/2018-2T2(PF-2022)/102 dated 19-02-2026 extended it one year to 20-02-2027. NO SUCCESSOR IS PUBLISHED. A search aimed straight at one found no notification of a Punjab electric vehicle policy beyond 20-02-2027: one aggregator page is titled for a 'Punjab EV Policy 2026' and carries nothing dated past this window, and a state guide still prints the exemption as 'reported till Feb 2027, not officially confirmed'. So what an electric car registered in Punjab on 21-02-2027 pays is unpublished, and the derived petrol bands on this file (8.5/7.5/8.5 percent) are not a readable fallback: nothing says the policy's end puts an electric car in them, which is precisely the question. WHAT WAS LOOKED AT AND NOT READ: transport.punjab.gov.in recorded a connect timeout at 04:43 UTC today, so no Punjab instrument has ever been read for this row. WHO SAYS 20-02-2027, by name, because a source described and not identified is no source: Simpliance (simpliance.in, both notifications listed, text behind a login), TeamLease RegTech (teamleaseregtech.com/updates/article/53012, the chain with both numbers and dates), evtrucktrade.com/rules.html (the end date, no notification cited) and Invest Punjab (investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf, the clause tying road tax to the policy period). Every one of them is a SEARCH SNIPPET: nothing was opened, because this container's egress is blocked at its proxy. Two addresses are requested, punjabtransport.org/Impnotifications.aspx (the department's own notifications index, NEW, never tried before today) and that Invest Punjab document. ONE READING THAT POINTS THE OTHER WAY AND DOES NOT BRING THE ROW DOWN: a 2023 report of the cabinet approval describes the policy as incentivising buyers 'by up to 15 per cent in road tax', and one buyer guide says it could not verify a 100 percent exemption against an official notification. The first is a pre-notification report of an intention and the second is a hedge, which under playbook rule 2's direction test is an unknown rather than an assertion that Punjab taxes an electric car today, against twelve Amritsar breakdowns measured in the state at a fitted slope of 0.40 percent."
+          "checkedOn": "2026-12-28",
+          "recheckBy": "2027-01-11",
+          "finding": "Renewed 2026-12-28, 54 days from the lapse, window unchanged at 20-02-2027. A search today found no successor beyond that date; its results are secondary listings. Both Punjab hosts on the request list timed out from the fetcher again today. PREVIOUS FINDING, Renewed 2026-12-18, window unchanged at 20-02-2027, 64 days from the lapse, and this is the first renewal of this row that rests on a Punjab instrument rather than on publishers. The notification itself was read today: No. 10/43/2018-2T2/108 of 20-02-2026, in Punjab Govt. Gaz. (Extra) of 23-02-2026 at pages 1203 to 1205, fetched through docs/qa/maker-pages at 2026-12-13 15:34 UTC, 200 with 432,000 bytes, which arrived after that run had written its report. It extends the motor vehicle tax exemption on all registered Electric Vehicles (EVs) or BOVs in the State of Punjab for a further period of one year, in continuation of No. 10/43/2018-2T2/728-730 of 13.04.2023 which it says was valid up to 20.02.2026, under the Punjab Electric Vehicles Policy-2022 as extended by No. 10/43/2018-2T2(PF-2022)/102 of 19.02.2026. So the confidence moved from `reported` to `primary` today and the citation moved onto the notification. WHAT THE INSTRUMENT STILL DOES NOT SAY is when the extension ends: it prints 'a further period of one year' and no date, so 20-02-2027 remains one year's arithmetic on the gazette's own 20.02.2026 rather than a date read off the page. That is a better basis than the three trackers that agree with it and it is not the same as the state printing the day. NO SUCCESSOR IS PUBLISHED and nothing moved on that: a search aimed past 20-02-2027 again returns no notification of a Punjab electric vehicle policy or tax exemption beyond this window. WHAT WAS TRIED AND FAILED AGAIN, from a GitHub runner outside India at 04:43 and 04:48 UTC today: transport.punjab.gov.in, punjabtransport.org/Impnotifications.aspx and investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf, all three UND_ERR_CONNECT_TIMEOUT, which is every Punjab host on file and the geographic signature rather than a wrong address. The Invest Punjab clause tying road tax to the policy period therefore remains a search snippet, and it now matters less: the notification says the exemption runs under the policy in its own words. The position for a buyer is unchanged. What an electric car registered in Punjab on 21-02-2027 pays is unpublished, and the derived petrol bands on this file are not a readable fallback because nothing says the policy's end puts an electric car in them, so Ludhiana, Amritsar, Jalandhar, Patiala, Mohali and Bathinda stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-13, window unchanged, 69 days from the lapse, and the two addresses this row filed on 2026-12-08 were both tried this morning and both failed the same way. punjabtransport.org/Impnotifications.aspx, the department's own notifications index and the one Punjab host nobody had ever tried, ended UND_ERR_CONNECT_TIMEOUT at 04:51 UTC, and investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf ended the same way at the same minute, both from a GitHub runner outside India. That is the geographic signature rather than a wrong address, and it is now the reading on EVERY Punjab host this file knows: transport.punjab.gov.in has timed out on every attempt since 2026-10-18. So this state belongs with West Bengal and Kerala in the geo-blocked group, and the four named publishers behind this row's dates remain the whole of its evidence until a run reads from inside India. Nothing in them moved: a search for anything notified beyond 20-02-2027 returns no successor to the Punjab Electric Vehicle Policy 2022, and the same search returned the first address that might carry the notification's own text, a simpliance.in download path for 'Notification regarding extension for the further period of one year to the Motor Vehicle Tax on all registered Electric Vehicles (EVs) (or BOVs)', now registered as pb-ev-extension-notification and requested. It also quoted the clause this row's zero rests on, 'Road Tax on all EVs or BOVs registered in Punjab shall be exempted during the policy period', which is a snippet and not a reading of the notification. THE JURISDICTION TRAP SPRANG AGAIN on that search, as this row's own note warns: a 99 percent exemption running 01-07-2026 to 30-06-2027 and a draft NEV policy, both Pakistan's Punjab and both carried by Pakistani sites. Nothing of either is in this file. The position is unchanged: what an electric car registered in Punjab on 21-02-2027 pays is unpublished, and the derived petrol bands on this file are not a readable fallback, because nothing says the policy's end puts an electric car in them, so Ludhiana, Amritsar, Jalandhar, Patiala, Mohali and Bathinda stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Encoded 2026-12-08, 74 days from the lapse, and this is the first check rather than a renewal. The window itself is the finding: the Punjab Electric Vehicle Policy 2022 was notified vide No. 10/43/2018-2T2(PF2022)/330 dated 21-02-2023 and ran to 20-02-2026, and No. 10/43/2018-2T2(PF-2022)/102 dated 19-02-2026 extended it one year to 20-02-2027. NO SUCCESSOR IS PUBLISHED. A search aimed straight at one found no notification of a Punjab electric vehicle policy beyond 20-02-2027: one aggregator page is titled for a 'Punjab EV Policy 2026' and carries nothing dated past this window, and a state guide still prints the exemption as 'reported till Feb 2027, not officially confirmed'. So what an electric car registered in Punjab on 21-02-2027 pays is unpublished, and the derived petrol bands on this file (8.5/7.5/8.5 percent) are not a readable fallback: nothing says the policy's end puts an electric car in them, which is precisely the question. WHAT WAS LOOKED AT AND NOT READ: transport.punjab.gov.in recorded a connect timeout at 04:43 UTC today, so no Punjab instrument has ever been read for this row. WHO SAYS 20-02-2027, by name, because a source described and not identified is no source: Simpliance (simpliance.in, both notifications listed, text behind a login), TeamLease RegTech (teamleaseregtech.com/updates/article/53012, the chain with both numbers and dates), evtrucktrade.com/rules.html (the end date, no notification cited) and Invest Punjab (investpunjab.gov.in/assets/docs/Sectoral_Policies_2026.pdf, the clause tying road tax to the policy period). Every one of them is a SEARCH SNIPPET: nothing was opened, because this container's egress is blocked at its proxy. Two addresses are requested, punjabtransport.org/Impnotifications.aspx (the department's own notifications index, NEW, never tried before today) and that Invest Punjab document. ONE READING THAT POINTS THE OTHER WAY AND DOES NOT BRING THE ROW DOWN: a 2023 report of the cabinet approval describes the policy as incentivising buyers 'by up to 15 per cent in road tax', and one buyer guide says it could not verify a 100 percent exemption against an official notification. The first is a pre-notification report of an intention and the second is a hedge, which under playbook rule 2's direction test is an unknown rather than an assertion that Punjab taxes an electric car today, against twelve Amritsar breakdowns measured in the state at a fitted slope of 0.40 percent."
         },
-        "confidence": "reported",
+        "confidence": "primary",
         "citation": {
-          "ref": "Derived 2026-08-07 from CarWale's Amritsar breakdowns for 12 electric cars, Rs 6.99L to Rs 1.30Cr. Their RTO line runs Rs 5,000 to Rs 50,000, fitted slope 0.40% with Rs 3,273 fixed, so Punjab appears to levy no road tax on electric cars. NOT read from any Punjab instrument. THE WINDOW, added 2026-12-08 and the reason this row now counts down: the exemption is an incentive of the Punjab Electric Vehicle Policy 2022, notified vide No. 10/43/2018-2T2(PF2022)/330 dated 21-02-2023 and valid up to 20-02-2026, extended for one year to 20-02-2027 by No. 10/43/2018-2T2(PF-2022)/102 dated 19-02-2026. A separate notification, 10/43/2018-2T2/108, is described as extending the motor vehicle tax exemption on registered electric vehicles by a further one year. WHO SAYS SO, named rather than described: Simpliance and TeamLease RegTech, two Indian compliance publishers, both list that chain of notifications; a state-by-state electric vehicle guide gives 20-02-2027 on its own; and the state's own Invest Punjab compilation of sectoral policies says road tax on a registered electric vehicle is exempt for the policy period. Not one of those pages has been opened from here, only the search results that quote them, and no Punjab notification has ever been read for this row, which is why this stays `reported`. Their addresses are in data/road-tax/sources.ts under punjab-transport-tax and punjab-sectoral-policies-2026",
-          "url": "https://www.carwale.com/tata-cars/nexon-ev/on-road-price-in-amritsar/"
+          "ref": "Transport Department notification No. 10/43/2018-2T2/108 of 20 February 2026, in the Punjab Government Gazette (Extraordinary) of 23 February 2026",
+          "url": "https://simpliance.in/download/file/dXBsb2Fkcy9nb3Z0bm90aWZpY2F0aW9uL05vdGlmaWNhdGlvbiByZWdhcmRpbmcgZXh0ZW5zaW9uIGZvciB0aGUgZnVydGhlciBwZXJpb2Qgb2Ygb25lIHllYXIgdG8gdGhlIE1vdG9yIFZlaGljbGUgVGF4IG9uIGFsbCByZWdpc3RlcmVkIEVsZWN0cmljIFZlaGljbGVzIChFVnMpIChvciBCT1ZzKS5wZGY="
         },
         "note": "Electric cars pay no road tax here, but published price breakdowns still show a charge that grows with the price of the car, and on the dearest cars it runs to tens of thousands of rupees. We have not read Punjab's own schedule, so we cannot say how much of that is tax and how much is registration and plates, which this total already prices. It is not in this total, so your dealer's figure may be higher."
       },
@@ -1082,6 +1228,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Visakhapatnam, 57 variants Rs 3.70L to Rs 48.69L, exactly 13.00% (6 cars, to Rs 5.00L), 14.00% (4 cars, Rs 5.32L to 7.80L), 17.00% (24 cars, Rs 11.00L to 19.91L), 18.00% (23 cars, Rs 20.22L to 48.69L), no fixed component in any band. CarWale Vijayawada corroborates 13.00%, 17.00% and a fitted 18.38%, but reads 15.40% in the second band against 14.00% here. Boundaries at Rs 5L, Rs 10L and Rs 20L are interpolated inside observation gaps. Corroborated on 2026-08-09 by Telangana's primary schedule, which derives from the same Andhra Pradesh Motor Vehicles Taxation Act 1963 and carries identical 13% and 14% bands at the same boundaries; that also resolves the aggregator disagreement in favour of 14%. The state's own Sixth Schedule is readable at aptransport.org but reads 12%/14% as substituted by Act 11 of 2010, which is superseded. NOT read from any current Andhra Pradesh notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Visakhapatnam, which agree. Not read from Andhra Pradesh's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-visakhapatnam"
           }
         }
@@ -1093,6 +1240,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Visakhapatnam breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr. Fitted slope 0.00% with a Rs 3,000 fixed component and zero residual across all 26, which is an exemption plus a flat charge rather than a rate. NOT read from any Andhra Pradesh instrument",
+          "shown": "Worked out on 9 August 2026 from published on-road price lists for Visakhapatnam for electric cars, 26 cars. Not read from Andhra Pradesh's own notification",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-visakhapatnam"
         },
         "note": "Electric cars pay no road tax here, but published price breakdowns still add a fixed charge of about Rs 3,000, and we have not read Andhra Pradesh's own schedule to see what it is. It is not in this total, so your dealer's figure may be about that much higher."
@@ -1151,6 +1299,7 @@
           "confidence": "primary",
           "citation": {
             "ref": "Arunachal Pradesh Motor Vehicles Taxation Act 1984 (Act 5 of 1984), the Schedule as substituted by section 2 of the Arunachal Pradesh Motor Vehicles Taxation (Amendment) Act 2006 (Act 13 of 2006, assented 06-12-2006, in force at once), Part I.A new personalised four wheeler vehicles, one time tax for 15 years on original cost price: up to Rs 3L 2.5%, above Rs 3 to 5L 2.70%, above Rs 5 to 10L 3%, above Rs 10 to 15L 3.5%, above Rs 15 to 18L 4%, above Rs 18 to 20L 4.5%, above Rs 20L 6.5%. Read 2026-11-18 from two reproductions of the Act carrying identical text, legitquest and a PRS Legislative Research file whose index names 13 of 2006 as the latest amendment appended to this statute. This REPLACES the derivation of 2026-08-09, which fitted 2.5% to Rs 5L, 3% to Rs 15L, 4% to Rs 20L and 6% above to CarDekho and CarWale Itanagar totals: four of the Act's seven bands were understated by it. Three current publishers print these seven bands, which is what there is on the schedule still being in force; the consolidated text on India Code was not reached",
+            "shown": "Arunachal Pradesh Motor Vehicles Taxation Act 1984, the Schedule as substituted by the Amendment Act of 2006 (Act 13 of 2006), Part I.A: one-time tax for 15 years on the original cost price. Read on 18 November 2026 from two reproductions of the Act that carry the same text",
             "url": "https://www.legitquest.com/act/the-arunachal-pradesh-motor-vehicles-taxation-amendment-act-2006/1D24"
           }
         }
@@ -1162,6 +1311,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-11-18. The Schedule substituted by Act 13 of 2006, read the same day, taxes new personalised four wheelers on original cost price with no fuel distinction and carries no electric band or exclusion, so an electric car is chargeable under it unless a notification exempts it, and none has been found in either direction on 2026-08-09, 2026-10-18 or 2026-11-18. The Arunachal Pradesh Electric Vehicle Policy 2021 that such a waiver would sit under is recorded by the Bureau of Energy Efficiency as a draft. The withdrawn zero was derived 2026-08-09 from CarDekho's Itanagar breakdowns, 24 observations each carrying one flat charge regardless of price; that same source, city and day is now shown wrong about this state's petrol slabs in four of seven bands against the Act, so it no longer outranks the instrument on whether an electric car is taxed",
+          "shown": "Withdrawn on 18 November 2026. What Arunachal Pradesh charges an electric car could not be read from its own documents, and published reports disagree about it, so no rate is given",
           "url": "https://www.legitquest.com/act/the-arunachal-pradesh-motor-vehicles-taxation-amendment-act-2006/1D24"
         }
       },
@@ -1203,6 +1353,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Guwahati, 57 variants Rs 3.70L to Rs 48.69L: exactly 6.00% (6 cars to Rs 5.00L), 10.00% (28 cars Rs 5.32L to 19.91L), 14.00% (23 cars Rs 20.22L to 48.69L), no fixed component in any band. CarWale Guwahati fits 6.95%, 10.35% (12 cars) and 14.38% (5 cars) with a small positive intercept, consistent with the same rates plus registration and plates. Boundaries at Rs 5L and Rs 20L. NOT read from any Assam notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Guwahati, which agree. Not read from Assam's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-guwahati"
           }
         }
@@ -1227,6 +1378,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Guwahati breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr: exactly 6.00% below Rs 5L, 10.00% from Rs 6.99L to Rs 19.49L (7 cars), 14.00% from Rs 21.90L to Rs 1.30Cr (18 cars), matching the petrol schedule band for band. The same sweep returned a 0.00% slope in five other states and a partial rebate in two more, so the source does distinguish electric rules. NOT read from any Assam instrument",
+          "shown": "Worked out on 9 August 2026 from published on-road price lists for Guwahati for electric cars, 26 cars. Not read from Assam's own notification",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-guwahati"
         },
         "note": "You will see Assam's 2021 electric vehicle policy quoted as waiving road tax. Its five year term is reported to have ended on 4 September 2026 with nothing announced to replace it, and the Guwahati prices we checked in August already charged the full rate, so that is what this figure shows."
@@ -1261,6 +1413,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Raipur, 57 variants Rs 3.70L to Rs 48.69L, every one at exactly 10.00% of ex-showroom with no fixed component and no band boundary. CarWale Raipur fits 10.44% over 18 cars across the same range. NOT read from any Chhattisgarh notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Raipur, which agree. Not read from Chhattisgarh's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-raipur"
           }
         }
@@ -1277,6 +1430,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Raipur breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr, every one at exactly 5.00% of ex-showroom with no fixed component: half the 10.00% petrol rate derived for the same city. NOT read from any Chhattisgarh instrument",
+          "shown": "Worked out on 9 August 2026 from published on-road price lists for Raipur for electric cars, 26 cars. Not read from Chhattisgarh's own notification",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-raipur"
         }
       },
@@ -1318,6 +1472,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Panaji, 57 variants: exactly 9.00% (10 cars to Rs 7.80L), 12.00% (24 cars Rs 11.00L to 19.91L), 15.00% (23 cars Rs 20.22L to 47.48L), no fixed component. CarWale Panaji fits 9.68% (5 cars), 12.00% (3 cars), 12.83% (5 cars), 16.20% (3 cars) and 15.00% (2 cars); its top bands carry large intercepts and are the softer part. Boundaries at Rs 10L and Rs 20L are interpolated inside gaps. NOT read from any Goa notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Panaji, which agree. Not read from Goa's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-panaji"
           }
         }
@@ -1365,6 +1520,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Ranchi, 57 variants: exactly 7.00% (9 cars to Rs 6.98L) and 9.00% (48 cars Rs 7.80L to Rs 48.69L), no fixed component. CarWale Ranchi fits 7.31% (3 cars) and 9.44% (11 cars). The Jharkhand Motor Vehicles Taxation Act 2001, read from an Internet Archive snapshot of the state's own PDF, gives Schedule I Part A as 'Rs. 9000/- or 3% of the Cost of the vehicle whichever is more', which cannot be current against either measurement and is treated as superseded. NOT read from any current Jharkhand notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Ranchi, which agree. Not read from Jharkhand's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-ranchi"
           }
         }
@@ -1385,6 +1541,7 @@
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Ranchi breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr: exactly 5.00% (2 cars to Rs 6.99L) and 7.00% (24 cars Rs 8.49L to Rs 1.30Cr), two points below the petrol schedule at the same boundary. NOT read from any Jharkhand instrument",
+          "shown": "Worked out on 9 August 2026 from published on-road price lists for Ranchi for electric cars, 26 cars. Not read from Jharkhand's own notification",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-ranchi"
         }
       },
@@ -1426,6 +1583,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Shillong: exactly 6.00% to about Rs 15L, 8.00% from Rs 15.50L to Rs 19.91L, 10.00% (23 cars) Rs 20.22L to Rs 48.69L. CarWale Shillong fits 6.47% (9 cars to Rs 14.51L), 8.00% (4 cars Rs 17.99L to 19.72L) and 10.38% (5 cars Rs 23.33L to 59.65L), agreeing on both boundaries. Two models in this city serve a 10.00% fallback and were excluded after refetching the range with four others. NOT read from any Meghalaya notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Shillong, which agree. Not read from Meghalaya's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-shillong"
           }
         }
@@ -1437,6 +1595,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "Withdrawn 2026-10-13. The withdrawn zero was derived 2026-08-09 from CarDekho's Shillong breakdowns across every electric model in the catalogue: 90 observations from Rs 4.99L to Rs 1.30Cr, every one carrying an identical flat charge, so the levy was not ad valorem on the day it was measured. The notification behind it, dated 04-03-2022 under the Meghalaya Electric Vehicle Policy 2021, is recorded by a compliance tracker as in force only till 31-03-2026, four months before that measurement, and secondary guides now say standard rates apply. A Meghalaya Electric Vehicle Policy 2026 is reported approved with a registration-fee waiver, which is not a road tax waiver, and no notification under it has been read",
+          "shown": "Withdrawn on 13 October 2026. What Meghalaya charges an electric car could not be read from its own documents, and published reports disagree about it, so no rate is given",
           "url": "https://compfie.aparajitha.com/notification-regarding-exemption-of-road-tax-for-electric-vehicles-under-provisions-of-the-meghalaya-electric-vehicle-policy-2021-with-immediate-effect-till-31-03-2026dated-04-03-2022-govt/"
         }
       },
@@ -1470,6 +1629,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from CarDekho Aizawl, every observation at exactly 6.00% of ex-showroom with no band boundary and no fixed component; CarWale Aizawl fits 6.45% across 18 cars and corroborates the level only. The RATE is corroborated by Schedule II(A) of the Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019 (Act 13 of 2019), read 2026-11-28 from Mizoram Gazette Ex-350/2019: 6% in one instalment for 15 years, but charged on the cost of the vehicle EXCLUSIVE of GST, a smaller base than the ex-showroom price used here. CORROBORATED A SECOND TIME 2026-12-03 by Schedule II as substituted by section 6 of the Mizoram Motor Vehicles Taxation (Amendment) Act 2016 (Act 6 of 2016, Gazette Ex-336/2016), whose one-time option for a new non-transport four wheeler is '6% of the cost of the vehicle before VAT for 15 years': the same rate on the same kind of base, enacted three years earlier, which matters because none of this Act's amendments has a sighted commencement notification. The statutory base is net of the indirect tax on both readings, and the shape is FLAT on both, with no price band anywhere, which is what this derived rule reproduces",
+            "shown": "Worked out on 9 August 2026 from published on-road price lists for Aizawl, not read from a notification. The rate matches Schedule II(A) of the Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019, read on 28 November 2026, which charges 6% on the cost of the vehicle before GST, a smaller base than the ex-showroom price used here",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-aizawl"
           },
           "note": "Mizoram's own schedule charges this 6 percent on the car's price before GST, the tax that sits inside the price you see, and we apply it to the full ex-showroom price, so the figure here is above what the schedule prescribes. What is collected at the counter may follow either price: the published Aizawl breakdowns we measured use the full one. Confirm the tax with your dealer."
@@ -1482,6 +1642,7 @@
         "confidence": "unverified",
         "citation": {
           "ref": "WITHDRAWN 2026-11-28 on the state's own statute. Schedule II(A) of the Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019, read from Mizoram Gazette Ex-350/2019, levies lifetime road tax on all brand new motorised non-transport vehicles with no electric provision, no exemption and no mention of a battery vehicle, so the one instrument ever cited for an exemption here does not contain it. CONFIRMED ON THE EXEMPTION POWER ITSELF 2026-12-03: section 9 of the principal Act, read from Mizoram Gazette Ex-233/96 of 23-05-1996 carrying the Mizoram Motor Vehicles (Taxation) Act 1996 (Act 5 of 1996) entire, lets the Government exempt a class of vehicle by notification at 9(1)(a)(ii) but caps a non-government exemption at 'certain periods not exceeding six months' at 9(2) and requires it to be notified in the official Gazette, so a standing open-ended electric waiver cannot lawfully exist here and no gazetted six-month exemption has ever been sighted. The withdrawn figure was derived 2026-08-09 from 64 CarDekho Aizawl observations, Rs 4.99L to Rs 1.30Cr, each an identical flat charge with no ad-valorem component; that sample stands as evidence of practice and is kept for the next run, but it is not an instrument",
+          "shown": "Withdrawn on 28 November 2026. The Mizoram Motor Vehicles (Taxation) (Amendment) Act 2019 taxes every new private vehicle and has no provision for an electric car, and no gazetted exemption has been found, so what an electric car pays here is not established",
           "url": "https://mizoramassembly.in/storage/gazettes/February2021/3IaFWidzNQqh905tK3CP.pdf"
         }
       },
@@ -1523,6 +1684,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Bhubaneswar, 57 variants: exactly 6.00% (5 cars to Rs 4.95L), 8.00% (5 cars Rs 5.00L to 7.80L), 10.00% (47 cars Rs 11.00L to 48.69L), no fixed component. CarWale Bhubaneswar fits 6.61%, 8.00% (4 cars) and 10.53% (13 cars) at the same boundaries. NOT read from any Odisha notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Bhubaneswar, which agree. Not read from Odisha's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-bhubaneswar"
           }
         }
@@ -1533,13 +1695,14 @@
         "treatment": "exempt",
         "validUntil": "2026-12-31",
         "lapseAcknowledged": {
-          "checkedOn": "2026-12-08",
-          "recheckBy": "2026-12-22",
-          "finding": "Renewed 2026-12-08, window unchanged, 23 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 774,477 bytes at 04:48 UTC, it is live (its newest entry is still the advertisement for the temporary permit committee meeting of 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last two runs read, and the DRAFT Ev POLICY 2025 is still listed as a DRAFT, now three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. NOTHING ON THE INDEX MOVED SINCE 2026-12-03, which is the useful part of reading it twice five days apart. Neither failed route to the EV Policy 2021 was retried and both reasons are recorded rather than guessed: greenenergyinvest.odisha.gov.in is a connect timeout, the geographic signature, and the coezet.iitm.ac.in copy answered 200 with that host's own site shell, a soft 404, and is struck. The position is unchanged: what an electric car registered here on 01-01-2027 pays is unpublished, and the derived bands on this file were fitted to petrol and diesel totals and say nothing about an electric car, so Bhubaneswar, Cuttack and Rourkela stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-03, window unchanged, 28 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 773,077 bytes at 06:03 UTC, it is live (its newest entry is an advertisement for a permit committee meeting to be held on 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last run read, and the DRAFT Ev POLICY 2025 is still listed as a draft, now fifteen months after its memo and three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. BOTH NEW ROUTES TO THE EV POLICY 2021 FAILED, and in different ways worth recording separately: greenenergyinvest.odisha.gov.in recorded a connect timeout at 06:03 UTC, the geographic signature this lane reads as the state rather than the address, while coezet.iitm.ac.in answered 200 with 17,672 bytes that are NOT the policy at all but the host's own site shell, title 'CoEZET | Centre of Excellence for Zero Emission Trucking'. That is a soft 404: a 200 with no document in it, which is exactly what a lookingFor exists to catch, and it is why a status code is never the test. ct.odisha.gov.in timed out again on both its paths, the fourth run running. So the instrument this row reproduces is still unread and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-28, window unchanged, 33 days from the lapse, and the department's own live index was read again this morning: odishatransport.gov.in answered 200 with 690 KB at 04:46 UTC, its newest entries run to 27-11-2026, and it still holds no extension beyond 31-12-2026 and no successor in force. The newest notification of any kind on it is a bus fare notification of 12-11-2026; the DRAFT EV POLICY 2025 is still listed as a draft, fifteen months after its memo. The instrument this row reproduces, the EV Policy 2021 as amended 2023, was requested again on ct.odisha.gov.in and that host recorded a connect timeout for the third run running (04:47 UTC), which this lane reads as the state's geography rather than a wrong address. So nothing moved and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-23, window unchanged, and THE DRAFT SUCCESSOR HAS BEEN READ WHOLE: it would not tell us what an electric car pays. The Commerce and Transport Department's draft Odisha Electric Vehicle Policy 2025, memo of 09-09-2025, fetched 2026-11-18 15:40 UTC from the department portal and read in full (12 pages), mentions tax exactly three times in its own text, and the only operative one is a single bullet in section 6, Implementation Verticals: 'Tax and Fee Waivers: Provide exemptions on road tax and registration fees.' No percentage, no cap, no eligibility test and no term. Its section 4 makes it valid from the date of NOTIFICATION to 31-12-2030, and section 5 puts the Operational Guidelines a month after notification, so even once notified this document sets no rate: the guidelines or a taxation notification would. Nothing is encoded on a draft and nothing moved. Three things it does settle. It records the 2021 policy's own period as four years ending 31-08-2025, which corroborates that every date since has been an extension rather than the original term. It is a CONSULTATION document, inviting suggestions within thirty days of Odisha Gazette publication, and it was still listed as DRAFT on the portal index 14 months later, which argues against it being notified before 31-12-2026. And it carries NO graded road tax concession anywhere, so the publisher report that this state is considering a graded concession in place of the flat waiver is not corroborated by the draft it would have to sit in. The portal index was refetched 2026-11-23 04:46 UTC, 200 with 688 KB, live to 20-11-2026, and still holds no extension beyond 31-12-2026 and no successor in force. ct.odisha.gov.in recorded a connect timeout again, the geographic signature rather than a wrong name, and searching returned nothing beyond 31-12-2026. NEW ROUTE FILED: searching found the EV Policy 2021 as amended 2023 published on ct.odisha.gov.in itself, which is the instrument this row's exemption is an incentive of and has never been read; it is requested, with the caveat that the host has timed out on every fetch so far. PREVIOUS FINDING, Renewed 2026-11-18, window unchanged, and for the first time this state's own portal has been read. odishatransport.gov.in answered 200 with 686 KB on 2026-11-15 16:32 UTC through docs/qa/maker-pages, which confirms the address found on 2026-11-13 is the right one after twenty-six days of ENOTFOUND against a name that was not. The second address, ct.odisha.gov.in, recorded a connect timeout at 04:45 UTC on 2026-11-18, which is the geographic signature rather than a wrong name, so it stays and is retried. WHAT THE PORTAL HOLDS, AND WHAT IT DOES NOT: its notification index carries no extension beyond 31-12-2026 and no successor policy in force, so nothing moves. It does carry a DRAFT Ev POLICY, 2025 at Application/uploadDocuments/Notification/Rules_1758113623.PDF, which is the first sighting of the successor this row has been waiting for, and it is now requested. A draft is not encodable and nothing is recorded on it, but it is the document that will say what an electric car pays from 01-01-2027, and one publisher reports the state considering a graded concession in place of the present flat waiver, which is the shape such a draft would carry. Searching again this run returned nothing beyond 31-12-2026. PREVIOUS FINDING, Renewed 2026-11-13, window unchanged, notification still unread, and the address failed for the twenty-sixth consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last six runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, with the 100 percent road tax and registration waiver continuing inside it, and no publisher reporting a further extension or a successor. One explainer sets out this state's habit in a line worth keeping: 31-03-2026, then 30-06-2026, then 30-09-2026, then 31-12-2026, so another short extension is the likeliest outcome and none of it is encodable until one is published. THE ADDRESS IS FOUND, and it is the one piece of this state's problem that moved today. transport.odisha.gov.in, the name this file has retried daily for twenty-six days, is simply not the department's: a search by the department's own name returned two live government domains carrying its documents, ct.odisha.gov.in for the Commerce and Transport Department itself and odishatransport.gov.in for the notification PDFs, and neither is that one. Both are now in sources.ts and the dead name is retired. That does not move this row, because no document has been read yet and nothing is encoded on an address; what it means is that the next run has a route for the first time, and the 03-10-2026 notification it has been quoting publishers for may finally be readable. PREVIOUS FINDING, 2026-11-08, window unchanged, notification still unread, and the address failed for the twenty-first consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last five runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most publishers. One guide dissents on the earlier step, giving a June 2026 notification running to 30-09-2026, which the October notification supersedes and which again shows their history is unreliable. No publisher reports a further extension, a successor policy, or what an electric car pays from 01-01-2027. ADDRESS STILL WANTED, and twenty-one days of ENOTFOUND is long past this lane's own threshold for disbelieving an address rather than retrying it. PREVIOUS FINDING, 2026-11-03, window unchanged, notification still unread, and the address failed again. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` on the daily retry of 2026-11-03 12:18 UTC, which is now sixteen consecutive days of a name that does not resolve, against the connection timeouts five other state hosts return. A search this run for an extension beyond 31-12-2026 returned ten publishers on the same substance and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most, 04-10-2026 and 05-10-2026 by others. One guide says plainly that a further extension is possible but unannounced. Publishers also disagree about the EARLIER steps, one giving a December 2025 notification running to 31-03-2026 and another calling this the third extension after 31-03 and 30-09-2026, which does not matter for the current window but does mean their history is not reliable. ADDRESS STILL WANTED, not another retry. PREVIOUS FINDING, Renewed 2026-10-28, window unchanged, notification still unread, and the address is now failing in the way that says the address is wrong. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` again on the daily retry of 2026-10-28 10:47 UTC, making it ten consecutive days of a name that does not resolve, against the connection timeouts that five other state hosts return. A search this run for a further extension or a successor returned nine publishers on the same substance as the last four runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one, with the 100 percent road tax and registration waiver continuing inside it. One aggregator still prints the superseded 30-09-2026 window. NEXT ADDRESS TO TRY: this department publishes as Commerce and Transport, and the working domain for it has not been established; a run with any reachable Odisha gazette address should file it, because ten days of ENOTFOUND is this lane's own signal to stop believing the address rather than to keep retrying it. PREVIOUS FINDING, 2026-10-23, the first run where the failure had a CAUSE rather than two words. transport.odisha.gov.in was retried daily through docs/qa/maker-pages and recorded `fetch failed: ENOTFOUND` on all eight attempts between 2026-10-18 15:14 and 2026-10-23 11:44 UTC. ENOTFOUND is a name that does not resolve, which is a different finding from the connection timeouts five other state hosts return: it points at our address at least as much as at the state, and a search on 2026-10-23 for the department's own current domain returned nothing to replace it with. So the address stays and is not yet believed. Searching returned the same substance as the last three runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026 by a notification dated 03-10-2026, with the 100 percent road tax and registration waiver continuing inside it. One current roundup still prints the 30-09-2026 window, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-18: window confirmed again and the notification still unread. The fetch failed to connect on 2026-10-18 09:03 UTC, which is a fact about a runner outside India until a status says otherwise, not about the state. Searches that day returned the same four or five publishers on the same substance: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one. One older page still prints a 30-09-2026 window from a June notification, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-13: a fifth publisher met while searching other states agreed on the date and the substance. A fifth publisher, met while searching other states, independently reports the Commerce and Transport Department extending the EV Policy 2021 to 31-12-2026 by a notification dated 03-10-2026, keeping the 100 percent road tax and registration exemption; that agrees with the four read on 2026-10-08 on both the date and the substance. Still nothing on what an electric car registered on or after 01-01-2027 pays, and the notification itself has still not been read. This state extends in short steps, so the next run should expect another extension rather than a lapse, and must still encode only what it can cite."
+          "checkedOn": "2026-12-30",
+          "recheckBy": "2027-01-03",
+          "finding": "Renewed 2026-12-30 by an owner session, 1 day from the lapse, window unchanged and no extension found. Two searches today found no notification, statement or report of an extension past 31-12-2026; the newest report found (26-12-2026) says the same and notes a replacement policy in draft since September 2025 with no report of its approval. No Odisha page was fetched today. From 2027-01-01 the bill charges the ordinary rate and says the waiver has ended. Look again by 2027-01-03, the next on-road run: Odisha's last extension came three days after the window before it had closed. PREVIOUS FINDING, Renewed 2026-12-28, 3 days from the lapse, window unchanged and no extension found. odishatransport.gov.in answered that day (200) and differs from the 2026-12-23 read only in its visitor counter. A search today found no extension past 31-12-2026. The same search surfaced a gazette copy at ct.odisha.gov.in/sites/default/files/2026-10/Odisha%20EV%20Policy-2021.pdf, which timed out from the fetcher and is unread. The last extension was notified on 03-10-2026, after the window before it had ended, so a late one is possible. FROM 2027-01-01 THIS RULE HAS LAPSED, the lapse test fails, and whoever runs next must replace it: with the extension if one is published, otherwise with `unverified`. PREVIOUS FINDING, Renewed 2026-12-23, window unchanged and no successor published, 8 days from the lapse, and this renewal rests on a DIFF of the department's own page rather than on a re-reading of it. odishatransport.gov.in was served at 2026-12-23 13:46 UTC, 200 with 778,127 bytes, and against the 2026-12-18 read it is unchanged in every line but one, its visitor counter: no new notification of any kind has been posted in those five days. The page is being served fresh rather than from a cache, and WHAT SHOWS THAT IS THE COUNTER, not the hearing notices: its newest notice is still the cause list for 18.12.2026 that the 2026-12-18 read already saw, so the notices evidence nothing after that date. The grader on pull request #1367 caught this row attributing the claim to them. The EV POLICY 2025 is still listed as a DRAFT, there is still no notification extending the waiver past 31-12-2026, and no taxation notification and no operational guidelines under the draft have appeared. HOW THAT WAS CHECKED, so the next run can repeat it in one command instead of re-reading 778,127 bytes: the maker-pages branch keeps a commit per fetch of this snapshot, so `git diff <commit before> <commit after> -- docs/qa/maker-pages/snapshots/odishatransport.gov.in/index.txt` names exactly what moved. Four fetches landed today alone and the only line that differed between them was the counter. THE THREE ADDRESSES FOR THIS ROW'S OWN INSTRUMENT ALL TIMED OUT AGAIN at 13:43 to 13:46 UTC today (ct.odisha.gov.in twice, greenenergyinvest.odisha.gov.in once), which is this host's measured geography and not an answer about the policy, so nothing is concluded from it and no retry is owed. MEASURED TODAY, so the consequence is sized rather than described: 171 city price pages in this state (57 electric cars across Bhubaneswar, Cuttack and Rourkela) stop rendering on 01-01-2027, because the derived zero this row holds is the policy's incentive and nothing published says what replaces it. That is the honest outcome and nothing should be encoded to prevent it. PREVIOUS FINDING, Renewed 2026-12-18, window unchanged and no successor published, 13 days from the lapse, and this is the last renewal with a full five-day interval in front of it. The department's own live index was served at 2026-12-18 04:48 UTC, 200 with 778,487 bytes, against 776,751 on 2026-12-13, and the difference is permit hearing notices and nothing else: it advertises a virtual hearing cause list for 18.12.2026, today, so the page is live rather than cached. The EV POLICY 2025 is still listed as a DRAFT, there is still no notification extending the waiver past 31-12-2026, and no taxation notification and no operational guidelines under the draft have appeared. A NEW ADDRESS FOUND BY THE SAME-RUN SEARCH, and it is the first route anybody here has had to this row's own instrument: ct.odisha.gov.in/sites/default/files/2026-01/Odisha EV Policy-2021(New).pdf, whose search result carries the gazette heading 'EXTRAORDINARY PUBLISHED BY AUTHORITY No.6056, CUTTACK, WEDNESDAY, DECEMBER 31', which is the Odisha Gazette publishing the policy as extended. Registered as odisha-ev-policy-2021-gazette and requested. SAY WHAT IT IS WORTH HONESTLY: ct.odisha.gov.in has recorded a connect timeout on every attempt across four runs, including 04:45 UTC today, which this lane reads as the state's geography rather than our address, so this path will probably time out too. It is filed because the cost is a line of the log and because the search also showed that a compliance publisher's Azure CDN carries this department's documents, which is a host no geography blocks and the place a later run should look for the same gazette. The position is unchanged: nothing published says what an electric car registered here on 01-01-2027 pays, so Bhubaneswar, Cuttack and Rourkela stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-13, window unchanged, 18 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 776,751 bytes at 04:51 UTC and it is live. WHAT MOVED ON IT SINCE 2026-12-08 IS THREE PERMIT HEARING NOTICES AND NOTHING ELSE, compared line by line against that day's snapshot of the same page: a virtual hearing cause list for 11-12-2026 and two video conferencing links for the permit hearings of 10 and 11-12-2026. No extension beyond 31-12-2026, no successor in force, the newest substantive notification is still the bus fare one of 12-11-2026, and the DRAFT Ev POLICY 2025 is still listed as a draft with 18 days to go. Searching the same day agreed and added nothing encodable: the 2021 policy extended on or about 03-10-2026 under its own para 11.5 to 31-12-2026 with the 100 percent road tax and registration waiver continuing inside it, and the 2025 policy a draft published 09-09-2025 that no publisher reports as notified. One guide still prints the window as ending 30-09-2026, which is the pre-extension date and is stale rather than contrary. Neither failed route to the EV Policy 2021 was retried and both reasons stay on the record: greenenergyinvest.odisha.gov.in answered a connect timeout again at 04:50 UTC today, the geographic signature, and the coezet.iitm.ac.in copy is a soft 404 and is struck. The position is unchanged: what an electric car registered here on 01-01-2027 pays is unpublished, and the derived bands on this file were fitted to petrol and diesel totals and say nothing about an electric car, so Bhubaneswar, Cuttack and Rourkela stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-08, window unchanged, 23 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 774,477 bytes at 04:48 UTC, it is live (its newest entry is still the advertisement for the temporary permit committee meeting of 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last two runs read, and the DRAFT Ev POLICY 2025 is still listed as a DRAFT, now three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. NOTHING ON THE INDEX MOVED SINCE 2026-12-03, which is the useful part of reading it twice five days apart. Neither failed route to the EV Policy 2021 was retried and both reasons are recorded rather than guessed: greenenergyinvest.odisha.gov.in is a connect timeout, the geographic signature, and the coezet.iitm.ac.in copy answered 200 with that host's own site shell, a soft 404, and is struck. The position is unchanged: what an electric car registered here on 01-01-2027 pays is unpublished, and the derived bands on this file were fitted to petrol and diesel totals and say nothing about an electric car, so Bhubaneswar, Cuttack and Rourkela stop showing an electric on-road price on that date rather than show a guessed one. PREVIOUS FINDING, Renewed 2026-12-03, window unchanged, 28 days from the lapse, and the department's own live index was read again today: odishatransport.gov.in answered 200 with 773,077 bytes at 06:03 UTC, it is live (its newest entry is an advertisement for a permit committee meeting to be held on 10 and 11-12-2026), and it still holds no extension beyond 31-12-2026 and no successor in force. The newest substantive notification on it is the same bus fare notification of 12-11-2026 the last run read, and the DRAFT Ev POLICY 2025 is still listed as a draft, now fifteen months after its memo and three weeks from the lapse, which is the strongest argument yet that it will not be notified in time to be the successor. BOTH NEW ROUTES TO THE EV POLICY 2021 FAILED, and in different ways worth recording separately: greenenergyinvest.odisha.gov.in recorded a connect timeout at 06:03 UTC, the geographic signature this lane reads as the state rather than the address, while coezet.iitm.ac.in answered 200 with 17,672 bytes that are NOT the policy at all but the host's own site shell, title 'CoEZET | Centre of Excellence for Zero Emission Trucking'. That is a soft 404: a 200 with no document in it, which is exactly what a lookingFor exists to catch, and it is why a status code is never the test. ct.odisha.gov.in timed out again on both its paths, the fourth run running. So the instrument this row reproduces is still unread and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-28, window unchanged, 33 days from the lapse, and the department's own live index was read again this morning: odishatransport.gov.in answered 200 with 690 KB at 04:46 UTC, its newest entries run to 27-11-2026, and it still holds no extension beyond 31-12-2026 and no successor in force. The newest notification of any kind on it is a bus fare notification of 12-11-2026; the DRAFT EV POLICY 2025 is still listed as a draft, fifteen months after its memo. The instrument this row reproduces, the EV Policy 2021 as amended 2023, was requested again on ct.odisha.gov.in and that host recorded a connect timeout for the third run running (04:47 UTC), which this lane reads as the state's geography rather than a wrong address. So nothing moved and nothing is encodable. WHAT TO WATCH IS STILL NOT THE DRAFT: section 3 of the 2026-11-23 report shows it sets no rate, so only the Operational Guidelines under it or a taxation notification can say what an electric car pays on 01-01-2027. PREVIOUS FINDING, Renewed 2026-11-23, window unchanged, and THE DRAFT SUCCESSOR HAS BEEN READ WHOLE: it would not tell us what an electric car pays. The Commerce and Transport Department's draft Odisha Electric Vehicle Policy 2025, memo of 09-09-2025, fetched 2026-11-18 15:40 UTC from the department portal and read in full (12 pages), mentions tax exactly three times in its own text, and the only operative one is a single bullet in section 6, Implementation Verticals: 'Tax and Fee Waivers: Provide exemptions on road tax and registration fees.' No percentage, no cap, no eligibility test and no term. Its section 4 makes it valid from the date of NOTIFICATION to 31-12-2030, and section 5 puts the Operational Guidelines a month after notification, so even once notified this document sets no rate: the guidelines or a taxation notification would. Nothing is encoded on a draft and nothing moved. Three things it does settle. It records the 2021 policy's own period as four years ending 31-08-2025, which corroborates that every date since has been an extension rather than the original term. It is a CONSULTATION document, inviting suggestions within thirty days of Odisha Gazette publication, and it was still listed as DRAFT on the portal index 14 months later, which argues against it being notified before 31-12-2026. And it carries NO graded road tax concession anywhere, so the publisher report that this state is considering a graded concession in place of the flat waiver is not corroborated by the draft it would have to sit in. The portal index was refetched 2026-11-23 04:46 UTC, 200 with 688 KB, live to 20-11-2026, and still holds no extension beyond 31-12-2026 and no successor in force. ct.odisha.gov.in recorded a connect timeout again, the geographic signature rather than a wrong name, and searching returned nothing beyond 31-12-2026. NEW ROUTE FILED: searching found the EV Policy 2021 as amended 2023 published on ct.odisha.gov.in itself, which is the instrument this row's exemption is an incentive of and has never been read; it is requested, with the caveat that the host has timed out on every fetch so far. PREVIOUS FINDING, Renewed 2026-11-18, window unchanged, and for the first time this state's own portal has been read. odishatransport.gov.in answered 200 with 686 KB on 2026-11-15 16:32 UTC through docs/qa/maker-pages, which confirms the address found on 2026-11-13 is the right one after twenty-six days of ENOTFOUND against a name that was not. The second address, ct.odisha.gov.in, recorded a connect timeout at 04:45 UTC on 2026-11-18, which is the geographic signature rather than a wrong name, so it stays and is retried. WHAT THE PORTAL HOLDS, AND WHAT IT DOES NOT: its notification index carries no extension beyond 31-12-2026 and no successor policy in force, so nothing moves. It does carry a DRAFT Ev POLICY, 2025 at Application/uploadDocuments/Notification/Rules_1758113623.PDF, which is the first sighting of the successor this row has been waiting for, and it is now requested. A draft is not encodable and nothing is recorded on it, but it is the document that will say what an electric car pays from 01-01-2027, and one publisher reports the state considering a graded concession in place of the present flat waiver, which is the shape such a draft would carry. Searching again this run returned nothing beyond 31-12-2026. PREVIOUS FINDING, Renewed 2026-11-13, window unchanged, notification still unread, and the address failed for the twenty-sixth consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last six runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, with the 100 percent road tax and registration waiver continuing inside it, and no publisher reporting a further extension or a successor. One explainer sets out this state's habit in a line worth keeping: 31-03-2026, then 30-06-2026, then 30-09-2026, then 31-12-2026, so another short extension is the likeliest outcome and none of it is encodable until one is published. THE ADDRESS IS FOUND, and it is the one piece of this state's problem that moved today. transport.odisha.gov.in, the name this file has retried daily for twenty-six days, is simply not the department's: a search by the department's own name returned two live government domains carrying its documents, ct.odisha.gov.in for the Commerce and Transport Department itself and odishatransport.gov.in for the notification PDFs, and neither is that one. Both are now in sources.ts and the dead name is retired. That does not move this row, because no document has been read yet and nothing is encoded on an address; what it means is that the next run has a route for the first time, and the 03-10-2026 notification it has been quoting publishers for may finally be readable. PREVIOUS FINDING, 2026-11-08, window unchanged, notification still unread, and the address failed for the twenty-first consecutive day. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` at 04:42 UTC today. A search this run for anything beyond 31-12-2026 returned the same substance as the last five runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most publishers. One guide dissents on the earlier step, giving a June 2026 notification running to 30-09-2026, which the October notification supersedes and which again shows their history is unreliable. No publisher reports a further extension, a successor policy, or what an electric car pays from 01-01-2027. ADDRESS STILL WANTED, and twenty-one days of ENOTFOUND is long past this lane's own threshold for disbelieving an address rather than retrying it. PREVIOUS FINDING, 2026-11-03, window unchanged, notification still unread, and the address failed again. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` on the daily retry of 2026-11-03 12:18 UTC, which is now sixteen consecutive days of a name that does not resolve, against the connection timeouts five other state hosts return. A search this run for an extension beyond 31-12-2026 returned ten publishers on the same substance and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by Principal Secretary NBS Rajput, dated 03-10-2026 by most, 04-10-2026 and 05-10-2026 by others. One guide says plainly that a further extension is possible but unannounced. Publishers also disagree about the EARLIER steps, one giving a December 2025 notification running to 31-03-2026 and another calling this the third extension after 31-03 and 30-09-2026, which does not matter for the current window but does mean their history is not reliable. ADDRESS STILL WANTED, not another retry. PREVIOUS FINDING, Renewed 2026-10-28, window unchanged, notification still unread, and the address is now failing in the way that says the address is wrong. transport.odisha.gov.in recorded `fetch failed: ENOTFOUND` again on the daily retry of 2026-10-28 10:47 UTC, making it ten consecutive days of a name that does not resolve, against the connection timeouts that five other state hosts return. A search this run for a further extension or a successor returned nine publishers on the same substance as the last four runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one, with the 100 percent road tax and registration waiver continuing inside it. One aggregator still prints the superseded 30-09-2026 window. NEXT ADDRESS TO TRY: this department publishes as Commerce and Transport, and the working domain for it has not been established; a run with any reachable Odisha gazette address should file it, because ten days of ENOTFOUND is this lane's own signal to stop believing the address rather than to keep retrying it. PREVIOUS FINDING, 2026-10-23, the first run where the failure had a CAUSE rather than two words. transport.odisha.gov.in was retried daily through docs/qa/maker-pages and recorded `fetch failed: ENOTFOUND` on all eight attempts between 2026-10-18 15:14 and 2026-10-23 11:44 UTC. ENOTFOUND is a name that does not resolve, which is a different finding from the connection timeouts five other state hosts return: it points at our address at least as much as at the state, and a search on 2026-10-23 for the department's own current domain returned nothing to replace it with. So the address stays and is not yet believed. Searching returned the same substance as the last three runs and nothing newer: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026 by a notification dated 03-10-2026, with the 100 percent road tax and registration waiver continuing inside it. One current roundup still prints the 30-09-2026 window, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-18: window confirmed again and the notification still unread. The fetch failed to connect on 2026-10-18 09:03 UTC, which is a fact about a runner outside India until a status says otherwise, not about the state. Searches that day returned the same four or five publishers on the same substance: the Commerce and Transport Department extending the Electric Vehicle Policy 2021 under its para 11.5 to 31-12-2026, signed by the Principal Secretary, dated 03-10-2026 by most and 04-10-2026 by one. One older page still prints a 30-09-2026 window from a June notification, which is the step before this one rather than a contradiction. PREVIOUS FINDING, 2026-10-13: a fifth publisher met while searching other states agreed on the date and the substance. A fifth publisher, met while searching other states, independently reports the Commerce and Transport Department extending the EV Policy 2021 to 31-12-2026 by a notification dated 03-10-2026, keeping the 100 percent road tax and registration exemption; that agrees with the four read on 2026-10-08 on both the date and the substance. Still nothing on what an electric car registered on or after 01-01-2027 pays, and the notification itself has still not been read. This state extends in short steps, so the next run should expect another extension rather than a lapse, and must still encode only what it can cite."
         },
         "confidence": "reported",
         "citation": {
           "ref": "Derived 2026-08-09 from CarDekho's Bhubaneswar breakdowns, 26 electric cars Rs 4.69L to Rs 1.30Cr. Fitted slope 0.00% with a Rs 2,000 fixed component and zero residual across all 26, which is an exemption plus a flat charge rather than a rate. The exemption is an incentive of the Odisha EV Policy 2021, reported extended on 03-10-2026 to 31-12-2026 under its para 11.5; neither that notification nor any Odisha instrument has been read",
+          "shown": "Worked out on 9 August 2026 from published on-road price lists for Bhubaneswar for electric cars, 26 cars. Not read from Odisha's own notification",
           "url": "https://www.cardekho.com/tata/nexon-ev/price-in-bhubaneswar"
         },
         "note": "Electric cars pay no road tax here, but published price breakdowns still add a fixed charge of about Rs 2,000, and we have not read Odisha's own schedule to see what it is. It is not in this total, so your dealer's figure may be about that much higher."
@@ -1574,6 +1737,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Srinagar, 57 variants Rs 3.70L to Rs 48.69L, every one at exactly 9.00% with no band boundary and no fixed component. CarWale Srinagar fits 9.45% across 18 cars. Both sources return the same figures for Ladakh, so that agreement is about the two territories sharing a schedule rather than two independent measurements. NOT read from any Jammu and Kashmir notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Srinagar, which agree. Not read from Jammu and Kashmir's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-srinagar"
           }
         }
@@ -1617,6 +1781,7 @@
           "confidence": "reported",
           "citation": {
             "ref": "Derived 2026-08-09 from two independent sources. CarDekho Leh, 57 variants Rs 3.70L to Rs 48.69L, every one at exactly 9.00% with no band boundary and no fixed component. CarWale Leh fits 9.45% across 18 cars. Both sources return figures for Leh identical to Srinagar's, consistent with Ladakh having inherited Jammu and Kashmir's schedule on reorganisation in 2019. NOT read from any Ladakh notification",
+            "shown": "Worked out on 9 August 2026 from two independent publishers' on-road price lists for Leh, which agree. Not read from Ladakh's own notification",
             "url": "https://www.cardekho.com/toyota/innova-crysta/price-in-leh"
           }
         }
@@ -1643,6 +1808,7 @@
       "name": "Mumbai",
       "stateId": "maharashtra",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -1670,7 +1836,7 @@
           "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping; codes also on the department's Regional Offices page",
           "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
         },
-        "verifiedOn": "2026-08-09"
+        "verifiedOn": "2026-12-28"
       }
     },
     {
@@ -1678,6 +1844,7 @@
       "name": "Pune",
       "stateId": "maharashtra",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -1695,35 +1862,109 @@
           "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping; codes also on the department's Regional Offices page",
           "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
         },
-        "verifiedOn": "2026-08-09"
+        "verifiedOn": "2026-12-28"
       }
     },
     {
       "id": "nagpur",
       "name": "Nagpur",
       "stateId": "maharashtra",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "MH-31",
+            "office": "Regional Transport Office, Nagpur (City)",
+            "jurisdiction": "Nagpur city areas the department maps to this office, including Sitabuldi, Dhantoli, Gokulpeth, Shankar Nagar, Laxmi Nagar, Khamla, Jaitala and Wadi; office opposite Giripeth post office"
+          },
+          {
+            "code": "MH-49",
+            "office": "Deputy Regional Transport Office, Nagpur (East)",
+            "jurisdiction": "Nagpur city areas the department maps to its East office, including Mahal, Bagadganj, Nandanvan, Hanuman Nagar, Manewada, Ajni, Jaripatka and Pardi Road"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping (area, PIN code, taluka, district, RTO code and office for every post office area), fetched live",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "thane",
       "name": "Thane",
       "stateId": "maharashtra",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "MH-04",
+            "office": "Regional Transport Office, Thane",
+            "jurisdiction": "Thane city and taluka, including Naupada, Wagle Estate, Kopri, Kalwa and Mumbra, plus Bhiwandi and Shahapur talukas; office near the Central Jail, Thane"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping (area, PIN code, taluka, district, RTO code and office for every post office area), fetched live",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "nashik",
       "name": "Nashik",
       "stateId": "maharashtra",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Nasik"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "MH-15",
+            "office": "Regional Transport Office, Nashik",
+            "jurisdiction": "Nashik city and taluka, plus Dindori, Niphad, Sinnar, Yeola, Chandwad, Igatpuri, Trimbakeshwar, Surgana and Peint talukas; office at Peth Road, Panchavati"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping (area, PIN code, taluka, district, RTO code and office for every post office area), fetched live",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "navi-mumbai",
       "name": "Navi Mumbai",
       "stateId": "maharashtra",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "MH-43",
+            "office": "Deputy Regional Transport Office, Vashi, Navi Mumbai",
+            "jurisdiction": "Airoli, Ghansoli, Kopar Khairane, Vashi, Sanpada, Turbhe, Nerul and Belapur; office at APMC Market, Sector 19B, Vashi"
+          },
+          {
+            "code": "MH-46",
+            "office": "Deputy Regional Transport Office, Panvel",
+            "jurisdiction": "Kharghar, Kamothe, Kalamboli and Panvel, plus Uran, Karjat and Khalapur talukas; office at Kalamboli"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping (area, PIN code, taluka, district, RTO code and office for every post office area), fetched live",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "aurangabad",
@@ -1733,19 +1974,53 @@
       "aka": [
         "Chhatrapati Sambhajinagar",
         "Sambhajinagar"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "MH-20",
+            "office": "Regional Transport Office, Aurangabad",
+            "jurisdiction": "Aurangabad city and taluka, plus Vaijapur, Kannad, Sillod, Paithan, Gangapur, Phulambri, Khuldabad and Soegaon talukas; office near the railway station"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping (area, PIN code, taluka, district, RTO code and office for every post office area), fetched live",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "kolhapur",
       "name": "Kolhapur",
       "stateId": "maharashtra",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-19",
+      "registration": {
+        "series": [
+          {
+            "code": "MH-09",
+            "office": "Regional Transport Office, Kolhapur",
+            "jurisdiction": "Kolhapur Municipal Corporation area, plus Karvir, Panhala, Hatkanangale, Shirol, Kagal, Chandgad, Gadhinglaj, Ajra, Bhudargad, Radhanagari, Gaganbawda and Shahuwadi talukas"
+          }
+        ],
+        "citation": {
+          "ref": "Motor Vehicle Department, Maharashtra, Know Your RTO area-to-office mapping",
+          "url": "https://transport.maharashtra.gov.in/site/upload/pdf/Know%20Your%20RTO.pdf"
+        },
+        "verifiedOn": "2026-12-17"
+      }
     },
     {
       "id": "delhi",
       "name": "Delhi",
       "stateId": "delhi",
       "tier": 1,
+      "lead": true,
+      "aka": [
+        "New Delhi"
+      ],
       "registration": {
         "series": [
           {
@@ -1817,7 +2092,7 @@
           "ref": "Transport Department, Government of NCT of Delhi, Location of Zonal Offices list (district, office, jurisdiction and registration series per zone)",
           "url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/new_zonal_office_informations_0.pdf"
         },
-        "verifiedOn": "2026-08-09"
+        "verifiedOn": "2026-12-28"
       }
     },
     {
@@ -1825,6 +2100,7 @@
       "name": "Bengaluru",
       "stateId": "karnataka",
       "tier": 1,
+      "lead": true,
       "aka": [
         "Bangalore"
       ],
@@ -1898,18 +2174,55 @@
       "name": "Mysuru",
       "stateId": "karnataka",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Mysore"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KA-09",
+            "office": "Regional Transport Office, Mysuru (West)",
+            "jurisdiction": "western Mysuru; office at Chamaraja Puram"
+          },
+          {
+            "code": "KA-55",
+            "office": "Regional Transport Office, Mysuru (East)",
+            "jurisdiction": "eastern Mysuru; office at Rajeev Nagar"
+          }
+        ],
+        "citation": {
+          "ref": "Karnataka Transport Department, Regional and Assistant Regional Transport Officers directory (office code, office and address per division); the live site refused connections, so verified from the Wayback Machine snapshot of that official page dated 2024-02-05, cross-checked against the 2021-06-19 snapshot",
+          "url": "https://transport.karnataka.gov.in/index.php/page/Contact+Us/Regional+and+Assistant+Regional+Transport+officers/en"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "mangaluru",
       "name": "Mangaluru",
       "stateId": "karnataka",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Mangalore"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KA-19",
+            "office": "Regional Transport Office, Mangaluru",
+            "jurisdiction": "Mangaluru; office at Hampankatta, near A.B. Shetty Circle"
+          }
+        ],
+        "citation": {
+          "ref": "Karnataka Transport Department, Regional and Assistant Regional Transport Officers directory (office code, office and address per division); the live site refused connections, so verified from the Wayback Machine snapshot of that official page dated 2024-02-05, cross-checked against the 2021-06-19 snapshot",
+          "url": "https://transport.karnataka.gov.in/index.php/page/Contact+Us/Regional+and+Assistant+Regional+Transport+officers/en"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "hubballi",
@@ -1919,7 +2232,26 @@
       "aka": [
         "Hubli",
         "Hubli-Dharwad"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KA-63",
+            "office": "Regional Transport Office, Dharwad (East)",
+            "jurisdiction": "the Hubballi side of the twin city; office at Gabbur Cross, P.B. Road, Hubballi"
+          },
+          {
+            "code": "KA-25",
+            "office": "Regional Transport Office, Dharwad (West)",
+            "jurisdiction": "the Dharwad side of the twin city; office at Navanagar on the Hubballi-Dharwad road"
+          }
+        ],
+        "citation": {
+          "ref": "Karnataka Transport Department, Regional and Assistant Regional Transport Officers directory (office code, office and address per division); the live site refused connections, so verified from the Wayback Machine snapshot of that official page dated 2024-02-05, cross-checked against the 2021-06-19 snapshot",
+          "url": "https://transport.karnataka.gov.in/index.php/page/Contact+Us/Regional+and+Assistant+Regional+Transport+officers/en"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "belagavi",
@@ -1928,13 +2260,28 @@
       "tier": 2,
       "aka": [
         "Belgaum"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KA-22",
+            "office": "Regional Transport Office, Belagavi",
+            "jurisdiction": "Belagavi; office at Sangolli Rayanna Circle, Shivaji Nagar"
+          }
+        ],
+        "citation": {
+          "ref": "Karnataka Transport Department, Regional and Assistant Regional Transport Officers directory (office code, office and address per division); the live site refused connections, so verified from the Wayback Machine snapshot of that official page dated 2024-02-05, cross-checked against the 2021-06-19 snapshot",
+          "url": "https://transport.karnataka.gov.in/index.php/page/Contact+Us/Regional+and+Assistant+Regional+Transport+officers/en"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "chennai",
       "name": "Chennai",
       "stateId": "tamil-nadu",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -2014,13 +2361,68 @@
       "id": "coimbatore",
       "name": "Coimbatore",
       "stateId": "tamil-nadu",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "TN-37",
+            "office": "RTO, Coimbatore (South)",
+            "jurisdiction": "south Coimbatore; office at Peelamedu Pudur"
+          },
+          {
+            "code": "TN-38",
+            "office": "RTO, Coimbatore (North)",
+            "jurisdiction": "north Coimbatore; office at Thudiyalur"
+          },
+          {
+            "code": "TN-66",
+            "office": "RTO, Coimbatore (Central)",
+            "jurisdiction": "central Coimbatore; office at Dr. Balasundaram Road"
+          },
+          {
+            "code": "TN-99",
+            "office": "RTO, Coimbatore (West)",
+            "jurisdiction": "west Coimbatore; office at Covai Pudur"
+          }
+        ],
+        "citation": {
+          "ref": "Tamil Nadu State Transport Authority, Regional Transport Office contact list (office code, office and address); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2022-09-26",
+          "url": "https://tnsta.gov.in/contactus_rtooffice1.jsp"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "madurai",
       "name": "Madurai",
       "stateId": "tamil-nadu",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "TN-58",
+            "office": "RTO, Madurai (South)",
+            "jurisdiction": "south Madurai; office on the Bypass Road"
+          },
+          {
+            "code": "TN-59",
+            "office": "RTO, Madurai (North)",
+            "jurisdiction": "north Madurai; office at K.Pudur, opposite Mattuthavani bus stand"
+          },
+          {
+            "code": "TN-64",
+            "office": "RTO, Madurai (Central)",
+            "jurisdiction": "central Madurai; office at the SETC complex, Mattuthavani"
+          }
+        ],
+        "citation": {
+          "ref": "Tamil Nadu State Transport Authority, Regional Transport Office contact list (office code, office and address); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2022-09-26",
+          "url": "https://tnsta.gov.in/contactus_rtooffice1.jsp"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "tiruchirappalli",
@@ -2030,19 +2432,68 @@
       "aka": [
         "Trichy",
         "Trichinopoly"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "TN-45",
+            "office": "RTO, Trichy (West)",
+            "jurisdiction": "west Tiruchirappalli; office at Pirattiyur"
+          },
+          {
+            "code": "TN-81",
+            "office": "RTO, Trichy (East)",
+            "jurisdiction": "east Tiruchirappalli; office at Devadhanam"
+          },
+          {
+            "code": "TN-48",
+            "office": "RTO, Srirangam",
+            "jurisdiction": "Srirangam; office near the T.V. Kovil check post"
+          }
+        ],
+        "citation": {
+          "ref": "Tamil Nadu State Transport Authority, Regional Transport Office contact list (office code, office and address); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2022-09-26",
+          "url": "https://tnsta.gov.in/contactus_rtooffice1.jsp"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "salem",
       "name": "Salem",
       "stateId": "tamil-nadu",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "TN-30",
+            "office": "RTO, Salem (West)",
+            "jurisdiction": "west Salem; office at Kandhampatty bypass"
+          },
+          {
+            "code": "TN-54",
+            "office": "RTO, Salem (East)",
+            "jurisdiction": "east Salem; office at Udayapatti"
+          },
+          {
+            "code": "TN-90",
+            "office": "RTO, Salem (South)",
+            "jurisdiction": "south Salem; office at Amani Kondalampatty"
+          }
+        ],
+        "citation": {
+          "ref": "Tamil Nadu State Transport Authority, Regional Transport Office contact list (office code, office and address); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2022-09-26",
+          "url": "https://tnsta.gov.in/contactus_rtooffice1.jsp"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "hyderabad",
       "name": "Hyderabad",
       "stateId": "telangana",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -2086,19 +2537,53 @@
       "id": "warangal",
       "name": "Warangal",
       "stateId": "telangana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "TG-03",
+            "office": "Registering authority, Warangal Urban",
+            "jurisdiction": "Warangal Urban, as the department's code schedule names it"
+          },
+          {
+            "code": "TG-24",
+            "office": "Registering authority, Warangal Rural",
+            "jurisdiction": "Warangal Rural, as the department's code schedule names it"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Telangana, District Codes page (First Schedule, Rule 80 of the Telangana Motor Vehicles Rules, 1989), fetched live; the page prints the codes in the old TS form, and the TS mark was replaced by TG in 2024, as already recorded for Hyderabad in this file",
+          "url": "https://www.transport.telangana.gov.in/html/registration-districtcodes.html"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "nizamabad",
       "name": "Nizamabad",
       "stateId": "telangana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "TG-16",
+            "office": "District Transport Office, Nizamabad",
+            "jurisdiction": "Nizamabad district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Telangana, District Codes page (First Schedule, Rule 80 of the Telangana Motor Vehicles Rules, 1989), fetched live; the page prints the codes in the old TS form, and the TS mark was replaced by TG in 2024, as already recorded for Hyderabad in this file",
+          "url": "https://www.transport.telangana.gov.in/html/registration-districtcodes.html"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "kolkata",
       "name": "Kolkata",
       "stateId": "west-bengal",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -2123,25 +2608,68 @@
       "id": "howrah",
       "name": "Howrah",
       "stateId": "west-bengal",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "WB-12",
+            "office": "Registering authority, Howrah",
+            "jurisdiction": "Howrah; non-transport series, which covers private cars"
+          }
+        ],
+        "citation": {
+          "ref": "West Bengal Transport Department, Registration of Vehicle page, Registration Marks and Series table (office, non-transport series, transport series); the live site timed out, so verified from the Wayback Machine snapshot of that official page dated 2026-02-17",
+          "url": "https://transport.wb.gov.in/governance-services/vehicle-registration/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "durgapur",
       "name": "Durgapur",
       "stateId": "west-bengal",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "WB-40",
+            "office": "Sub-divisional registering authority, Durgapur",
+            "jurisdiction": "Durgapur subdivision of Burdwan; non-transport series, which covers private cars"
+          }
+        ],
+        "citation": {
+          "ref": "West Bengal Transport Department, Registration of Vehicle page, Registration Marks and Series table (office, non-transport series, transport series); the live site timed out, so verified from the Wayback Machine snapshot of that official page dated 2026-02-17",
+          "url": "https://transport.wb.gov.in/governance-services/vehicle-registration/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "siliguri",
       "name": "Siliguri",
       "stateId": "west-bengal",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "WB-74",
+            "office": "Sub-divisional registering authority, Siliguri",
+            "jurisdiction": "Siliguri subdivision of Darjeeling; non-transport series, which covers private cars"
+          }
+        ],
+        "citation": {
+          "ref": "West Bengal Transport Department, Registration of Vehicle page, Registration Marks and Series table (office, non-transport series, transport series); the live site timed out, so verified from the Wayback Machine snapshot of that official page dated 2026-02-17",
+          "url": "https://transport.wb.gov.in/governance-services/vehicle-registration/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "jaipur",
       "name": "Jaipur",
       "stateId": "rajasthan",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -2166,25 +2694,81 @@
       "id": "jodhpur",
       "name": "Jodhpur",
       "stateId": "rajasthan",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "RJ-19",
+            "office": "Registering authority, Jodhpur",
+            "jurisdiction": "Jodhpur transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Rajasthan Transport Department, districtwise vehicle registration code table (Table 1.7, statistical report 2015-16); the live file did not answer, so verified from the Wayback Machine snapshot of that official document dated 2025-03-16",
+          "url": "https://transport.rajasthan.gov.in/content/dam/transport/transport-dept/pdf/statistical2015-16/1.7.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "udaipur",
       "name": "Udaipur",
       "stateId": "rajasthan",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "RJ-27",
+            "office": "Registering authority, Udaipur",
+            "jurisdiction": "Udaipur transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Rajasthan Transport Department, districtwise vehicle registration code table (Table 1.7, statistical report 2015-16); the live file did not answer, so verified from the Wayback Machine snapshot of that official document dated 2025-03-16",
+          "url": "https://transport.rajasthan.gov.in/content/dam/transport/transport-dept/pdf/statistical2015-16/1.7.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "kota",
       "name": "Kota",
       "stateId": "rajasthan",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "RJ-20",
+            "office": "Registering authority, Kota",
+            "jurisdiction": "Kota transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Rajasthan Transport Department, districtwise vehicle registration code table (Table 1.7, statistical report 2015-16); the live file did not answer, so verified from the Wayback Machine snapshot of that official document dated 2025-03-16",
+          "url": "https://transport.rajasthan.gov.in/content/dam/transport/transport-dept/pdf/statistical2015-16/1.7.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ajmer",
       "name": "Ajmer",
       "stateId": "rajasthan",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "RJ-01",
+            "office": "Registering authority, Ajmer",
+            "jurisdiction": "Ajmer transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Rajasthan Transport Department, districtwise vehicle registration code table (Table 1.7, statistical report 2015-16); the live file did not answer, so verified from the Wayback Machine snapshot of that official document dated 2025-03-16",
+          "url": "https://transport.rajasthan.gov.in/content/dam/transport/transport-dept/pdf/statistical2015-16/1.7.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "gurugram",
@@ -2218,43 +2802,147 @@
       "id": "faridabad",
       "name": "Faridabad",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "HR-51",
+            "office": "SDO (Civil), Faridabad",
+            "jurisdiction": "Faridabad subdivision"
+          },
+          {
+            "code": "HR-29",
+            "office": "SDO (Civil), Ballabgarh",
+            "jurisdiction": "Ballabgarh subdivision"
+          },
+          {
+            "code": "HR-87",
+            "office": "SDO (Civil), Badkhal",
+            "jurisdiction": "Badkhal subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "panipat",
       "name": "Panipat",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "HR-06",
+            "office": "SDO (Civil), Panipat",
+            "jurisdiction": "Panipat subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ambala",
       "name": "Ambala",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "HR-01",
+            "office": "SDO (Civil), Ambala",
+            "jurisdiction": "Ambala subdivision"
+          },
+          {
+            "code": "HR-85",
+            "office": "SDO (Civil), Ambala Cantt",
+            "jurisdiction": "Ambala Cantonment subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "karnal",
       "name": "Karnal",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "HR-05",
+            "office": "SDO (Civil), Karnal",
+            "jurisdiction": "Karnal subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "hisar",
       "name": "Hisar",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "HR-20",
+            "office": "SDO (Civil), Hisar",
+            "jurisdiction": "Hisar subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "rohtak",
       "name": "Rohtak",
       "stateId": "haryana",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "HR-12",
+            "office": "SDO (Civil), Rohtak",
+            "jurisdiction": "Rohtak subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Haryana Transport Department, Where to Apply page, Registering Authority in Haryana table (district, authority and registration mark series); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2026-06-11. SDO (Civil) offices register private cars; the Secretary RTA codes are for commercial vehicles and are left out",
+          "url": "https://haryanatransport.gov.in/en/content/where-apply-1"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "lucknow",
       "name": "Lucknow",
       "stateId": "uttar-pradesh",
       "tier": 1,
+      "lead": true,
       "registration": {
         "series": [
           {
@@ -2274,53 +2962,161 @@
       "id": "kanpur",
       "name": "Kanpur",
       "stateId": "uttar-pradesh",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "UP-78",
+            "office": "Registering authority, Kanpur Nagar",
+            "jurisdiction": "Kanpur Nagar district, which covers the city"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "noida",
       "name": "Noida",
       "stateId": "uttar-pradesh",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Gautam Buddha Nagar"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "UP-16",
+            "office": "Registering authority, Gautam Buddha Nagar",
+            "jurisdiction": "Gautam Buddha Nagar district, which covers Noida"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ghaziabad",
       "name": "Ghaziabad",
       "stateId": "uttar-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "UP-14",
+            "office": "Registering authority, Ghaziabad",
+            "jurisdiction": "Ghaziabad district"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "agra",
       "name": "Agra",
       "stateId": "uttar-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "UP-80",
+            "office": "Registering authority, Agra",
+            "jurisdiction": "Agra district"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "varanasi",
       "name": "Varanasi",
       "stateId": "uttar-pradesh",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Banaras",
         "Benares"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "UP-65",
+            "office": "Registering authority, Varanasi",
+            "jurisdiction": "Varanasi district; the department's list carries a second Varanasi row under UP-65A, which suggests a letter suffix on the same code rather than a code of its own"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "meerut",
       "name": "Meerut",
       "stateId": "uttar-pradesh",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "UP-15",
+            "office": "Registering authority, Meerut",
+            "jurisdiction": "Meerut district"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "prayagraj",
       "name": "Prayagraj",
       "stateId": "uttar-pradesh",
       "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
       "aka": [
         "Allahabad"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "UP-70",
+            "office": "Registering authority, Prayagraj",
+            "jurisdiction": "Prayagraj district, listed by the department under its former name, Allahabad"
+          }
+        ],
+        "citation": {
+          "ref": "Uttar Pradesh Transport Department, RTO code list; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-10-23",
+          "url": "http://uptransport.upsdc.gov.in/en-us/RTO-Code"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "indore",
@@ -2346,25 +3142,85 @@
       "id": "bhopal",
       "name": "Bhopal",
       "stateId": "madhya-pradesh",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "MP-04",
+            "office": "Regional Transport Office, Bhopal"
+          }
+        ],
+        "citation": {
+          "ref": "HDFC ERGO and Groww, two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "shown": "Two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "url": "https://www.hdfcergo.com/motor-insurance/rto/madhya-pradesh"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "jabalpur",
       "name": "Jabalpur",
       "stateId": "madhya-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "MP-20",
+            "office": "Regional Transport Office, Jabalpur"
+          }
+        ],
+        "citation": {
+          "ref": "HDFC ERGO and Groww, two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "shown": "Two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "url": "https://www.hdfcergo.com/motor-insurance/rto/madhya-pradesh"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "gwalior",
       "name": "Gwalior",
       "stateId": "madhya-pradesh",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "MP-07",
+            "office": "Regional Transport Office, Gwalior"
+          }
+        ],
+        "citation": {
+          "ref": "HDFC ERGO and Groww, two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "shown": "Two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "url": "https://www.hdfcergo.com/motor-insurance/rto/madhya-pradesh"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ujjain",
       "name": "Ujjain",
       "stateId": "madhya-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "MP-13",
+            "office": "Regional Transport Office, Ujjain"
+          }
+        ],
+        "citation": {
+          "ref": "HDFC ERGO and Groww, two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "shown": "Two independent publishers that agree on it; the Madhya Pradesh transport department's own list could not be read",
+          "url": "https://www.hdfcergo.com/motor-insurance/rto/madhya-pradesh"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "patna",
@@ -2390,19 +3246,63 @@
       "id": "gaya",
       "name": "Gaya",
       "stateId": "bihar",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "BR-02",
+            "office": "District Transport Office, Gaya",
+            "jurisdiction": "Gaya district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Bihar, DTO code list published on the department site, fetched live",
+          "url": "https://state.bihar.gov.in/transport/cache/16/03-Mar-26/SHOW_DOCS/DTO%20CODE.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "bhagalpur",
       "name": "Bhagalpur",
       "stateId": "bihar",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "BR-10",
+            "office": "District Transport Office, Bhagalpur",
+            "jurisdiction": "Bhagalpur district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Bihar, DTO code list published on the department site, fetched live",
+          "url": "https://state.bihar.gov.in/transport/cache/16/03-Mar-26/SHOW_DOCS/DTO%20CODE.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "muzaffarpur",
       "name": "Muzaffarpur",
       "stateId": "bihar",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "BR-06",
+            "office": "District Transport Office, Muzaffarpur",
+            "jurisdiction": "Muzaffarpur district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Bihar, DTO code list published on the department site, fetched live",
+          "url": "https://state.bihar.gov.in/transport/cache/16/03-Mar-26/SHOW_DOCS/DTO%20CODE.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ahmedabad",
@@ -2436,7 +3336,21 @@
       "id": "surat",
       "name": "Surat",
       "stateId": "gujarat",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "GJ-05",
+            "office": "Regional Transport Office, Surat",
+            "jurisdiction": "Surat"
+          }
+        ],
+        "citation": {
+          "ref": "Commissionerate of Transport, Government of Gujarat, RTO and ARTO list (each office with its code); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2021-12-06",
+          "url": "https://cot.gujarat.gov.in/rto-arto-page.htm"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "vadodara",
@@ -2445,25 +3359,81 @@
       "tier": 2,
       "aka": [
         "Baroda"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "GJ-06",
+            "office": "Regional Transport Office, Vadodara",
+            "jurisdiction": "Vadodara"
+          }
+        ],
+        "citation": {
+          "ref": "Commissionerate of Transport, Government of Gujarat, RTO and ARTO list (each office with its code); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2021-12-06",
+          "url": "https://cot.gujarat.gov.in/rto-arto-page.htm"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "rajkot",
       "name": "Rajkot",
       "stateId": "gujarat",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "GJ-03",
+            "office": "Regional Transport Office, Rajkot",
+            "jurisdiction": "Rajkot"
+          }
+        ],
+        "citation": {
+          "ref": "Commissionerate of Transport, Government of Gujarat, RTO and ARTO list (each office with its code); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2021-12-06",
+          "url": "https://cot.gujarat.gov.in/rto-arto-page.htm"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "bhavnagar",
       "name": "Bhavnagar",
       "stateId": "gujarat",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "GJ-04",
+            "office": "Regional Transport Office, Bhavnagar",
+            "jurisdiction": "Bhavnagar"
+          }
+        ],
+        "citation": {
+          "ref": "Commissionerate of Transport, Government of Gujarat, RTO and ARTO list (each office with its code); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2021-12-06",
+          "url": "https://cot.gujarat.gov.in/rto-arto-page.htm"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "jamnagar",
       "name": "Jamnagar",
       "stateId": "gujarat",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "GJ-10",
+            "office": "Regional Transport Office, Jamnagar",
+            "jurisdiction": "Jamnagar"
+          }
+        ],
+        "citation": {
+          "ref": "Commissionerate of Transport, Government of Gujarat, RTO and ARTO list (each office with its code); the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2021-12-06",
+          "url": "https://cot.gujarat.gov.in/rto-arto-page.htm"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ludhiana",
@@ -2494,19 +3464,70 @@
       "id": "amritsar",
       "name": "Amritsar",
       "stateId": "punjab",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "PB-02",
+            "office": "Regional Transport Authority, Amritsar",
+            "jurisdiction": "Amritsar, the main district office"
+          },
+          {
+            "code": "PB-89",
+            "office": "SDM, Amritsar-2",
+            "jurisdiction": "Amritsar-2 subdivision"
+          }
+        ],
+        "citation": {
+          "ref": "Punjab Transport Department, RTA wise and SDM wise list, which labels every registering authority with its code; the live file now redirects to the department's new site, so verified from the Wayback Machine snapshot of that document dated 2026-02-07",
+          "url": "https://www.punjabtransport.org/RTA%20wise%20&%20SDM%20wise.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "jalandhar",
       "name": "Jalandhar",
       "stateId": "punjab",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "PB-08",
+            "office": "Regional Transport Authority, Jalandhar",
+            "jurisdiction": "Jalandhar, the main district office"
+          }
+        ],
+        "citation": {
+          "ref": "Punjab Transport Department, RTA wise and SDM wise list, which labels every registering authority with its code; the live file now redirects to the department's new site, so verified from the Wayback Machine snapshot of that document dated 2026-02-07",
+          "url": "https://www.punjabtransport.org/RTA%20wise%20&%20SDM%20wise.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "patiala",
       "name": "Patiala",
       "stateId": "punjab",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "PB-11",
+            "office": "Regional Transport Authority, Patiala",
+            "jurisdiction": "Patiala, the main district office"
+          }
+        ],
+        "citation": {
+          "ref": "Punjab Transport Department, RTA wise and SDM wise list, which labels every registering authority with its code; the live file now redirects to the department's new site, so verified from the Wayback Machine snapshot of that document dated 2026-02-07",
+          "url": "https://www.punjabtransport.org/RTA%20wise%20&%20SDM%20wise.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "mohali",
@@ -2515,13 +3536,41 @@
       "tier": 2,
       "aka": [
         "Sahibzada Ajit Singh Nagar"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "PB-65",
+            "office": "Regional Transport Authority, Sahibzada Ajit Singh Nagar",
+            "jurisdiction": "Sahibzada Ajit Singh Nagar (Mohali), the main district office"
+          }
+        ],
+        "citation": {
+          "ref": "Punjab Transport Department, RTA wise and SDM wise list, which labels every registering authority with its code; the live file now redirects to the department's new site, so verified from the Wayback Machine snapshot of that document dated 2026-02-07",
+          "url": "https://www.punjabtransport.org/RTA%20wise%20&%20SDM%20wise.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "bathinda",
       "name": "Bathinda",
       "stateId": "punjab",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "PB-03",
+            "office": "Regional Transport Authority, Bathinda",
+            "jurisdiction": "Bathinda, the main district office"
+          }
+        ],
+        "citation": {
+          "ref": "Punjab Transport Department, RTA wise and SDM wise list, which labels every registering authority with its code; the live file now redirects to the department's new site, so verified from the Wayback Machine snapshot of that document dated 2026-02-07",
+          "url": "https://www.punjabtransport.org/RTA%20wise%20&%20SDM%20wise.pdf"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "kochi",
@@ -2564,7 +3613,26 @@
       "tier": 2,
       "aka": [
         "Trivandrum"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KL-01",
+            "office": "Regional Transport Office, Thiruvananthapuram",
+            "jurisdiction": "Thiruvananthapuram city"
+          },
+          {
+            "code": "KL-22",
+            "office": "Sub Regional Transport Office, Kazhakuttom",
+            "jurisdiction": "Kazhakuttom"
+          }
+        ],
+        "citation": {
+          "ref": "Kerala Motor Vehicles Department, office code directory; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-11-11",
+          "url": "https://mvd.kerala.gov.in/index.php/directory/officecode"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "kozhikode",
@@ -2573,7 +3641,21 @@
       "tier": 2,
       "aka": [
         "Calicut"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KL-11",
+            "office": "Regional Transport Office, Kozhikode",
+            "jurisdiction": "Kozhikode city"
+          }
+        ],
+        "citation": {
+          "ref": "Kerala Motor Vehicles Department, office code directory; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-11-11",
+          "url": "https://mvd.kerala.gov.in/index.php/directory/officecode"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "thrissur",
@@ -2582,7 +3664,21 @@
       "tier": 2,
       "aka": [
         "Trichur"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "KL-08",
+            "office": "Regional Transport Office, Thrissur",
+            "jurisdiction": "Thrissur city"
+          }
+        ],
+        "citation": {
+          "ref": "Kerala Motor Vehicles Department, office code directory; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2020-11-11",
+          "url": "https://mvd.kerala.gov.in/index.php/directory/officecode"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "visakhapatnam",
@@ -2592,31 +3688,105 @@
       "aka": [
         "Vizag",
         "Vishakhapatnam"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "AP-39",
+            "office": "Regional Transport Office, Visakhapatnam",
+            "jurisdiction": "The statewide series: every transport office in Andhra Pradesh has registered new vehicles as AP-39 since 2019, so the plate does not name the city."
+          }
+        ],
+        "citation": {
+          "ref": "CarInfo and Kiwi General Insurance, two independent publishers that agree a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "shown": "Two independent publishers agree that a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "url": "https://www.carinfo.app/rto-vehicle-registration-detail/andhra-pradesh/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "vijayawada",
       "name": "Vijayawada",
       "stateId": "andhra-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "AP-39",
+            "office": "Regional Transport Office, Vijayawada",
+            "jurisdiction": "The statewide series: every transport office in Andhra Pradesh has registered new vehicles as AP-39 since 2019, so the plate does not name the city."
+          }
+        ],
+        "citation": {
+          "ref": "CarInfo and Kiwi General Insurance, two independent publishers that agree a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "shown": "Two independent publishers agree that a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "url": "https://www.carinfo.app/rto-vehicle-registration-detail/andhra-pradesh/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "guntur",
       "name": "Guntur",
       "stateId": "andhra-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "AP-39",
+            "office": "Regional Transport Office, Guntur",
+            "jurisdiction": "The statewide series: every transport office in Andhra Pradesh has registered new vehicles as AP-39 since 2019, so the plate does not name the city."
+          }
+        ],
+        "citation": {
+          "ref": "CarInfo and Kiwi General Insurance, two independent publishers that agree a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "shown": "Two independent publishers agree that a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "url": "https://www.carinfo.app/rto-vehicle-registration-detail/andhra-pradesh/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "tirupati",
       "name": "Tirupati",
       "stateId": "andhra-pradesh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "AP-39",
+            "office": "Regional Transport Office, Tirupati",
+            "jurisdiction": "The statewide series: every transport office in Andhra Pradesh has registered new vehicles as AP-39 since 2019, so the plate does not name the city."
+          }
+        ],
+        "citation": {
+          "ref": "CarInfo and Kiwi General Insurance, two independent publishers that agree a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "shown": "Two independent publishers agree that a new car anywhere in Andhra Pradesh gets the statewide AP-39 series; the transport department's own code page still shows the district codes it replaced in 2019",
+          "url": "https://www.carinfo.app/rto-vehicle-registration-detail/andhra-pradesh/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "itanagar",
       "name": "Itanagar",
       "stateId": "arunachal-pradesh",
-      "tier": 1
+      "tier": 1,
+      "registration": {
+        "series": [
+          {
+            "code": "AR-01",
+            "office": "Regional Transport Office, Itanagar"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and CarInfo, two independent publishers that agree on it; the Arunachal Pradesh transport department publishes no code list",
+          "shown": "Two independent publishers that agree on it; the Arunachal Pradesh transport department publishes no code list",
+          "url": "https://www.spinny.com/rto-details-arunachal-pradesh-ar-01/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "guwahati",
@@ -2625,19 +3795,62 @@
       "tier": 1,
       "aka": [
         "Gauhati"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "AS-01",
+            "office": "Regional Transport Office, Guwahati (Betkuchi)"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and Groww, two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "shown": "Two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "url": "https://www.spinny.com/rto-details-assam-as-01/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "silchar",
       "name": "Silchar",
       "stateId": "assam",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "AS-11",
+            "office": "District Transport Office, Silchar",
+            "jurisdiction": "Cachar district"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and Groww, two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "shown": "Two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "url": "https://www.spinny.com/rto-details-assam-as-11/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "dibrugarh",
       "name": "Dibrugarh",
       "stateId": "assam",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "AS-06",
+            "office": "District Transport Office, Dibrugarh"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and Groww, two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "shown": "Two independent publishers that agree on it; the Assam transport department's pages list its offices but not their codes",
+          "url": "https://www.spinny.com/rto-details-assam-as-06/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "raipur",
@@ -2656,20 +3869,50 @@
           "ref": "Chhattisgarh Transport Department, official office list on cgtransport.gov.in, fetched live",
           "url": "https://cgtransport.gov.in/OfficeList.aspx"
         },
-        "verifiedOn": "2026-08-09"
+        "verifiedOn": "2026-12-28"
       }
     },
     {
       "id": "bhilai",
       "name": "Bhilai",
       "stateId": "chhattisgarh",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "CG-07",
+            "office": "Additional Regional Transport Office, Durg",
+            "jurisdiction": "Durg district, in which Bhilai lies; office at Jail Road, Durg"
+          }
+        ],
+        "citation": {
+          "ref": "Chhattisgarh Transport Department, official office list on cgtransport.gov.in (code, office and address), fetched live",
+          "url": "https://cgtransport.gov.in/OfficeList.aspx"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "bilaspur",
       "name": "Bilaspur",
       "stateId": "chhattisgarh",
-      "tier": 2
+      "tier": 2,
+      "standsAlone": true,
+      "standsAloneSince": "2026-12-20",
+      "registration": {
+        "series": [
+          {
+            "code": "CG-10",
+            "office": "Regional Transport Office, Bilaspur",
+            "jurisdiction": "Bilaspur; office at Traffic Park, Sipat Road, Lagra"
+          }
+        ],
+        "citation": {
+          "ref": "Chhattisgarh Transport Department, official office list on cgtransport.gov.in (code, office and address), fetched live",
+          "url": "https://cgtransport.gov.in/OfficeList.aspx"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "panaji",
@@ -2678,7 +3921,22 @@
       "tier": 1,
       "aka": [
         "Panjim"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "GA-07",
+            "office": "Regional Transport Office, Panaji",
+            "jurisdiction": "Tiswadi taluka; replaced the older GA-01 for new registrations"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and CarInfo, two independent publishers that agree on it; the Goa transport department's pages list its offices but not their codes",
+          "shown": "Two independent publishers that agree on it; the Goa transport department's pages list its offices but not their codes",
+          "url": "https://www.spinny.com/rto-details-goa-ga-07/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "margao",
@@ -2686,8 +3944,24 @@
       "stateId": "goa",
       "tier": 2,
       "aka": [
-        "Madgaon"
-      ]
+        "Madgaon",
+        "Margaon"
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "GA-08",
+            "office": "Regional Transport Office, Margao",
+            "jurisdiction": "Salcete taluka; replaced the older GA-02 for new registrations"
+          }
+        ],
+        "citation": {
+          "ref": "Spinny and CarInfo, two independent publishers that agree on it; the Goa transport department's pages list its offices but not their codes",
+          "shown": "Two independent publishers that agree on it; the Goa transport department's pages list its offices but not their codes",
+          "url": "https://www.spinny.com/rto-details-goa-ga-08/"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "ranchi",
@@ -2716,13 +3990,41 @@
       "tier": 2,
       "aka": [
         "Tatanagar"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "JH-05",
+            "office": "District Transport Office, Jamshedpur",
+            "jurisdiction": "Jamshedpur transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Jharkhand, district codes and vehicle registration page; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2025-04-26",
+          "url": "http://jhtransport.gov.in/dist-codes-vehicle-registration.html"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "dhanbad",
       "name": "Dhanbad",
       "stateId": "jharkhand",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "JH-10",
+            "office": "District Transport Office, Dhanbad",
+            "jurisdiction": "Dhanbad transport district"
+          }
+        ],
+        "citation": {
+          "ref": "Transport Department, Government of Jharkhand, district codes and vehicle registration page; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2025-04-26",
+          "url": "http://jhtransport.gov.in/dist-codes-vehicle-registration.html"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "shillong",
@@ -2771,19 +4073,66 @@
       "tier": 1,
       "aka": [
         "Bhubaneshwar"
-      ]
+      ],
+      "registration": {
+        "series": [
+          {
+            "code": "OD-02",
+            "office": "Regional Transport Office, Bhubaneswar-I",
+            "jurisdiction": "the Bhubaneswar-I zone on the department's map"
+          },
+          {
+            "code": "OD-33",
+            "office": "Regional Transport Office, Bhubaneswar-II",
+            "jurisdiction": "the Bhubaneswar-II zone on the department's map"
+          }
+        ],
+        "citation": {
+          "ref": "Odisha Motor Vehicles Department, Regional Transport Offices and Area Codes map published on its Regional Transport Offices in Odisha page; the live site timed out, so read from the Wayback Machine snapshot of that official image dated 2022-06-17",
+          "url": "http://odishatransport.gov.in/Application/uploadDocuments/content/Regional_Transport_Offices_In_Odisha_img.jpg"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "cuttack",
       "name": "Cuttack",
       "stateId": "odisha",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "OD-05",
+            "office": "Regional Transport Office, Cuttack",
+            "jurisdiction": "Cuttack"
+          }
+        ],
+        "citation": {
+          "ref": "Odisha Motor Vehicles Department, Regional Transport Offices and Area Codes map published on its Regional Transport Offices in Odisha page; the live site timed out, so read from the Wayback Machine snapshot of that official image dated 2022-06-17",
+          "url": "http://odishatransport.gov.in/Application/uploadDocuments/content/Regional_Transport_Offices_In_Odisha_img.jpg"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "rourkela",
       "name": "Rourkela",
       "stateId": "odisha",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "OD-14",
+            "office": "Regional Transport Office, Rourkela",
+            "jurisdiction": "Rourkela"
+          }
+        ],
+        "citation": {
+          "ref": "Odisha Motor Vehicles Department, Regional Transport Offices and Area Codes map published on its Regional Transport Offices in Odisha page; the live site timed out, so read from the Wayback Machine snapshot of that official image dated 2022-06-17",
+          "url": "http://odishatransport.gov.in/Application/uploadDocuments/content/Regional_Transport_Offices_In_Odisha_img.jpg"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "srinagar",
@@ -2809,7 +4158,21 @@
       "id": "jammu",
       "name": "Jammu",
       "stateId": "jammu-and-kashmir",
-      "tier": 2
+      "tier": 2,
+      "registration": {
+        "series": [
+          {
+            "code": "JK-02",
+            "office": "District registering authority, Jammu",
+            "jurisdiction": "Jammu district"
+          }
+        ],
+        "citation": {
+          "ref": "Jammu and Kashmir Motor Vehicles Department, general information page reproducing the SRO 195 district code table of 20-09-1994; the live site was unreachable, so verified from the Wayback Machine snapshot of that official page dated 2022-12-09",
+          "url": "https://jaktrans.nic.in/general.html"
+        },
+        "verifiedOn": "2026-12-20"
+      }
     },
     {
       "id": "leh",
